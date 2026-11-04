@@ -1,0 +1,11 @@
+slot,wellbores,D1_rop,D2_producao,D3_conectividade,papel_proposto,observacao
+F-1,"F-1; F-1 A; F-1 B; F-1 C",teste novo regime (campanha 2013-14),produtor F-1 C,produtor F-1 C,teste,sidetracks sempre juntos
+F-4,F-4,treino (trecho curto),,injetor,treino,
+F-5,F-5,USROP (dobra do leave-one-well-out),,injetor (produtor em 2016),treino,
+F-7,F-7,USROP,,,treino,
+F-9,"F-9; F-9 A",USROP,,,treino,torque e densidade pouco confiáveis no WITSML
+F-10,F-10,treino (só WITSML),,,treino,
+F-11,"F-11; F-11 A; F-11 B; F-11 T2",teste novo regime (campanha 2013-14),produtor F-11,produtor F-11,treino,
+F-12,F-12,treino (só WITSML),produtor F-12,produtor F-12,treino,produtor com histórico mais longo (2008-2016)
+F-14,F-14,USROP,produtor F-14,produtor F-14,teste comum do bloco,proposta: poço cego comum aos três trabalhos
+F-15,"F-15; F-15 A; F-15 S; F-15 D",USROP (F-15 e F-15 S); novo regime (F-15 D),produtor F-15 D,produtor F-15 D,teste comum do bloco,proposta: poço cego comum aos três trabalhos

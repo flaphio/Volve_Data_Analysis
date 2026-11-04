@@ -1,0 +1,25 @@
+entradas,modelo,conjunto,R2,RMSE_m3d
+artigo (9 entradas),SVR,treino,0.9938270001519889,15.816732809177589
+artigo (9 entradas),SVR,validação,0.9924643771841895,17.429628539734857
+artigo (9 entradas),SVR,teste,0.9949112261744242,15.781355188756915
+artigo (9 entradas),SVR,cego,-3.6474104340982416,70.99130747437727
+artigo (9 entradas),FNN,treino,0.943060247333947,48.03706151352475
+artigo (9 entradas),FNN,validação,0.9404170506815934,49.01054745728481
+artigo (9 entradas),FNN,teste,0.9528044369093936,48.06050237775409
+artigo (9 entradas),FNN,cego,-4.702851277777735,78.64039449450466
+sem tempo,SVR,treino,0.9926017144462848,17.315466241601587
+sem tempo,SVR,validação,0.992539847098232,17.34212929190646
+sem tempo,SVR,teste,0.9962073774604602,13.624090851554906
+sem tempo,SVR,cego,0.38884349222650205,25.743991346464597
+sem tempo,FNN,treino,0.9750283664867186,31.812084057142417
+sem tempo,FNN,validação,0.9638278909222733,38.18699384740356
+sem tempo,FNN,teste,0.9738413675976915,35.780403811560404
+sem tempo,FNN,cego,0.38908868645482886,25.73882662085346
+"só operacionais (sem tempo, gás e água)",SVR,treino,0.9622238694533474,39.12707477631518
+"só operacionais (sem tempo, gás e água)",SVR,validação,0.9740982620520352,32.31417018952308
+"só operacionais (sem tempo, gás e água)",SVR,teste,0.9661210933538776,40.71949781022378
+"só operacionais (sem tempo, gás e água)",SVR,cego,-2.256858441811724,59.42909294086373
+"só operacionais (sem tempo, gás e água)",FNN,treino,0.1513727479334721,185.45012574861494
+"só operacionais (sem tempo, gás e água)",FNN,validação,0.23604378276498206,175.49420902579982
+"só operacionais (sem tempo, gás e água)",FNN,teste,0.19695167248997958,198.2478842605399
+"só operacionais (sem tempo, gás e água)",FNN,cego,-59.96586967135706,257.1242554557786
