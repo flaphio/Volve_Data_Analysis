@@ -30,10 +30,12 @@ Os números de cada etapa, as decisões e as limitações estão em `docs/diario
 | Validação | slot inteiro de fora (sidetracks juntos); divisão aleatória só para medir o otimismo; teste comum do bloco; novo regime; curva de transferência com 0 a 400 m do poço novo; busca de hiperparâmetros aninhada |
 | Métricas | MAE (decisão), RMSE, MAPE, WMAPE |
 
-## Dados
+## Dados, licença e atribuição
 
-- **Volve WITSML** (Equinor, 2018): logs em tempo real lidos do volume `equinor_asa_volve_data_village` no Databricks (notebooks 00 a 05a). A grade de 0,5 m, as corridas de BHA, o canal BITSIZE e os 1.384 relatórios diários dos poços F foram exportados uma vez para `../dados/d1/`; daí em diante tudo roda localmente. Licença da Equinor em `../dados/license.txt`.
-- **USROP** (Tunkiel et al., 2021): 7 poços de Volve com diâmetro da broca, clonado de github.com/AndrzejTunkiel/USROP pelo notebook 10 em `dados_externos/` (fora do Git).
+- **Volve Data Village (Equinor, 2018)**: https://equinor.com/energy/volve-data-sharing. Descrição do conjunto na SEG Wiki: https://wiki.seg.org/wiki/The_North_Sea_Volve_Data_Village. Os logs WITSML em tempo real e os relatórios diários de perfuração foram lidos do volume `equinor_asa_volve_data_village` no Databricks (notebooks 00 a 05a). A grade de 0,5 m, as corridas de BHA, o canal BITSIZE e os 1.384 relatórios diários dos poços F foram exportados uma vez para `../dados/d1/`; daí em diante tudo roda localmente.
+- **USROP** (Tunkiel et al., 2021), conjunto de referência de ROP da Universidade de Stavanger: https://hdl.handle.net/11250/2731307, dados em https://github.com/AndrzejTunkiel/USROP. Clonado pelo notebook 10 em `dados_externos/` (fora do Git).
+
+Os dados do Volve pertencem a Equinor (operadora), ExxonMobil e Bayerngas (parceiras) e à Norwegian Petroleum Directorate (hoje Sodir), e são publicados pela Equinor ASA. Desde setembro de 2020 valem os termos da Equinor Open Data Licence, que substituiu a CC BY-NC-SA 4.0 original: uso livre para fins acadêmicos e de pesquisa, proibida a revenda e obrigatória a atribuição aos donos dos dados quando compartilhados. Os termos completos estão na página da Equinor acima e o texto que acompanha os arquivos está em `../dados/license.txt`. Os dados são fornecidos "como estão" e podem conter erros (este trabalho documenta alguns, no diário de bordo). Os arquivos em `../dados/d1/` são derivados do Volve e seguem a mesma licença; este repositório não tem fim comercial.
 
 Partição, sempre pelo slot inteiro: treino F-4, F-5, F-7, F-9 (com F-9 A), F-10, F-12; teste comum F-14 e F-15 (com F-15 A e F-15 S); novo regime F-1 (com A, B e C), F-11 (A, B e T2) e F-15 D. Em 27,5% da base a ROP foi fixada pelo sondador (coluna `rop_controlada`); esses trechos ficam fora do treino e a métrica principal é calculada sem eles.
 
@@ -86,11 +88,28 @@ Pastas: `notebooks/`, `results/figuras/` (numeradas na ordem da apresentação),
 
 ## Referências
 
+Dados
+
+- Equinor (2018). Volve field data village. https://equinor.com/energy/volve-data-sharing
+- SEG Wiki. The North Sea Volve Data Village. https://wiki.seg.org/wiki/The_North_Sea_Volve_Data_Village
+- Tunkiel, A. T., Sui, D., Wiktorski, T. (2021). Reference dataset for rate of penetration benchmarking. *J. Pet. Sci. Eng.* 196, 108069. https://doi.org/10.1016/j.petrol.2020.108069. Dados: https://hdl.handle.net/11250/2731307 e https://github.com/AndrzejTunkiel/USROP
+
+Modelos físicos
+
 - Bourgoyne, A. T., Young, F. S. (1974). A multiple regression approach to optimal drilling and abnormal pressure detection. *SPE Journal* 14(4), 371-384. https://doi.org/10.2118/4238-PA
 - Teale, R. (1965). The concept of specific energy in rock drilling. *Int. J. Rock Mech. Min. Sci.* 2, 57-73. https://doi.org/10.1016/0148-9062(65)90022-7
-- Tunkiel, A. T., Sui, D., Wiktorski, T. (2021). Reference dataset for rate of penetration benchmarking. *J. Pet. Sci. Eng.* 196, 108069. https://doi.org/10.1016/j.petrol.2020.108069
-- Barbosa, L. F. F. M., Nascimento, A., Mathias, M. H., Carvalho Jr., J. A. (2019). Machine learning methods applied to drilling rate of penetration prediction and optimization: a review. *J. Pet. Sci. Eng.* 183, 106332. https://doi.org/10.1016/j.petrol.2019.106332
+
+ML para ROP
+
+- Barbosa, L. F. F. M., Nascimento, A., Mathias, M. H., Carvalho Jr., J. A. (2019). Machine learning methods applied to drilling rate of penetration prediction and optimization: a review. *J. Pet. Sci. Eng.* 183, 106332. https://doi.org/10.1016/j.petrol.2019.106332. Versão aberta: https://repositorio.unesp.br/handle/11449/189525
 - Kanfar, R., Shaikh, O., Yousefzadeh, M., Mukerji, T. (2020). Real-time well log prediction from drilling data using deep learning. arXiv:2001.10156
-- Romano, Y., Patterson, E., Candès, E. (2019). Conformalized quantile regression. *NeurIPS 32*. arXiv:1905.03222
+
+Métodos
+
+- Breiman, L. (2001). Random forests. *Machine Learning* 45, 5-32. https://doi.org/10.1023/A:1010933404324
+- Chen, T., Guestrin, C. (2016). XGBoost: a scalable tree boosting system. *Proc. 22nd ACM SIGKDD*, 785-794. https://doi.org/10.1145/2939672.2939785
+- Hochreiter, S., Schmidhuber, J. (1997). Long short-term memory. *Neural Computation* 9(8), 1735-1780. https://doi.org/10.1162/neco.1997.9.8.1735
 - Lundberg, S. M., Lee, S.-I. (2017). A unified approach to interpreting model predictions. *NeurIPS 30*. arXiv:1705.07874
-- Equinor (2018). Volve field data village. https://www.equinor.com/energy/volve-data-sharing
+- Romano, Y., Patterson, E., Candès, E. (2019). Conformalized quantile regression. *NeurIPS 32*. arXiv:1905.03222
+- Pedregosa, F. et al. (2011). Scikit-learn: machine learning in Python. *JMLR* 12, 2825-2830.
+- Paszke, A. et al. (2019). PyTorch: an imperative style, high-performance deep learning library. *NeurIPS 32*. arXiv:1912.01703
