@@ -1,0 +1,13 @@
+conjunto,metodo,cobertura,largura_media,largura_relativa,cobertura_min_poco,cobertura_max_poco,abaixo,acima
+treino,QR_XGB,0.495,26.834,0.827,0.295,0.864,0.149,0.356
+treino,QR_XGB_conf,0.9,79.119,2.548,0.659,0.993,0.054,0.046
+treino,BY_resid,0.9,90.578,2.914,0.806,0.995,0.05,0.05
+treino,LSTM_ens,0.16,7.749,0.189,0.053,0.31,0.459,0.38
+teste_comum,QR_XGB,0.677,24.223,1.144,0.473,0.846,0.129,0.193
+teste_comum,QR_XGB_conf,0.979,65.292,3.127,0.956,0.996,0.016,0.005
+teste_comum,BY_resid,0.942,93.961,4.648,0.782,0.983,0.05,0.008
+teste_comum,LSTM_ens,0.373,15.67,0.654,0.209,0.581,0.276,0.351
+novo_regime,QR_XGB,0.576,22.455,0.852,0.341,0.778,0.035,0.389
+novo_regime,QR_XGB_conf,0.981,59.783,2.273,0.959,1.0,0.003,0.016
+novo_regime,BY_resid,0.989,85.26,3.544,0.961,0.999,0.007,0.004
+novo_regime,LSTM_ens,0.507,17.341,0.691,0.371,0.663,0.187,0.306

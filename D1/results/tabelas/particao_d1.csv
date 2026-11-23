@@ -1,0 +1,20 @@
+slot,wellbore,poco,papel_d1,no_usrop
+F-11,NO 15/9-F-11 T2,F-11 T2,novo_regime,False
+F-15,NO 15/9-F-15 D,F-15 D,novo_regime,False
+F-1,NO 15/9-F-1 C,F-1 C,novo_regime,False
+F-11,NO 15/9-F-11 A,F-11 A,novo_regime,False
+F-11,NO 15/9-F-11 B,F-11 B,novo_regime,False
+F-1,NO 15/9-F-1,F-1,novo_regime,False
+F-1,NO 15/9-F-1 A,F-1 A,novo_regime,False
+F-1,NO 15/9-F-1 B,F-1 B,novo_regime,False
+F-15,15/9-F-15S - Main Wellbore,F-15 S,teste_comum,True
+F-4,15/9-F-4 - Main Wellbore,F-4,treino,False
+F-5,15/9-F-5 - Main Wellbore,F-5,treino,True
+F-7,15/9-F-7 - Main Wellbore,F-7,treino,True
+F-9,15/9-F-9 - Main Wellbore,F-9,treino,True
+F-9,15/9-F-9 A - Main Wellbore,F-9 A,treino,True
+F-14,15/9-F-14 - Main Wellbore,F-14,teste_comum,True
+F-15,15/9-F-15 - Main Wellbore,F-15,teste_comum,True
+F-15,15/9-F-15A - Main Wellbore,F-15 A,teste_comum,False
+F-10,15/9-F-10 - Main Wellbore,F-10,treino,False
+F-12,15/9-F-12 - Main Wellbore,F-12,treino,False

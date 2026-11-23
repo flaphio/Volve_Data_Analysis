@@ -1,0 +1,4 @@
+conjunto,BY_fase,RF,RF_ajustado,XGB,XGB_ajustado
+treino,16.58,16.52,17.43,15.88,17.39
+teste_comum,10.44,11.62,11.32,11.92,11.96
+novo_regime,8.39,10.21,9.7,10.71,10.92

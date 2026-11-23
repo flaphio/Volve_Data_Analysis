@@ -1,51 +1,88 @@
 # D1 Taxa de penetração (ROP): Bourgoyne-Young versus ML versus híbrido
 
-Responsável: Francisco Flavio de Brito Borges
+Responsável: Francisco Flavio de Brito Borges. Bloco D (campo de Volve), PPGGF0123, UFPA, 2026.2.
 
 ## Pergunta
 
 Em poços de Volve não vistos no treino, modelos de ML e um híbrido que corrige o resíduo de Bourgoyne-Young reduzem o erro absoluto médio da ROP em relação ao modelo físico calibrado, e quantos metros iniciais de um poço de outra campanha de perfuração são necessários para que essa vantagem se mantenha?
 
-## Métodos previstos
+## Resposta curta
+
+Não reduzem. Em poços não vistos, nem o ML puro (Ridge, KNN, Random Forest, XGBoost, MLP, LSTM), nem o híbrido, nem o ML com hiperparâmetros escolhidos por busca aninhada superam de forma relevante o Bourgoyne-Young calibrado por fase do poço. Os primeiros metros do poço novo não ajudam nenhum modelo, porque estão em outra fase. Por fase, o XGBoost precisa de cerca de 400 m do início da fase do poço novo para empatar com o B-Y, e o ganho não é estatisticamente distinguível de zero. No conjunto de referência USROP, a vantagem do ML que aparece no esquema publicado desaparece quando se removem dois vazamentos: poços do mesmo slot tratados como independentes e um arquivo (F-7) que contém dados de outro poço (F-9).
+
+| MAE (m/h), sem ROP controlada | B-Y por fase | Melhor ML puro | Melhor híbrido |
+|---|---|---|---|
+| treino, slot de fora | 16,58 | 15,88 (XGBoost) | 17,12 (XGBoost) |
+| teste comum do bloco (F-14, F-15) | 10,44 | 11,32 (RF com busca) | 10,25 (Ridge) |
+| novo regime (campanha 2013-14) | 8,39 | 9,70 (RF com busca) | 8,50 (Ridge) |
+
+Os números de cada etapa, as decisões e as limitações estão em `docs/diario_de_bordo.md`.
+
+## Métodos
 
 | Parte | Métodos |
 |---|---|
-| Modelo físico | Bourgoyne-Young ajustado por regressão em ln(ROP); energia mecânica específica (MSE) de Teale como atributo, só com defasagem |
-| Supervisionado | Random Forest, XGBoost, MLP; LSTM sobre a sequência em profundidade; híbrido que aprende o resíduo de B-Y |
-| Não supervisionado | K-means ou GMM sobre ROP, MSE, WOB e torque para separar regimes de perfuração |
-| XAI e incerteza | SHAP e dependência parcial de WOB, rotação e vazão comparados com os expoentes de B-Y; intervalos por regressão quantílica |
-| Validação | divisão por poço do conjunto de referência USROP; curva de transferência com 0, 50, 100, 200 e 400 m do poço novo no treino; divisão aleatória só para medir o otimismo |
-| Métricas | MAE (decisão), RMSE, MAPE e WMAPE |
+| Modelo físico | Bourgoyne-Young reduzido (termos de compactação, pressão de poros, diferencial de pressão, WOB/d e rotação), ajustado em ln(ROP) com a1 por diâmetro de broca; energia mecânica específica (MSE) de Teale só para descrever regimes |
+| Supervisionado | Ridge e KNN (referência mínima), Random Forest, XGBoost, MLP, LSTM sobre os últimos 20 m de entradas; híbrido com ML no resíduo do B-Y |
+| Não supervisionado | PCA das variáveis de operação; K-means e GMM sobre ROP, MSE, WOB e torque (regimes de perfuração) |
+| XAI | SHAP (TreeSHAP do XGBoost), importância por permutação nos testes, dependência parcial de WOB, rotação e vazão contra os expoentes do B-Y |
+| Incerteza | regressão quantílica com XGBoost, correção conforme calibrada com o slot de fora, quantis do resíduo do B-Y, deep ensemble da LSTM; cobertura do intervalo de 90% |
+| Validação | slot inteiro de fora (sidetracks juntos); divisão aleatória só para medir o otimismo; teste comum do bloco; novo regime; curva de transferência com 0 a 400 m do poço novo; busca de hiperparâmetros aninhada |
+| Métricas | MAE (decisão), RMSE, MAPE, WMAPE |
 
 ## Dados
 
-- **USROP** (Tunkiel et al., 2021): 7 poços de Volve em profundidade com diâmetro da broca. Clonado de github.com/AndrzejTunkiel/USROP pelo notebook 10.
-- **Volve WITSML** (Equinor, 2018): logs em tempo real lidos direto do volume `equinor_asa_volve_data_village` no Databricks. Os poços da campanha 2013-14 (F-1, F-11, F-15 D), que não estão no USROP, são o "novo regime".
+- **Volve WITSML** (Equinor, 2018): logs em tempo real lidos do volume `equinor_asa_volve_data_village` no Databricks (notebooks 00 a 05a). A grade de 0,5 m, as corridas de BHA, o canal BITSIZE e os 1.384 relatórios diários dos poços F foram exportados uma vez para `../dados/d1/`; daí em diante tudo roda localmente. Licença da Equinor em `../dados/license.txt`.
+- **USROP** (Tunkiel et al., 2021): 7 poços de Volve com diâmetro da broca, clonado de github.com/AndrzejTunkiel/USROP pelo notebook 10 em `dados_externos/` (fora do Git).
 
-## Conteúdo
-
-| Arquivo | O que faz | Saída |
-|---|---|---|
-| `notebooks/00_setup.ipynb` | caminhos, schema e funções comuns (chamado pelos outros com `%run`) | |
-| `notebooks/01_catalogo_witsml.ipynb` | catálogo dos cabeçalhos dos ~7150 XMLs de log | tabela `catalogo_logs` |
-| `notebooks/01a_abrir_um_arquivo.ipynb` | abre um XML, converte unidades e plota ROP contra profundidade | `results/figuras/rop_profundidade.png` |
-| `notebooks/02_qualidade.ipynb` | padronização de unidades e teste de qualidade por amostra | tabela `qualidade_logs` |
-| `notebooks/03_grade_profundidade.ipynb` | broca no fundo, filtros físicos e grade de 0,5 m | tabelas `rop_md_bruto`, `rop_md_05m` |
-| `notebooks/04_metadados_bha.ipynb` | corridas de BHA: diâmetro da broca, motor, RSS, jatos | tabelas `metadados_xml`, `corridas_broca` |
-| `notebooks/05_relatorios_diarios.ipynb` | inventário dos relatórios diários (pressão de poros, diâmetro) | em andamento |
-| `notebooks/10_usrop_reproducao.ipynb` | reprodução do cenário All for One de Tunkiel et al. (2021); roda em qualquer lugar | `results/tabelas/usrop_all_for_one.csv`, `results/figuras/usrop_mae_por_poco.png` |
-| `docs/diario_de_bordo.md` | achados e decisões de cada etapa, com os números | |
+Partição, sempre pelo slot inteiro: treino F-4, F-5, F-7, F-9 (com F-9 A), F-10, F-12; teste comum F-14 e F-15 (com F-15 A e F-15 S); novo regime F-1 (com A, B e C), F-11 (A, B e T2) e F-15 D. Em 27,5% da base a ROP foi fixada pelo sondador (coluna `rop_controlada`); esses trechos ficam fora do treino e a métrica principal é calculada sem eles.
 
 ## Como rodar
 
-- **Notebooks 00 a 05** leem os logs WITSML do volume `equinor_asa_volve_data_village` e só rodam no Databricks (Runtime ML ou Serverless). Importe a pasta `notebooks/` no workspace, ou use uma Git folder, e rode na ordem; cada um salva o resultado como tabela Delta em `workspace.volve_rop` e recarrega o que precisa das tabelas anteriores. Os números de cada etapa estão em `docs/diario_de_bordo.md`.
-- **Notebook 10** roda no Databricks ou localmente; só precisa de acesso ao GitHub para clonar o USROP em `dados_externos/` (fora do Git). Na raiz do repositório, `python rodar_tudo.py` executa e confere este notebook junto com os do D2 e do D3.
+```
+pip install -r requirements.txt
+python rodar_d1.py
+```
 
-## Resultados até 04/11
+`rodar_d1.py` executa os notebooks locais na ordem abaixo e confere os números principais. Tempo total de cerca de 40 minutos num notebook comum, a maior parte nos notebooks 09b, 10b, 11 e 13. Os notebooks 00 a 05a só rodam no Databricks e não precisam ser refeitos, porque o que eles exportam está em `../dados/d1/`.
 
-- 2047 grupos de log catalogados; 257 com ROP, WOB e rotação, em três convenções de unidade.
-- Base em profundidade: cerca de 31 km perfurados em 19 wellbores de 10 slots; filtros físicos removem menos de 1% das linhas.
-- Reprodução do USROP: Gradient Boosting com MAE de 10,89 m/h no Databricks e 10,88 m/h localmente (artigo: 10,73) e Bingham com 14,61 m/h (artigo: 14,61). Bingham calibrado no próprio poço de teste chega a 9,36 m/h.
+Ordem: 10, 05b, 06, 07, 08, 09, 09b, 10b, 11, 12, 13, 14, 15. O 10 vem primeiro porque clona o USROP, cujo diâmetro de broca o 06 usa.
+
+## Conteúdo
+
+| Notebook | O que faz | Onde roda | Saídas principais |
+|---|---|---|---|
+| `00_setup` | caminhos, schema e funções comuns (chamado com `%run`) | Databricks | |
+| `01_catalogo_witsml` | catálogo dos cabeçalhos dos ~7.150 XMLs de log | Databricks | tabela `catalogo_logs` |
+| `01a_abrir_um_arquivo` | abre um XML, converte unidades e plota ROP contra profundidade | Databricks | figura 01 |
+| `02_qualidade` | padronização de unidades e qualidade por amostra | Databricks | tabela `qualidade_logs` |
+| `03_grade_profundidade` | broca no fundo, filtros físicos e grade de 0,5 m | Databricks | tabelas `rop_md_bruto`, `rop_md_05m` |
+| `04_metadados_bha` | corridas de BHA: diâmetro, motor, RSS, jatos | Databricks | tabelas `metadados_xml`, `corridas_broca` |
+| `05_relatorios_diarios` | inventário dos relatórios diários | Databricks | |
+| `05a_exportar_para_local` | exporta o que os notebooks locais precisam | Databricks | `../dados/d1/` |
+| `05b_ddr_local` | diâmetro do poço, pressão de poros e densidade da lama dos relatórios diários | local | `ddr_*.csv` |
+| `06_base_modelagem` | diâmetro por bin, ROP controlada, partição e base final | local | `base_d1.csv.gz`, `particao_d1.csv`, figura 02 |
+| `07_exploratoria_regimes` | descritiva, correlações, PCA, MSE, regimes | local | figuras 03 a 08 |
+| `08_bourgoyne_young` | B-Y reduzido em três versões | local | `by_*.csv`, `pred_by.csv.gz`, figura 10 |
+| `09_ml_classico` | Ridge, KNN, RF, XGBoost; otimismo da divisão aleatória | local | `ml_*.csv`, `pred_ml.csv.gz`, figuras 11 e 12 |
+| `09b_busca_hiperparametros` | busca aninhada por slot para RF e XGBoost (cerca de 15 min) | local | `busca_hiperparametros_*.csv` |
+| `10_usrop_reproducao` | reprodução do cenário All for One de Tunkiel et al. (2021) | local ou Databricks | `usrop_all_for_one.csv`, figura 09 |
+| `10b_usrop_modelos` | B-Y, XGBoost e híbrido no USROP; vazamentos do benchmark (cerca de 4 min) | local | `usrop_*.csv`, figuras 14 e 15 |
+| `11_deep_learning` | MLP e LSTM, ensemble de 3 sementes (cerca de 7 min) | local | `dl_metricas.csv`, `pred_dl.csv.gz` |
+| `12_hibrido` | B-Y corrigido por ML no resíduo; comparação de todos os modelos | local | `comparacao_*.csv`, `pred_hibrido.csv.gz`, figura 13 |
+| `13_transferencia` | curva de transferência por poço e por fase, bootstrap, peso (cerca de 5 min) | local | `transferencia_*.csv`, figura 16 |
+| `14_xai` | SHAP, permutação, dependência parcial, extrapolação, nível contra forma | local | `xai_*.csv`, figuras 17 e 18 |
+| `15_incerteza` | intervalos de 90% e cobertura | local | `incerteza_cobertura.csv`, `pred_intervalos.csv.gz`, figura 19 |
+
+Pastas: `notebooks/`, `results/figuras/` (numeradas na ordem da apresentação), `results/tabelas/`, `docs/diario_de_bordo.md`. Os dados intermediários ficam em `../dados/d1/`.
+
+## Limitações
+
+- Profundidade medida no lugar da vertical no B-Y do Volve WITSML; pressão de poros dos relatórios diários, cerca de um valor por dia e em sua maioria estimada.
+- Rotação na broca só em 5% do treino; no resto, rotação de superfície.
+- Curva de transferência com 11 trechos de fase de uma única campanha.
+- Hiperparâmetros fixos nos notebooks 09 a 15; a busca aninhada (09b) mostra que isso não muda a conclusão.
+- Deep learning com épocas fixas e sem parada antecipada.
 
 ## Referências
 
@@ -53,4 +90,7 @@ Em poços de Volve não vistos no treino, modelos de ML e um híbrido que corrig
 - Teale, R. (1965). The concept of specific energy in rock drilling. *Int. J. Rock Mech. Min. Sci.* 2, 57-73. https://doi.org/10.1016/0148-9062(65)90022-7
 - Tunkiel, A. T., Sui, D., Wiktorski, T. (2021). Reference dataset for rate of penetration benchmarking. *J. Pet. Sci. Eng.* 196, 108069. https://doi.org/10.1016/j.petrol.2020.108069
 - Barbosa, L. F. F. M., Nascimento, A., Mathias, M. H., Carvalho Jr., J. A. (2019). Machine learning methods applied to drilling rate of penetration prediction and optimization: a review. *J. Pet. Sci. Eng.* 183, 106332. https://doi.org/10.1016/j.petrol.2019.106332
-- Tunkiel, A. T., Wiktorski, T., Sui, D. (2020). Real-time well log prediction from drilling data using deep learning. arXiv:2001.10156
+- Kanfar, R., Shaikh, O., Yousefzadeh, M., Mukerji, T. (2020). Real-time well log prediction from drilling data using deep learning. arXiv:2001.10156
+- Romano, Y., Patterson, E., Candès, E. (2019). Conformalized quantile regression. *NeurIPS 32*. arXiv:1905.03222
+- Lundberg, S. M., Lee, S.-I. (2017). A unified approach to interpreting model predictions. *NeurIPS 30*. arXiv:1705.07874
+- Equinor (2018). Volve field data village. https://www.equinor.com/energy/volve-data-sharing

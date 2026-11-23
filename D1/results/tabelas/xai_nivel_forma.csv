@@ -1,0 +1,4 @@
+conjunto,ROP_media,XGB_media,BY_media,corr_XGB,corr_BY
+treino,32.992,31.672,23.54,0.447,0.258
+teste_comum,22.277,22.228,24.419,0.313,0.303
+novo_regime,24.838,19.486,22.158,0.355,0.164

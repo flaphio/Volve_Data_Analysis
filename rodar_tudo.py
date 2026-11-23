@@ -78,7 +78,7 @@ def conferir():
     checks.append(("D3 F-4 mais ligado ao F-12", g.loc["15/9-F-4"].drop("soma").idxmax() == "15/9-F-12"))
     r = pd.read_csv(RAIZ / "D3/results/relatorio_inspecao_volve/resumo_por_poco.csv")
     checks.append(("D3 inspeção: 15.634 registros diários", int(r["registros"].sum()) == 15634))
-    figs = ["D1/results/figuras/rop_profundidade.png", "D1/results/figuras/usrop_mae_por_poco.png",
+    figs = ["D1/results/figuras/01_rop_profundidade.png", "D1/results/figuras/09_usrop_mae_por_poco.png",
             "D2/results/figuras/historico_oleo_F-1C.png", "D2/results/figuras/arps_exponencial_F-1C.png",
             "D2/results/figuras/ng2022_caso_cego_F-14.png", "D3/results/figuras/crm_ganhos_e_ajuste.png"]
     for f in figs:

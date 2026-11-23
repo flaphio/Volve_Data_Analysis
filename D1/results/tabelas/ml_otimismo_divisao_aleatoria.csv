@@ -1,0 +1,6 @@
+modelo,MAE_aleatoria,MAE_slot_de_fora,otimismo_%
+Ridge,15.12,17.09,11.57
+KNN,5.75,22.03,73.9
+RF,4.57,16.52,72.32
+XGB,5.12,15.88,67.74
+BY_fase,,16.58,

@@ -1,0 +1,4 @@
+papel_d1,wellbores,metros,com_diam,com_torque,com_vazao,com_dens,rpm_broca,rop_controlada
+novo_regime,8,17079.5,1.0,1.0,1.0,0.93,0.94,0.33
+teste_comum,4,4692.0,1.0,0.99,1.0,0.95,0.21,0.14
+treino,7,9228.5,1.0,0.98,1.0,0.67,0.05,0.25

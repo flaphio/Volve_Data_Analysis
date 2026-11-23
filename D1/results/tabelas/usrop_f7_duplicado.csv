@@ -1,0 +1,5 @@
+arquivo USROP,log WITSML,bins,corr ROP,mediana |dif ROP| (m/h),corr WOB
+F-7,F-7,294,-0.192,20.7,0.329
+F-7,F-9,316,0.932,0.0,0.924
+F-9,F-7,293,-0.192,20.71,0.322
+F-9,F-9,315,0.932,0.0,0.923
