@@ -2,10 +2,12 @@
 
 Uso:
     pip install -r requirements.txt
-    python rodar_tudo.py
+    python rodar_tudo.py            # tudo; o D1 sozinho leva cerca de 40 min
+    python rodar_tudo.py --rapido   # D2 e D3 completos; do D1 só confere os números
 
-Os notebooks 00 a 05 do D1 e o 01 do D2 leem os logs WITSML do volume da Equinor no
-Databricks e só rodam lá; este script lista esses notebooks, mas não os executa.
+O D1 é executado pelo próprio D1/rodar_d1.py. Os notebooks 00 a 05a do D1 e o 01 do D2 leem
+os logs WITSML do volume da Equinor no Databricks e só rodam lá; este script lista esses
+notebooks, mas não os executa.
 """
 import subprocess
 import sys
@@ -18,13 +20,20 @@ RAIZ = Path(__file__).resolve().parent
 DADOS = RAIZ / "dados" / "Volve production data.xlsx"
 
 NOTEBOOKS = [
-    "D1/notebooks/10_usrop_reproducao.ipynb",
     "D2/notebooks/02_arps_exponencial_F-1C.ipynb",
     "D2/notebooks/03_reproducao_ng2022.ipynb",
     "D3/notebooks/02_crm_yousef2006.ipynb",
 ]
-SO_DATABRICKS = sorted(str(p.relative_to(RAIZ)) for p in (RAIZ / "D1/notebooks").glob("0*.ipynb")) + [
+SO_DATABRICKS = [f"D1/notebooks/{n}.ipynb" for n in
+                 ["00_setup", "01_catalogo_witsml", "01a_abrir_um_arquivo", "02_qualidade", "03_grade_profundidade",
+                  "04_metadados_bha", "05_relatorios_diarios", "05a_exportar_para_local"]] + [
     "D2/notebooks/01_leitura_metafile_witsml.ipynb"]
+
+
+def executar_d1(rapido):
+    """D1 tem o próprio roteiro de execução e de conferência (D1/rodar_d1.py)."""
+    cmd = [sys.executable, "rodar_d1.py"] + (["--conferir"] if rapido else [])
+    return subprocess.run(cmd, cwd=RAIZ / "D1", capture_output=True, text=True)
 
 
 def executar_notebook(rel):
@@ -88,7 +97,16 @@ def conferir():
 
 def main():
     falhas = 0
-    print("== Execução")
+    rapido = "--rapido" in sys.argv
+    print("== D1 (" + ("só conferência" if rapido else "execução completa, cerca de 40 min") + ")")
+    t0 = time.time()
+    r = executar_d1(rapido)
+    falhas += r.returncode != 0
+    print("\n".join("  " + l for l in r.stdout.strip().splitlines()))
+    print(f"  {'ok   ' if r.returncode == 0 else 'FALHA'} D1/rodar_d1.py ({time.time() - t0:.0f} s)")
+    if r.returncode != 0:
+        print(r.stderr[-2000:])
+    print("\n== Execução (D2 e D3)")
     for rel in NOTEBOOKS:
         t0 = time.time()
         r = executar_notebook(rel)
