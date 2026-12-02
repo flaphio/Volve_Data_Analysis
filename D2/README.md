@@ -39,11 +39,18 @@ No Databricks, com acesso ao catálogo `equinor_asa_volve_data_village`: importa
 ## Resultados (relatório do D2, F-1 C, teste cronológico)
 
 - Um passo à frente, o XGBoost teve o menor erro (RMSE de 61,88 m³/d, MAE de 43,78 m³/d, R² de 0,585), 34% abaixo do RMSE do Arps exponencial (93,71 m³/d, R² de 0,049). A Ridge ficou no meio (73,71 m³/d); LSTM (85,26 m³/d) e TCN (94,58 m³/d) não superaram a Ridge.
-- Os dois híbridos pioraram em relação às partes isoladas (Arps com resíduo de XGBoost: 125,89 m³/d; com resíduo de LSTM: 98,66 m³/d), porque o Arps ajustado no treino projeta um declínio que se afasta do patamar mantido pela injeção no teste.
+- Os híbridos com resíduo estático pioraram em relação às partes isoladas (Arps com resíduo de XGBoost: 125,89 m³/d; com resíduo de LSTM: 98,66 m³/d). O híbrido aditivo com resíduo dinâmico chegou a 72,27 m³/d e, ajustado por busca em grade, a 68,61 m³/d (R² de 0,490; 67,67 m³/d com as vazões negativas zeradas), ainda acima do XGBoost puro.
 - A divisão aleatória deu R² maior (0,636) com RMSE quase duas vezes maior (119,27 m³/d), sinal de que mede outra coisa.
 - Na previsão recursiva, XGBoost e LSTM empatam em 1 dia (47,43 e 46,70 m³/d); de 7 a 60 dias o XGBoost tem o menor RMSE (77,35 a 99,41 m³/d) e, em 60 dias, fica perto do Arps hiperbólico (102,44 m³/d).
+- Nos cinco produtores, o XGBoost teve RMSE menor que o Arps hiperbólico em quatro (no F-11, 133,68 versus 595,96 m³/d); no F-15 D o Arps foi melhor (34,14 versus 48,20 m³/d). Deixando um poço de fora, R² de 0,901 (RMSE 425,86 m³/d), versus 0,944 (RMSE 323,52 m³/d) na divisão aleatória entre poços.
+- O intervalo P10 a P90 da regressão quantílica cobriu 80,0% do teste do F-1 C. No SHAP, a vazão de óleo do dia anterior (OIL_LAG_1) domina. O agrupamento DTW separou os produtores em dois grupos (silhueta 0,198).
+- Apresentação: [`../docs/apresentacoes/D2_apresentacao.pptx`](../docs/apresentacoes/D2_apresentacao.pptx).
 
-Até 04/11, a reprodução de Ng et al. (2022) no F-14 bateu com o artigo no treino, na validação e no teste, mas não no caso cego dos últimos 25% (R² de −3,6 no SVR, contra 0,95 no artigo); a previsão do artigo depende do volume de gás do mesmo dia (tabelas `ng2022_*.csv`).
+Até 04/11, a reprodução de Ng et al. (2022) no F-14 bateu com o artigo no treino, na validação e no teste, mas não no caso cego dos últimos 25% (R² de −3,6 no SVR, versus 0,95 no artigo); a previsão do artigo depende do volume de gás do mesmo dia (tabelas `ng2022_*.csv`).
+
+## Relatório
+
+Relatório individual em inglês, formato de artigo (Elsevier): [`docs/relatorio/relatorio_D2.pdf`](docs/relatorio/relatorio_D2.pdf), versão Word `relatorio_D2.docx` e fonte LaTeX em `docs/relatorio/latex/`. As figuras do relatório saem do próprio notebook: `docs/relatorio/scripts/rodar_notebook_local.py` executa o notebook fora do Databricks com a planilha de `../dados/` e `gerar_figuras.py` grava as figuras em inglês em `docs/relatorio/figuras/`.
 
 ## Origem
 

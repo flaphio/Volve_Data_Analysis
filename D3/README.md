@@ -34,6 +34,19 @@ A versão de 04/11 (script de inspeção `notebooks/01_inspecao_dados_producao.p
 
 No Databricks, com acesso ao catálogo `equinor_asa_volve_data_village`: importar o notebook e executar. As saídas de cada etapa (tabelas em CSV e XLSX, gráficos em PNG, relatórios em TXT e HTML) vão para pastas `etapa_01_...` a `etapa_07_...` dentro da pasta de resultados definida no início do notebook. XGBoost, PyTorch e SHAP são usados quando instalados; sem eles o notebook usa HistGradientBoosting e pula a LSTM e o SHAP.
 
+## Resultados (saídas do notebook, 30/11)
+
+- Correlação com defasagem: as maiores são F-5 com F-14 (r = 0,60) e F-5 com F-12 (r = 0,58), ambas com defasagem zero; o F-11 tem r = 0,20 com o F-4 e 0,09 com o F-5.
+- CRM: maiores ganhos de F-5 para F-12 (λ = 0,359) e de F-4 para F-12 (0,282), seguidos de F-5 para F-14 (0,276) e F-4 para F-14 (0,189). Soma dos ganhos: 0,488 (F-4) e 0,663 (F-5), dentro da restrição. τ de 1 dia em quatro produtores e 6,48 dias no F-15 D; R² do ajuste de 0,375 (F-12), 0,378 (F-14) e abaixo de 0,031 nos demais. O F-5 ficou fora dos produtores por falta de observações completas.
+- Previsão do líquido (média dos produtores, 30% finais): RMSE de 1.021,8 m³/d na Ridge, 1.111,3 no gradient boosting e 1.175,5 na média do treino, todos com R² negativo. Na divisão aleatória o gradient boosting cai para 454,4 m³/d (59% abaixo da temporal).
+- XAI versus CRM: o injetor dominante da permutation importance coincide com o do CRM em 3 de 5 produtores na Ridge (F-12, F-14 e F-15 D) e em 2 de 4 no gradient boosting (F-1 C e F-12). Spearman agregado de 0,05 (Ridge) e −0,19 (gradient boosting).
+- Intervalos P10 a P90 (nominal de 80%): cobertura de 76% no F-1 C, 54% no F-14, 21% no F-12, 17% no F-15 D e 3% no F-11.
+- Apresentação: [`../docs/apresentacoes/D3_apresentacao.pptx`](../docs/apresentacoes/D3_apresentacao.pptx).
+
+## Relatório
+
+Relatório individual em inglês, formato de artigo (Elsevier): [`docs/relatorio/relatorio_D3.pdf`](docs/relatorio/relatorio_D3.pdf), versão Word `relatorio_D3.docx` e fonte LaTeX em `docs/relatorio/latex/`. As figuras do relatório saem do próprio notebook: `docs/relatorio/scripts/rodar_notebook_local.py` executa o notebook fora do Databricks com a planilha de `../dados/` (sem XGBoost, como na execução original) e `gerar_figuras.py` grava as figuras em inglês em `docs/relatorio/figuras/`. Os modelos de árvore podem variar um pouco entre versões do scikit-learn; os números do relatório são os da execução de 30/11.
+
 ## Origem
 
 Repositório `josepedro5443-collab/D3---Conectividade-injetor-produtor---Topicos-especiais-em-IA` e envio direto ao repositório do bloco (30/11). O notebook foi enviado como `Book d3 camp volve.ipynb` na raiz de `D3/` e foi movido para `notebooks/01_conectividade_crm_xai.ipynb` para seguir o padrão do bloco, sem mudança no código. Ao enviar uma versão nova, use o mesmo nome e a mesma pasta, para não duplicar o arquivo.

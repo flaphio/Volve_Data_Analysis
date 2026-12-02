@@ -1,4 +1,4 @@
-# dados/d1: dados derivados do Volve usados pelo D1
+# D1/dados: dados derivados do Volve usados pelo D1
 
 Arquivos exportados do Volve Data Village (Equinor, 2018) pelo notebook `D1/notebooks/05a_exportar_para_local.ipynb` e gerados pelos notebooks 05b a 15 do D1.
 

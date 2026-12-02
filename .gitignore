@@ -18,3 +18,7 @@ mlruns/
 
 # dados baixados por notebooks (USROP)
 **/dados_externos/
+
+# estado e saídas da execução local dos notebooks do D2 e D3 (scripts dos relatórios)
+**/scripts/estado_*.pkl
+**/scripts/saidas_notebook/

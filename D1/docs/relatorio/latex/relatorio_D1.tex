@@ -1,0 +1,289 @@
+\documentclass[3p,times,authoryear]{elsarticle}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,graphicx,booktabs,textcomp,url}
+\usepackage[hidelinks]{hyperref}
+\usepackage[section]{placeins}
+\graphicspath{{../figuras/}}
+\journal{Geoenergy Science and Engineering}
+\biboptions{authoryear}
+\begin{document}
+\begin{frontmatter}
+\title{Physics-based, data-driven and hybrid prediction of rate of penetration in unseen Volve wells: how much does machine learning gain once leakage is removed?}
+\author{Francisco Flavio de Brito Borges}
+\address{Programa de P\'os-Gradua\c{c}\~ao em Geof\'isica (CPGf), Universidade Federal do Par\'a, Bel\'em, Brazil}
+\begin{abstract}
+Machine learning (ML) models for rate of penetration (ROP) are usually reported with high accuracy, but most studies score them on samples drawn at random from the same wells used for training. This work asks whether ML and a hybrid that corrects the residual of the Bourgoyne-Young (B-Y) model reduce the mean absolute error (MAE) of ROP on Volve wells left out of training, and how many metres of a well from another drilling campaign are needed for any advantage to hold. A depth-based data set was built from the Volve WITSML archive and daily drilling reports: about 31 km drilled in 19 wellbores, resampled to 0.5 m, with bit diameter, pore pressure and mud density reconstructed and driller-controlled ROP flagged. Validation always leaves whole slots (main bore and sidetracks) out. On the common test wells the calibrated B-Y model reached 10.44 m/h and the best pure ML model 11.32 m/h; on the 2013-2014 campaign B-Y reached 8.39 m/h against 9.70 m/h for the best tuned ML model and 8.50 m/h for a hybrid with a linear corrector. A random 5-fold split made tree models look 68-74\% better than they are. The same picture holds on the public USROP benchmark once two leaks are removed: sidetracks treated as independent wells and a file labelled F-7 that contains F-9 data. With them removed, B-Y reached 12.81 m/h and XGBoost 13.20 m/h. XGBoost needed about 400 m from the start of a new hole section to match B-Y, and the gain was not distinguishable from zero. Only conformal intervals reached nominal coverage on new wells, and they were about 30\% narrower than those of B-Y.
+\end{abstract}
+\begin{keyword}
+Rate of penetration \sep Bourgoyne-Young \sep Machine learning \sep Hybrid model \sep Data leakage \sep Volve field
+\end{keyword}
+\end{frontmatter}
+
+\noindent\textit{Individual report, work D1 of block D (Volve), PPGGF0123 Special Topics in Processing, 2026.2. Code and results: \url{https://github.com/flaphio/Volve_Data_Analysis} (folder D1).}
+
+\section{Introduction}\label{sec:introduction}
+
+Rate of penetration (ROP) sets a large share of the time, and therefore the cost, of drilling a well. Two families of models predict it. Physical and empirical models relate ROP to weight on bit (WOB), rotary speed, bit diameter, depth and pressure through a small number of coefficients. The model of \citet{bourgoyne1974} is the best known: eight terms fitted by multiple regression on ln(ROP), originally used to choose drilling parameters and to detect abnormal pressure. Mechanical specific energy (MSE; \citealp{teale1965}) measures how efficiently the bit converts energy into rock removal and became a field surveillance tool \citep{dupriest2005}. Data-driven models learn the same relation from logs, and their use grew quickly in the last decade \citep{barbosa2019,ma2026}.
+
+
+The accuracy reported for ML models depends heavily on how they are tested. Recent studies report test R\textsuperscript{2} between 0.88 and 0.99 with random or k-fold splits of the samples \citep{huang2025,ma2025,elgaddafi2025,magzoub2026}, and hybrid models have also been ranked by five-fold cross-validation \citep{ren2023}. In some of them B-Y is used as the physical reference and loses by a wide margin: \citet{magzoub2026} report R\textsuperscript{2} of 0.58 for B-Y against more than 0.93 for three ML models, but with a random 80:20 split of 504 records from a single well. Drilling logs are strongly autocorrelated in depth, so a random split puts the neighbour of each test sample in the training set. \citet{jiao2024} observed exactly this: models trained on the upper part of an interval and tested on the lower part were far less accurate than models trained on a random split. \citet{tunkiel2021} created the USROP data set because published ROP results could not be compared or verified, and defined common test scenarios that include holding whole wells out. Outside petroleum, block cross-validation for structured data \citep{roberts2017} and the taxonomy of leakage of \citet{kapoor2023} make the same point: when the leak is removed, the advantage of complex models over simple ones often disappears.
+
+
+Hybrid models try to keep the generalization of the physical model and add the flexibility of ML. In the residual form, ML learns the error of the physical model \citep{karpatne2017,willard2023}. In horizontal wells of the Jimusar field, \citet{ren2023} found error compensation by ML to be the best option, and \citet{jiao2024} found the same with residual modelling on top of a modified B-Y in the Tarim Basin. \citet{he2026} went further and put MSE and a PDC bit model inside the loss of a neural network, then adapted it to a new block with a few samples. For a well that has just been spudded, the practical question is how much of the new well is needed before a model trained elsewhere becomes useful. \citet{pacis2023} pre-trained models on Volve and adapted them to wells of another field, and \citet{ambrus2025} tested quantile networks on complete well sections, several kilometres long, excluded from training. \citet{ma2026}, reviewing the field, list cross-well generalization and the lack of standard cross-well validation among its main open problems.
+
+
+The gap addressed here is therefore not a new model, but a comparison in which the physical model, ML and a hybrid share the same data, inputs and a validation that leaves whole slots out, and in which the amount of new-well data is varied explicitly. The question is: on Volve wells not seen in training, do ML models and a hybrid that corrects the residual of B-Y reduce the MAE of ROP relative to the calibrated physical model, and how many metres of a well from another drilling campaign are needed for that advantage to hold? The contributions are (i) a reproducible depth-based ROP data set from the raw Volve WITSML archive with bit diameter, pore pressure and driller-controlled ROP resolved; (ii) a comparison of B-Y, six ML models and three hybrids under slot-out validation, with the optimism of random splits measured on the same data; (iii) a re-analysis of USROP that identifies two leaks; and (iv) a transfer curve, explanation of the models against the B-Y exponents and calibrated prediction intervals.
+
+
+\section{Data}\label{sec:data}
+
+\subsection{Sources and licence}
+
+The Volve field (Norwegian North Sea, production 2008 to 2016) was released by Equinor and its partners in 2018 under the Equinor Open Data Licence \citep{equinor2018}. This work uses the real-time WITSML drilling logs and the daily drilling reports. The USROP benchmark \citep{tunkiel2021}, seven Volve wellbores in depth with 12 attributes and 198,928 rows, was used for the reproduction and for the comparison with the published scheme.
+
+
+\subsection{From WITSML logs to a 0.5 m grid}
+
+The archive holds 2,047 log groups, of which 257 contain ROP, WOB and rotary speed. They follow three unit conventions (for example ROP in m/h or m/s and WOB in kkgf, N or tonnes), so every channel was converted by its declared unit and never by its name. Groups were accepted when they had at least 200 on-bottom rows, 20 distinct ROP values and less than 95\% repeated ROP; 75 of 179 candidate groups passed. Time-indexed logs failed in general because ROP is computed per depth step and repeats for several seconds, so depth-indexed logs were used. Physical filters (ROP 0.5 to 150 m/h, WOB 1 to 400 kN, rotary speed 5 to 350 rpm, torque 0 to 80 kN$\cdot$m, mud density 0.8 to 2.5 g/cm\textsuperscript{3}) removed less than 1\% of on-bottom rows. The result is a 0.5 m grid with 62,000 bins, about 31 km drilled in 19 wellbores from 10 slots (Fig.~1). Where two log groups covered the same depth (33,581 bins), ROP differed by 0.1\% at the median and 9\% at the 90th percentile, so merging sources within a well was considered safe.
+
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=0.72\textwidth]{fig1_partition}
+\caption{Drilled length per wellbore on the 0.5 m grid, by role in the validation. Hatched parts are intervals flagged as driller-controlled ROP, excluded from training and from the main metric.}\label{fig:fig1}
+\end{figure}
+
+Bit diameter was reconstructed in almost every bin from five sources in order of priority: the BITSIZE channel, the USROP diameter, the hole diameter written in the daily reports for the interval drilled each day, bottom-hole assembly runs that passed a consistency check (bit smaller than the inner diameter of the last casing above) and filling between two intervals with the same diameter. The daily reports agreed with the BITSIZE channel in all 11,790 bins where both exist, and with USROP in 75\% of 5,114 bins. Most disagreements are short intervals at phase changes, but on F-15 between 1,381 and 2,536 m USROP \citep{tunkiel2021} gives 17\textonehalf{} in while the reports describe a 12\textonequarter{} in section from 1,416 m; the report was kept (1,072 bins corrected). Pore pressure came from 589 records in the reports (501 estimated, 88 measured, 0.85 to 1.36 g/cm\textsuperscript{3} equivalent), interpolated in depth well by well.
+
+
+In part of the data ROP stays at two or three values for hundreds of metres while WOB and rotary speed vary; on F-10 between 1,600 and 2,600 m it oscillates between 16.9 and 17.3 m/h with WOB from 2 to 30 kN. This is ROP fixed by the driller, for hole cleaning, and the reports mention drilling with a limit. Neither B-Y nor an ML model that treats ROP as a response applies there. A bin was flagged when, in a 20 m window, at least 80\% of values were within 3\% of the moving median. The flag covers 27.5\% of the grid (Table~1) and is excluded from training and from the main metric; results with all bins are kept in the repository.
+
+
+\subsection{Partition}
+
+The partition is by slot, so that a main bore and its sidetracks are never split between training and test (Table~1). Training uses six slots (F-4, F-5, F-7, F-9 with F-9 A, F-10, F-12). The common test of block D is F-14 and F-15 (with F-15 A and F-15 S). The new regime is the 2013-2014 campaign, absent from USROP: F-1 (with A, B and C), F-11 (A, B and T2) and F-15 D. Rotary speed at the bit is available in 94\% of the new-regime bins but in only 5\% of the training bins; elsewhere surface speed is used.
+
+
+\begin{table}[!htb]
+\caption{Partition by slot. Bins are 0.5\,m; the last column is the share of bins with rotary speed measured at the bit.}\label{tab:partition}
+\centering\small
+\begin{tabular}{@{}p{2.1cm}p{5.4cm}rrrr@{}}
+\toprule
+Set & Wellbores & Length (km) & Controlled ROP (\%) & Bins used & Bit RPM (\%)\\
+\midrule
+Training & F-4, F-5, F-7, F-9, F-9\,A, F-10, F-12 & 9.2 & 25 & 13\,842 & 5\\
+Common test & F-14, F-15, F-15\,A, F-15\,S & 4.7 & 14 & 8\,085 & 21\\
+New regime & F-1, F-1\,A, F-1\,B, F-1\,C, F-11\,A, F-11\,B, F-11\,T2, F-15\,D & 17.1 & 33 & 22\,980 & 94\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Methods}\label{sec:methods}
+
+All models receive only inputs that exist at the time of prediction: measured depth, WOB, rotary speed, torque, flow rate, equivalent circulating density (ECD), bit diameter and pore pressure. Nothing computed from ROP enters as a feature, which excludes MSE and any moving average of ROP. The target is ln(ROP) for B-Y, the neural networks and the hybrids. Each step below is a numbered notebook in \url{https://github.com/flaphio/Volve_Data_Analysis} (folder D1/notebooks, 06 to 15), and the script rodar\_tudo.py re-runs them and checks the numbers quoted here.
+
+
+\subsection{Bourgoyne-Young model}
+
+The B-Y model is written as
+
+
+\begin{equation}
+\ln \mathrm{ROP} = a_1 + \sum_{j=2}^{6} a_j\, x_j \label{eq:by}
+\end{equation}
+
+with x\textsubscript{2} and x\textsubscript{3} the normal compaction and undercompaction terms in depth, x\textsubscript{4} the pressure differential between ECD and pore pressure, x\textsubscript{5} = ln[(W/d)/4] the bit weight per inch of diameter and x\textsubscript{6} = ln(N/60) the rotary speed, in field units \citep{bourgoyne1974}. Bit wear (x\textsubscript{7}) and jet impact force (x\textsubscript{8}) are not available and the threshold (W/d)\textsubscript{t} is set to zero, so the model is used in reduced form. Measured depth replaces true vertical depth. Coefficients were fitted by least squares on the 13,842 training bins without controlled ROP, in three versions: free, constrained to positive a\textsubscript{2} to a\textsubscript{6}, and per phase, with one intercept a\textsubscript{1} for each bit diameter. The per-phase version is the physical reference in what follows. The two-parameter Bingham model was used only in the USROP reproduction, as in \citet{tunkiel2021}.
+
+
+\subsection{Machine learning and deep learning}
+
+Ridge regression (penalty chosen by internal validation) and k-nearest neighbours (k = 25, distance weighted) are the minimum references. Random forest (300 trees, minimum leaf 5; \citealp{breiman2001}) and XGBoost (600 trees, learning rate 0.03, depth 6; \citealp{chen2016}) are the main tabular models. A multilayer perceptron (two layers of 64, dropout 0.1) works on single bins and an LSTM with 32 units \citep{hochreiter1997} reads the inputs of the previous 20 m of the same continuous interval, without past ROP, so it cannot become autoregressive. Both networks use an L1 loss on ln(ROP), fixed epochs and an ensemble of three seeds. To answer the objection that ML lost because it was badly tuned, random forest and XGBoost were also tuned by a nested search: an outer loop leaves one training slot out and an inner loop chooses depth, minimum leaf, number of trees or feature fraction by slot-out validation on the remaining slots.
+
+
+\subsection{Hybrid model}
+
+The hybrid writes ln ROP = ln ROP\textsubscript{B-Y} + g(x), where g is learned on the residual of the per-phase B-Y. In each slot-out fold both B-Y and the corrector are refitted without the held-out slot, so that neither part sees it; the corrector learns the residual of B-Y on the remaining slots. Three correctors were tested: shallow XGBoost (depth 4, minimum leaf 20), random forest (minimum leaf 20) and Ridge.
+
+
+\subsection{Exploratory and unsupervised analysis}
+
+Spearman correlations and a principal component analysis of the operating variables describe the data. Drilling regimes were sought with k-means and Gaussian mixtures on ln(ROP), ln(MSE), WOB and torque, with $\mathrm{MSE} = W/A_b + 2\pi N T/(A_b\,\mathrm{ROP})$ \citep{teale1965}. Scaling and clustering were fitted on training only. Regimes are used to break down errors and never as a feature, because they use ROP.
+
+
+\subsection{Validation and transfer curve}
+
+Within training, every model is scored with one slot left out at a time; the two test sets are scored with models fitted on all training slots. A random 5-fold split of the same training bins is also reported, only to measure its optimism, defined as one minus the ratio of the two MAEs. MAE (m/h) decides; RMSE, MAPE and the weighted MAPE (WMAPE) are reported in the repository. For the transfer question, the first k metres (k = 0, 50, 100, 200 and 400, excluding controlled ROP) of each new-regime interval were added to training and the error was always measured after the first 400 m, so that all curves share the same evaluation interval. Two versions were run: the first metres of each wellbore (8 wellbores) and the first metres of each hole section, called phase here (11 wellbore-phase intervals with at least 100 m after the first 400 m). Four models were compared: B-Y from training, B-Y with its intercept shifted by the median residual in the k metres, XGBoost trained with weight 10 on the new bins, and the hybrid. A bootstrap over the 11 intervals gave 95\% intervals for the difference to B-Y.
+
+
+\subsection{Explanation and uncertainty}
+
+TreeSHAP values of XGBoost \citep{lundberg2017} and permutation importance on the test sets measure what the model uses and what still helps on new wells. Elasticities, the slope of ln ROP against ln x in the partial dependence between the 10th and 90th training percentiles, were compared with the B-Y exponents a\textsubscript{5} and a\textsubscript{6}. Ninety percent intervals came from four methods: quantile regression with XGBoost \citep{koenker1978}, the same quantiles widened by conformalized quantile regression calibrated on the slot-out scores of training (CQR; \citealp{romano2019}), empirical quantiles of the out-of-sample B-Y residual, and the spread of a three-seed LSTM ensemble \citep{lakshminarayanan2017}. Coverage was measured on the two test sets; the 0.90 coverage of the two calibrated methods on training is true by construction.
+
+
+\section{Results}\label{sec:results}
+
+\subsection{What drives ROP in the data}
+
+Without controlled ROP, the rank correlation of ROP with WOB is 0.02 and with rotary speed $-$0.04. The largest correlations are with depth ($-$0.33), bit diameter (0.24) and torque ($-$0.21). The first principal component of the operating variables (44\% of the variance) loads on depth (0.53), bit diameter ($-$0.49), flow rate ($-$0.39) and torque (0.39), that is, on the phase of the well; the second (20\%) loads on WOB (0.64) and flow rate (0.46). Each well occupies its own band in the PC1-PC2 plane, which is the well effect that makes slot-out validation necessary. Clustering found no natural number of groups (silhouette 0.30 to 0.37 for k from 2 to 8, BIC without an elbow). Four regimes were kept for their physical reading (Table~2). The agreement between k-means and the Gaussian mixture is moderate (adjusted Rand index 0.39), the regimes follow bit diameter (0.22) and not the well (0.03), and their mix changes between sets: 58\% of the new regime is in regime 2, against 38\% of training.
+
+
+\begin{table}[!htb]
+\caption{Drilling regimes (k-means, $k=4$, fitted on training): medians of each regime and share of the bins of each set.}\label{tab:regimes}
+\centering\small
+\begin{tabular}{@{}lrrrrrrc@{}}
+\toprule
+Regime & ROP (m/h) & MSE (MPa) & WOB (kN) & Torque (kN$\cdot$m) & Depth (m) & Bit (in) & Training / common / new (\%)\\
+\midrule
+0 Shallow, efficient & 29.7 & 90 & 40 & 8.3 & 1218 & 17\textonehalf & 33 / 42 / 15\\
+1 Shallow, high WOB & 30.3 & 151 & 118 & 13.8 & 1663 & 17\textonehalf & 16 / 7 / 19\\
+2 Deep, normal & 23.8 & 1182 & 72 & 20.2 & 3184 & 8\textonehalf & 38 / 30 / 58\\
+3 Deep, inefficient & 8.7 & 2804 & 74 & 19.4 & 3014 & 8\textonehalf & 14 / 22 / 9\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Calibrated physical model}
+
+The per-phase B-Y fit gave a\textsubscript{2} = 4.0 $\times$ 10\textsuperscript{$-$5}, a\textsubscript{3} = 6.9 $\times$ 10\textsuperscript{$-$5}, a\textsubscript{4} = 1.7 $\times$ 10\textsuperscript{$-$5}, a\textsubscript{5} = 0.0044 and a\textsubscript{6} = 0.55. All five came out positive without constraint, so the constrained version equals the free one. The WOB exponent is practically zero, in agreement with the null correlation above; the rotary speed exponent is within the usual range. B-Y beats a constant equal to the training median by about 20\% on the common test (10.44 against 12.99 m/h) and practically ties with it in the new regime (8.39 against 8.57 m/h). It follows the trend with depth and the changes of phase, but not the short-scale variation. Its largest error is in regime 3, where it overestimates ROP by a factor of about e\textsuperscript{1.0} $\approx$ 2.8. The lower MAE of the new regime reflects a narrower ROP range and not an easier problem; WMAPE is 33.8\% there and 46.9\% on the common test.
+
+
+\subsection{Machine learning and hybrids against the physical model}
+
+Table~3 and Fig.~2 compare all models. Within the training wells, with one slot out, XGBoost is 4\% below B-Y (15.88 against 16.58 m/h). On wells outside training no ML model is better than B-Y: on the common test the best pure ML model, the tuned random forest, is 8\% above (11.32 m/h) and in the new regime it is 16\% above (9.70 m/h). The nested search did not change the ranking, and within training the tuned models were worse than the fixed ones (17.43 and 17.39 m/h), a sign that no configuration is clearly better. The LSTM improves on the MLP (10.15 against 11.74 m/h in the new regime) but stays at the level of the tree models. The hybrid with a Ridge corrector improves the common test by 2\% (10.25 m/h) and ties in the new regime (8.50 m/h); flexible correctors improve the common test slightly and degrade the new regime by about 30\%. By regime, XGBoost and the XGBoost hybrid reduce the error where B-Y is worst (regime 3, from 12.94 to 11.02 and 11.22 m/h) but increase it in regime 2 (from 7.61 to 10.36 and 11.79 m/h), which dominates the new regime.
+
+
+\begin{table}[!htb]
+\caption{MAE (m/h) without driller-controlled ROP. Training wells are scored with one slot left out; test sets with models fitted on all training slots. WMAPE is given for the new regime. Best value per column in bold.}\label{tab:mae}
+\centering\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Model & Training (slot out) & Common test & New regime & WMAPE new (\%)\\
+\midrule
+Training median & 16.72 & 12.99 & 8.57 & 34.5\\
+Bourgoyne-Young per phase & 16.58 & 10.44 & \textbf{8.39} & \textbf{33.8}\\
+Ridge & 17.09 & 13.10 & 8.74 & 35.2\\
+KNN & 22.03 & 13.76 & 12.84 & n.a.\\
+Random forest & 16.52 & 11.62 & 10.21 & 41.1\\
+Random forest, nested search & 17.43 & 11.32 & 9.70 & n.a.\\
+XGBoost & \textbf{15.88} & 11.92 & 10.71 & 43.1\\
+XGBoost, nested search & 17.39 & 11.96 & 10.92 & n.a.\\
+MLP (3 seeds) & 21.30 & 12.27 & 11.74 & 47.3\\
+LSTM (3 seeds) & 17.23 & 11.77 & 10.15 & 40.9\\
+Hybrid B-Y + Ridge & 17.21 & \textbf{10.25} & 8.50 & 34.2\\
+Hybrid B-Y + random forest & 17.46 & 10.26 & 10.96 & 44.1\\
+Hybrid B-Y + XGBoost & 17.12 & 11.01 & 11.21 & 45.1\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=0.90\textwidth]{fig2_comparison}
+\caption{MAE of each model in the three sets, without driller-controlled ROP. The dashed line is the per-phase Bourgoyne-Young model; black points are models below it.}\label{fig:fig2}
+\end{figure}
+
+Four checks, run after the main experiments with the scripts in the report folder, did not change this ranking. They used XGBoost 3.4, with which the reference XGBoost gives 11.92 and 10.38 m/h on the two test sets, and five seeds changed it by about 0.2 m/h. An absolute-error objective, which matches the metric, gave 11.47 and 10.34 m/h; a log target, 11.74 and 13.66 m/h; depth within the current phase as an extra input, 11.72 and 9.98 m/h; and ln ROP\textsubscript{B-Y} as an input with the absolute-error objective, 10.81 and 11.13 m/h. A Ridge corrector trained on out-of-fold B-Y residuals was worse than the one in Table~3 (12.07 and 9.52 m/h). When driller-controlled intervals are kept in the test sets, a constant equal to the training median has the lowest MAE in the new regime (7.63 m/h), followed by Ridge (8.53 m/h) and B-Y (8.71 m/h), while tree models stay above 10 m/h; no model predicts a ROP fixed by the driller, which is why those intervals are excluded from the main metric.
+
+
+The random split tells a different story (Fig.~3a). On the same training bins, random 5-fold MAE was 4.57 m/h for random forest and 5.12 m/h for XGBoost, against 16.52 and 15.88 m/h with the slot left out, an optimism of 72\% and 68\%. KNN reached 74\%. Ridge changed by only 12\%, because a linear model cannot memorise the neighbouring bin.
+
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=0.88\textwidth]{fig3_validation}
+\caption{(a) MAE on the training wells with a random 5-fold split and with the slot left out; labels give the optimism. (b) MAE on USROP for Bourgoyne-Young and XGBoost under the published scheme and after removing the two leaks.}\label{fig:fig3}
+\end{figure}
+
+\subsection{Reproduction of USROP and two leaks}
+
+The leave-one-well-out scenario of \citet{tunkiel2021} was reproduced first. Gradient boosting reached 10.88 m/h against the published 10.73 m/h, and Bingham calibrated on the training wells reproduced the published value well by well (14.61 m/h in both). Calibrated on the test well itself, the same two-parameter model reached 9.36 m/h and beat gradient boosting in four of the seven wells. In the published scheme, the models of this work also favour ML: XGBoost with the 11 USROP inputs reached 9.80 m/h and B-Y per phase 11.93 m/h (with the F-15 diameter corrected). Two leaks explain this advantage (Fig.~3b). First, the scheme treats F-15 and F-15 S, and F-9 and F-9 A, as distinct wells although they share a slot; leaving the slot out raises XGBoost to 10.56 m/h and B-Y to 12.37 m/h. Second, the file labelled F-7 contains F-9 data. Between 301 and 633 m it matches the WITSML log of F-9 (ROP correlation 0.93, median difference 0.00 m/h) and not that of F-7 (correlation $-$0.19), and in the 6,147 rows with the same measured depth in both USROP files ROP and WOB are identical in 99.3\% of cases. The original WITSML logs of F-7 and F-9 share no values, so the duplication arose when the benchmark was assembled. With F-7 in the test fold, the answer is in the training set, which is why XGBoost reaches 2.95 m/h on F-7 against 22.9 m/h for B-Y. With the slot left out and F-7 treated together with F-9, B-Y reached 12.81 m/h and XGBoost 13.20 m/h; without scoring F-7, 12.19 and 12.31 m/h.
+
+
+\subsection{How much of the new well is needed}
+
+Adding the first metres of each new wellbore helped no model. B-Y from training gave 8.05 m/h; XGBoost went from 10.26 m/h with no new data to 9.33 m/h with 400 m, and the hybrid and the recalibrated B-Y were worse than B-Y at every k above zero. The first metres of a wellbore belong to a different phase (diameter and formation) from the interval evaluated. Per phase, the picture changes for XGBoost (Fig.~4a): its MAE falls from 10.53 m/h without new data to 7.74 m/h with 400 m, against 8.04 m/h for B-Y. The difference to B-Y, with its bootstrap interval, is +2.49 m/h (0.43 to 4.16) without new data, +0.66 m/h ($-$0.92 to 2.17) with 200 m and $-$0.31 m/h ($-$2.03 to 0.91) with 400 m, with a bootstrap probability of 0.66 of being better (Fig.~4b). With 400 m the result was not sensitive to the weight of the new bins (8.13, 7.74 and 7.83 m/h for weights 1, 10 and 50). Shifting the B-Y intercept with a few metres made it much worse (14.18 m/h with 100 m), and the hybrid stayed above B-Y at all k.
+
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=0.88\textwidth]{fig4_transfer}
+\caption{Transfer to the 2013-2014 wells using the first metres of each hole section. (a) MAE after the first 400 m of 11 well-phase intervals. (b) Difference to the Bourgoyne-Young model fitted on training, with 95\% bootstrap intervals over the 11 intervals.}\label{fig:fig4}
+\end{figure}
+
+\subsection{What the models learned}
+
+Depth dominates XGBoost, with a mean $|$SHAP$|$ of 10.96 m/h on training against 3.45 m/h for torque and at most 2.28 m/h for the other inputs (Fig.~5a). On the new regime, permuting depth, flow rate, rotary speed, torque and pore pressure increases the error, but permuting ECD, WOB and bit diameter reduces it slightly ($-$0.12, $-$0.04 and $-$0.08 m/h): what the model learned from those inputs on training does not hold on the new wells (Fig.~5b). The elasticity of ROP to WOB is 0.05 in XGBoost and 0.004 in B-Y, so physics and ML agree that WOB explains almost nothing in these data. For rotary speed XGBoost gives 0.19, a third of the B-Y exponent of 0.55. Flow rate has a negative elasticity ($-$0.14, and $-$0.56 within the 8\textonehalf{} in phase), opposite to the expected effect of bottom-hole cleaning (Fig.~5c).
+
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=0.90\textwidth]{fig5_xai}
+\caption{Explanation of XGBoost. (a) Mean absolute TreeSHAP value on training. (b) Increase in MAE in the new regime when each input is permuted; grey bars are inputs whose permutation reduces the error. (c) Elasticity of ROP from partial dependence and the Bourgoyne-Young exponents.}\label{fig:fig5}
+\end{figure}
+
+Extrapolation does not explain the loss of XGBoost: only 16\% of the new-regime bins fall outside the 0.5 to 99.5 percentile range of training, mostly because of pore pressure, and inside the range XGBoost is still worse than B-Y (10.49 against 8.25 m/h). The error is one of level, not of shape. In the new regime XGBoost correlates better with measured ROP than B-Y (0.36 against 0.16), but its mean prediction is 19.5 m/h for a measured mean of 24.8 m/h, 22\% low, while B-Y predicts 22.2 m/h. The mean SHAP contribution of depth falls from +0.5 m/h on training to $-$7.5 m/h on the new regime: the model carries the ROP-depth profile of the training wells into wells drilled years later. Fig.~6 shows this on F-11 T2, where XGBoost falls to a few metres per hour between 3,000 and 3,900 m while B-Y stays near the measured level. Correcting only the level of XGBoost with the first k metres of each phase did not help (18.4 m/h with 50 m, 11.9 m/h with 400 m).
+
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=0.85\textwidth]{fig6_f11t2}
+\caption{Measured ROP, Bourgoyne-Young and XGBoost along F-11 T2 (new regime), with the XGBoost 90\% conformal interval. Driller-controlled intervals are omitted and model curves are smoothed with a 20 m moving median.}\label{fig:fig6}
+\end{figure}
+
+\subsection{Uncertainty}
+
+Quantile XGBoost and the LSTM ensemble covered far less than they promised on new wells: 0.58 and 0.51 in the new regime for a nominal 0.90 (Fig.~7). The ensemble measures only the disagreement between seeds (median standard deviation 3.4 m/h) and not the change of well. Conformal calibration widened each end of the quantile interval by a factor of 2.11 and restored coverage, with margin (0.98 on both test sets). The B-Y residual quantiles also covered (0.94 and 0.99), but with intervals 30\% wider in the new regime (85.3 against 59.8 m/h). This narrower calibrated interval is the only clear advantage of ML found in this work. As a point predictor, the median of quantile XGBoost reached 11.26 m/h in the new regime, in line with the other tree models.
+
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=0.80\textwidth]{fig7_coverage}
+\caption{Coverage and mean width of the 90\% prediction intervals on the two test sets. The dashed line is the nominal coverage.}\label{fig:fig7}
+\end{figure}
+
+\section{Discussion}\label{sec:discussion}
+
+\subsection{Why machine learning does not beat the physical model on new wells}
+
+The answer to the first half of the question is negative and robust: across six ML models, three hybrids, fixed and tuned hyperparameters, and the two test sets, nothing reduced the MAE of the per-phase B-Y model by a relevant margin on wells outside training. The explanation lies in the data more than in the algorithms. In these wells the operating parameters explain little of ROP once the phase is known (Spearman 0.02 for WOB, B-Y exponent 0.004), while depth, diameter and formation, which change between wells and campaigns, explain most of it. A flexible model fits the depth profile of the training wells and transfers it as a level error to a new campaign; the physical model, with few parameters and one intercept per diameter, carries less of that profile. This agrees with the review of \citet{ma2026}, which describes high accuracy of data-driven models within one well or adjacent wells and limited transfer when depth, lithology or parameter distributions change, and with the observation of \citet{jiao2024} that sequential splits are much harder than random ones.
+
+
+\subsection{Validation as the main source of disagreement with the literature}
+
+The ML advantage reported in many recent ROP studies \citep{ren2023,huang2025,ma2025,elgaddafi2025,magzoub2026} was obtained with random or k-fold splits of samples, which this work shows to be 68 to 74\% optimistic for tree models on Volve. The study by \citet{elgaddafi2025} is the closest in data, with five Volve wells and a random 80:20 split, and its test R\textsuperscript{2} of 0.88 should be read in that light. Even a public benchmark designed to avoid this problem \citep{tunkiel2021} leaked through sidetracks of the same slot and a duplicated file, and it also carries a wrong bit diameter on F-15. Once both leaks were removed, the USROP result matched the result of the new data set, which gives two independent lines of evidence for the same answer. These are instances of leakage through non-independent groups and duplicated samples in the sense of \citet{kapoor2023}, and the remedy is the one proposed by \citet{roberts2017}: split by the structure that generates the dependence, here the slot.
+
+
+\subsection{Physical consistency, transfer and hybrids}
+
+Explanation partly supports the physics. ML and B-Y agree that WOB has almost no effect, and both give rotary speed a positive effect, although ML gives it a third of the B-Y size. The negative effect of flow rate contradicts the physics of bottom-hole cleaning and is most likely confounding with phase: high flow rates belong to the shallow, large-diameter sections, where depth and diameter also differ. Permutation on new wells shows that ECD, WOB and diameter encode training-specific patterns rather than drilling mechanics. On transfer, about 400 m from the start of a new phase were needed for XGBoost to match B-Y, and even then the gain was not distinguishable from zero; this is consistent with the need for target-domain data reported for few-shot transfer \citep{he2026} and with the benefit of formation-specific training reported by \citet{ambrus2025}. Recalibrating B-Y with a few metres made it worse, probably because the start of each phase is the shoe-track and leak-off test interval, with ROP that does not represent the rest of the section. The residual hybrid, preferred by \citet{ren2023} and \citet{jiao2024} under sample splits, helped here only with a linear corrector and only on the common test; a flexible corrector inherited the level error of the ML model.
+
+
+\subsection{Uncertainty and practical use}
+
+Honest intervals are wide: on a new well, ROP could only be predicted within a factor of about two to three. Uncalibrated methods (quantile regression and deep ensembles) were overconfident because they ignore the change of well, which is the dominant source of error. The opposite problem appears in \citet{ambrus2025}, whose P10 to P90 interval contained more than 99.6\% of the values, more than the nominal 80\%. In both cases coverage has to be checked on wells outside training. For practice, the results suggest using a calibrated B-Y per phase as the default prediction in a new well, conformal ML intervals when a narrower range is needed, and retraining ML only after several hundred metres of the current phase.
+
+
+\subsection{Limitations}
+
+B-Y was used in reduced form, without bit wear and jet impact force, and with measured instead of vertical depth. Pore pressure comes from daily reports, about one value per day and mostly estimated. Rotary speed at the bit exists in only 5\% of the training bins, so downhole motor contributions are missing there. The transfer curve uses 11 intervals from a single campaign, and the deep learning models used fixed epochs without early stopping. Lithology from mud logs was not used, and it would probably help both B-Y and ML through the formation drillability.
+
+
+\section{Conclusions}\label{sec:conclusions}
+
+On Volve wells not used in training, neither machine learning (Ridge, KNN, random forest, XGBoost, MLP, LSTM) nor a residual hybrid reduced the MAE of ROP in a relevant way relative to a Bourgoyne-Young model calibrated per phase. The best tuned ML model was 8\% worse on the common test and 16\% worse on the 2013-2014 campaign. The reason is a level error: ML transfers the ROP-depth profile of the training wells to the new ones. The first metres of a new well do not help, because they belong to another phase; about 400 m from the start of the current phase were needed for XGBoost to tie with B-Y, without a significant gain. Random splits overstated tree models by about 70\%, and the USROP benchmark contains two leaks that create its published ML advantage. The useful contribution of ML here was in uncertainty: conformal intervals reached nominal coverage on new wells and were 30\% narrower than those of the physical model. ROP studies that report accuracy should split by well or slot, including sidetracks, and compare against a calibrated physical model.
+
+
+\section*{Declarations}
+
+\textbf{Data and code availability.} Volve data are available from Equinor under the Equinor Open Data Licence (\url{https://www.equinor.com/energy/volve-data-sharing}); the data belong to Equinor, ExxonMobil, Bayerngas and the Norwegian Offshore Directorate. USROP is available at \url{https://hdl.handle.net/11250/2731307}. Notebooks, derived tables and figures are at \url{https://github.com/flaphio/Volve_Data_Analysis} (folder D1).
+
+
+\textbf{Use of AI tools.} An AI assistant (Claude, Anthropic) was used to draft and revise the text of this report from the author's notebooks, tables and research log, and to search the literature. Every number was checked against the result tables of the repository and every reference against its source. The use is recorded in the AI log of the course PPGGF0011. The author is responsible for the content.
+
+
+\textbf{Competing interests.} The author declares no competing interests.
+
+
+\bibliographystyle{elsarticle-harv}
+\bibliography{refs}
+\end{document}

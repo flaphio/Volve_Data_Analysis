@@ -70,7 +70,7 @@ Bingham com só dois parâmetros, quando calibrado no próprio poço, supera o G
 
 ## Base de modelagem (notebooks 05b e 06, 23/11)
 
-A partir daqui tudo roda localmente. Uma célula no Databricks exportou para `dados/d1/` a grade de 0,5 m (`rop_md_05m`, 62.000 bins, 31 km), as corridas de BHA (`corridas_broca`), as leituras brutas do canal BITSIZE (9 grupos de log, 74.960 linhas) e os 1384 relatórios diários em HTML dos poços F.
+A partir daqui tudo roda localmente. Uma célula no Databricks exportou para `D1/dados/` a grade de 0,5 m (`rop_md_05m`, 62.000 bins, 31 km), as corridas de BHA (`corridas_broca`), as leituras brutas do canal BITSIZE (9 grupos de log, 74.960 linhas) e os 1384 relatórios diários em HTML dos poços F.
 
 Diâmetro da broca, por ordem de prioridade: canal BITSIZE; diâmetro do USROP nos 7 poços que ele cobre; relatório diário (`Hole Dia (in)` no intervalo perfurado em cada dia); corrida de BHA que passe nas checagens; preenchimento entre dois trechos com o mesmo diâmetro; diâmetro dominante do grupo de log. Com isso a base fica com diâmetro em praticamente 100% dos bins (só 26 m sem diâmetro no F-11 B, F-11 T2 e F-15).
 
@@ -78,7 +78,7 @@ O relatório diário concorda com o canal BITSIZE em 100% dos 11.790 bins em que
 
 A checagem das corridas barrou a "15/9-F-1 - 3" (17,5 pol entre 2605 e 3632 m), que contradiz o canal BITSIZE (8,5 pol no mesmo trecho).
 
-Pressão de poros: 589 registros nos relatórios (501 estimados, 88 medidos), cerca de um por dia, entre 0,85 e 1,36 g/cm3. Fica em `dados/d1/ddr_pressao_poros.csv` para o termo de pressão de Bourgoyne-Young, interpolado em profundidade.
+Pressão de poros: 589 registros nos relatórios (501 estimados, 88 medidos), cerca de um por dia, entre 0,85 e 1,36 g/cm3. Fica em `D1/dados/ddr_pressao_poros.csv` para o termo de pressão de Bourgoyne-Young, interpolado em profundidade.
 
 Partição, sempre pelo slot inteiro: treino F-4, F-5, F-7, F-9 (com F-9 A), F-10, F-12 (9,2 km); teste comum do bloco F-14 e F-15 (com F-15 A e F-15 S, 4,7 km); novo regime, campanha 2013-14, F-1 (com A, B e C), F-11 (A, B e T2) e F-15 D (17,1 km). Nenhum slot aparece em treino e teste. O F-15 D está no slot do F-15, mas os dois ficam fora do treino. O F-11 é treino no CSV do bloco e novo regime no D1; como D2 e D3 usam o F-11 só na produção, não há vazamento entre trabalhos, mas o CSV precisa ser atualizado com o bloco.
 
@@ -105,7 +105,7 @@ Regimes: K-means e GMM sobre ln(ROP), ln(MSE), WOB e torque, escala e modelos aj
 | 2 fundo normal | 23,8 | 1182 | 72 | 20,2 | 3184 | 8,5 |
 | 3 fundo ineficiente | 8,7 | 2804 | 74 | 19,4 | 3014 | 8,5 |
 
-ARI entre K-means e GMM de 0,39, entre regime e diâmetro de 0,22 e entre regime e poço de 0,03: os grupos são só em parte robustos ao método, refletem a fase do poço e não são um rótulo de poço. A composição muda entre conjuntos: o novo regime tem 58% no regime 2, contra 38% no treino, e o teste comum tem 42% no regime 0. Essa mudança de distribuição é um dos motivos esperados para o ML perder desempenho no poço novo. Os rótulos ficam em `dados/d1/regimes_d1.csv.gz` e servem para separar o erro por regime; não entram como atributo, porque usam a ROP.
+ARI entre K-means e GMM de 0,39, entre regime e diâmetro de 0,22 e entre regime e poço de 0,03: os grupos são só em parte robustos ao método, refletem a fase do poço e não são um rótulo de poço. A composição muda entre conjuntos: o novo regime tem 58% no regime 2, contra 38% no treino, e o teste comum tem 42% no regime 0. Essa mudança de distribuição é um dos motivos esperados para o ML perder desempenho no poço novo. Os rótulos ficam em `D1/dados/regimes_d1.csv.gz` e servem para separar o erro por regime; não entram como atributo, porque usam a ROP.
 
 ## Bourgoyne-Young (notebook 08)
 
@@ -123,7 +123,7 @@ MAE (m/h), sem ROP controlada; treino com um slot de fora, testes com o ajuste n
 
 O modelo físico ganha da mediana constante no teste comum (cerca de 20%) e praticamente empata no novo regime. Ele acompanha a tendência com a profundidade e as trocas de fase, mas não a variação de curto prazo. O erro é maior no regime 3 (fundo ineficiente), onde B-Y superestima a ROP em média por um fator de e^1,0 ≈ 2,8; esse é o espaço que o híbrido pode ocupar. O MAE do novo regime é menor que o dos outros conjuntos porque a ROP ali varia menos, e não porque o problema seja mais fácil; por isso o WMAPE também é reportado (33,8% no novo regime, 46,9% no teste comum).
 
-As predições, inclusive as feitas com o slot de fora no treino, ficam em `dados/d1/pred_by.csv.gz` e são a entrada do híbrido.
+As predições, inclusive as feitas com o slot de fora no treino, ficam em `D1/dados/pred_by.csv.gz` e são a entrada do híbrido.
 
 ## ML clássico (notebook 09)
 
@@ -152,7 +152,7 @@ Nos poços que não estão no treino, nenhum modelo de ML supera o Bourgoyne-You
 
 ## Deep learning (notebook 11)
 
-MLP (duas camadas de 64, dropout 0,1) sobre o bin isolado e LSTM (32 unidades) sobre as entradas dos últimos 20 m (40 bins) do mesmo trecho contínuo, sem a ROP passada, para não virar autorregressão. Alvo ln(ROP) com perda L1; ensemble de 3 sementes, épocas fixas (60 e 25). O desvio entre sementes fica em `dados/d1/pred_dl.csv.gz` para o passo de incerteza.
+MLP (duas camadas de 64, dropout 0,1) sobre o bin isolado e LSTM (32 unidades) sobre as entradas dos últimos 20 m (40 bins) do mesmo trecho contínuo, sem a ROP passada, para não virar autorregressão. Alvo ln(ROP) com perda L1; ensemble de 3 sementes, épocas fixas (60 e 25). O desvio entre sementes fica em `D1/dados/pred_dl.csv.gz` para o passo de incerteza.
 
 MAE sem ROP controlada: MLP 21,30 (treino, slot de fora), 12,27 (teste comum) e 11,74 (novo regime); LSTM 17,23, 11,77 e 10,15. A LSTM empata com o Random Forest e o MLP fica pior que todos os modelos de árvore. O contexto em profundidade da LSTM ajuda em relação ao MLP (de 11,74 para 10,15 no novo regime), mas não a leva abaixo do B-Y.
 

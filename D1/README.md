@@ -25,17 +25,17 @@ Os números de cada etapa, as decisões e as limitações estão em `docs/diario
 | Modelo físico | Bourgoyne-Young reduzido (termos de compactação, pressão de poros, diferencial de pressão, WOB/d e rotação), ajustado em ln(ROP) com a1 por diâmetro de broca; energia mecânica específica (MSE) de Teale só para descrever regimes |
 | Supervisionado | Ridge e KNN (referência mínima), Random Forest, XGBoost, MLP, LSTM sobre os últimos 20 m de entradas; híbrido com ML no resíduo do B-Y |
 | Não supervisionado | PCA das variáveis de operação; K-means e GMM sobre ROP, MSE, WOB e torque (regimes de perfuração) |
-| XAI | SHAP (TreeSHAP do XGBoost), importância por permutação nos testes, dependência parcial de WOB, rotação e vazão contra os expoentes do B-Y |
+| XAI | SHAP (TreeSHAP do XGBoost), importância por permutação nos testes, dependência parcial de WOB, rotação e vazão versus os expoentes do B-Y |
 | Incerteza | regressão quantílica com XGBoost, correção conforme calibrada com o slot de fora, quantis do resíduo do B-Y, deep ensemble da LSTM; cobertura do intervalo de 90% |
 | Validação | slot inteiro de fora (sidetracks juntos); divisão aleatória só para medir o otimismo; teste comum do bloco; novo regime; curva de transferência com 0 a 400 m do poço novo; busca de hiperparâmetros aninhada |
 | Métricas | MAE (decisão), RMSE, MAPE, WMAPE |
 
 ## Dados, licença e atribuição
 
-- **Volve Data Village (Equinor, 2018)**: https://equinor.com/energy/volve-data-sharing. Descrição do conjunto na SEG Wiki: https://wiki.seg.org/wiki/The_North_Sea_Volve_Data_Village. Os logs WITSML em tempo real e os relatórios diários de perfuração foram lidos do volume `equinor_asa_volve_data_village` no Databricks (notebooks 00 a 05a). A grade de 0,5 m, as corridas de BHA, o canal BITSIZE e os 1.384 relatórios diários dos poços F foram exportados uma vez para `../dados/d1/`; daí em diante tudo roda localmente.
+- **Volve Data Village (Equinor, 2018)**: https://equinor.com/energy/volve-data-sharing. Descrição do conjunto na SEG Wiki: https://wiki.seg.org/wiki/The_North_Sea_Volve_Data_Village. Os logs WITSML em tempo real e os relatórios diários de perfuração foram lidos do volume `equinor_asa_volve_data_village` no Databricks (notebooks 00 a 05a). A grade de 0,5 m, as corridas de BHA, o canal BITSIZE e os 1.384 relatórios diários dos poços F foram exportados uma vez para `dados/`; daí em diante tudo roda localmente.
 - **USROP** (Tunkiel et al., 2021), conjunto de referência de ROP da Universidade de Stavanger: https://hdl.handle.net/11250/2731307, dados em https://github.com/AndrzejTunkiel/USROP. Clonado pelo notebook 10 em `dados_externos/` (fora do Git).
 
-Os dados do Volve pertencem a Equinor (operadora), ExxonMobil e Bayerngas (parceiras) e à Norwegian Petroleum Directorate (hoje Sodir), e são publicados pela Equinor ASA. Desde setembro de 2020 valem os termos da Equinor Open Data Licence, que substituiu a CC BY-NC-SA 4.0 original: uso livre para fins acadêmicos e de pesquisa, proibida a revenda e obrigatória a atribuição aos donos dos dados quando compartilhados. Os termos completos estão na página da Equinor acima e o texto que acompanha os arquivos está em `../dados/license.txt`. Os dados são fornecidos "como estão" e podem conter erros (este trabalho documenta alguns, no diário de bordo). Os arquivos em `../dados/d1/` são derivados do Volve e seguem a mesma licença; este repositório não tem fim comercial.
+Os dados do Volve pertencem a Equinor (operadora), ExxonMobil e Bayerngas (parceiras) e à Norwegian Petroleum Directorate (hoje Sodir), e são publicados pela Equinor ASA. Desde setembro de 2020 valem os termos da Equinor Open Data Licence, que substituiu a CC BY-NC-SA 4.0 original: uso livre para fins acadêmicos e de pesquisa, proibida a revenda e obrigatória a atribuição aos donos dos dados quando compartilhados. Os termos completos estão na página da Equinor acima e o texto que acompanha os arquivos está em `../dados/license.txt`. Os dados são fornecidos "como estão" e podem conter erros (este trabalho documenta alguns, no diário de bordo). Os arquivos em `dados/` são derivados do Volve e seguem a mesma licença; este repositório não tem fim comercial.
 
 Partição, sempre pelo slot inteiro: treino F-4, F-5, F-7, F-9 (com F-9 A), F-10, F-12; teste comum F-14 e F-15 (com F-15 A e F-15 S); novo regime F-1 (com A, B e C), F-11 (A, B e T2) e F-15 D. Em 27,5% da base a ROP foi fixada pelo sondador (coluna `rop_controlada`); esses trechos ficam fora do treino e a métrica principal é calculada sem eles.
 
@@ -46,7 +46,7 @@ pip install -r requirements.txt
 python rodar_d1.py
 ```
 
-`rodar_d1.py` executa os notebooks locais na ordem abaixo e confere os números principais. Tempo total de cerca de 40 minutos num notebook comum, a maior parte nos notebooks 09b, 10b, 11 e 13. Os notebooks 00 a 05a só rodam no Databricks e não precisam ser refeitos, porque o que eles exportam está em `../dados/d1/`.
+`rodar_d1.py` executa os notebooks locais na ordem abaixo e confere os números principais. Tempo total de cerca de 40 minutos num notebook comum, a maior parte nos notebooks 09b, 10b, 11 e 13. Os notebooks 00 a 05a só rodam no Databricks e não precisam ser refeitos, porque o que eles exportam está em `dados/`.
 
 Ordem: 10, 05b, 06, 07, 08, 09, 09b, 10b, 11, 12, 13, 14, 15. O 10 vem primeiro porque clona o USROP, cujo diâmetro de broca o 06 usa.
 
@@ -56,12 +56,12 @@ Ordem: 10, 05b, 06, 07, 08, 09, 09b, 10b, 11, 12, 13, 14, 15. O 10 vem primeiro 
 |---|---|---|---|
 | `00_setup` | caminhos, schema e funções comuns (chamado com `%run`) | Databricks | |
 | `01_catalogo_witsml` | catálogo dos cabeçalhos dos ~7.150 XMLs de log | Databricks | tabela `catalogo_logs` |
-| `01a_abrir_um_arquivo` | abre um XML, converte unidades e plota ROP contra profundidade | Databricks | figura 01 |
+| `01a_abrir_um_arquivo` | abre um XML, converte unidades e plota ROP versus profundidade | Databricks | figura 01 |
 | `02_qualidade` | padronização de unidades e qualidade por amostra | Databricks | tabela `qualidade_logs` |
 | `03_grade_profundidade` | broca no fundo, filtros físicos e grade de 0,5 m | Databricks | tabelas `rop_md_bruto`, `rop_md_05m` |
 | `04_metadados_bha` | corridas de BHA: diâmetro, motor, RSS, jatos | Databricks | tabelas `metadados_xml`, `corridas_broca` |
 | `05_relatorios_diarios` | inventário dos relatórios diários | Databricks | |
-| `05a_exportar_para_local` | exporta o que os notebooks locais precisam | Databricks | `../dados/d1/` |
+| `05a_exportar_para_local` | exporta o que os notebooks locais precisam | Databricks | `dados/` |
 | `05b_ddr_local` | diâmetro do poço, pressão de poros e densidade da lama dos relatórios diários | local | `ddr_*.csv` |
 | `06_base_modelagem` | diâmetro por bin, ROP controlada, partição e base final | local | `base_d1.csv.gz`, `particao_d1.csv`, figura 02 |
 | `07_exploratoria_regimes` | descritiva, correlações, PCA, MSE, regimes | local | figuras 03 a 08 |
@@ -73,10 +73,10 @@ Ordem: 10, 05b, 06, 07, 08, 09, 09b, 10b, 11, 12, 13, 14, 15. O 10 vem primeiro 
 | `11_deep_learning` | MLP e LSTM, ensemble de 3 sementes (cerca de 7 min) | local | `dl_metricas.csv`, `pred_dl.csv.gz` |
 | `12_hibrido` | B-Y corrigido por ML no resíduo; comparação de todos os modelos | local | `comparacao_*.csv`, `pred_hibrido.csv.gz`, figura 13 |
 | `13_transferencia` | curva de transferência por poço e por fase, bootstrap, peso (cerca de 5 min) | local | `transferencia_*.csv`, figura 16 |
-| `14_xai` | SHAP, permutação, dependência parcial, extrapolação, nível contra forma | local | `xai_*.csv`, figuras 17 e 18 |
+| `14_xai` | SHAP, permutação, dependência parcial, extrapolação, nível versus forma | local | `xai_*.csv`, figuras 17 e 18 |
 | `15_incerteza` | intervalos de 90% e cobertura | local | `incerteza_cobertura.csv`, `pred_intervalos.csv.gz`, figura 19 |
 
-Pastas: `notebooks/`, `results/figuras/` (numeradas na ordem da apresentação), `results/tabelas/`, `docs/diario_de_bordo.md`. Os dados intermediários ficam em `../dados/d1/`.
+Pastas: `notebooks/`, `results/figuras/` (numeradas na ordem da apresentação), `results/tabelas/`, `docs/diario_de_bordo.md` e `docs/relatorio/` (relatório em inglês, PDF, Word e fonte LaTeX; `gerar_figuras.py` refaz as figuras a partir das tabelas). Os dados intermediários ficam em `dados/`. O USROP é clonado pelo notebook 10 em `dados_externos/`, fora do Git.
 
 ## Limitações
 

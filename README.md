@@ -23,7 +23,7 @@ Pergunta do bloco: **o ML ganha do modelo físico, e o XAI recupera a física?**
 | Fonte | Usada por | Onde está |
 |---|---|---|
 | Volve production data (produção e injeção diárias) | D2, D3 | [`dados/Volve production data.xlsx`](dados/) e volume do Databricks |
-| Volve WITSML real-time drilling data e relatórios diários de perfuração | D1 | volume `equinor_asa_volve_data_village` no Databricks; o que o D1 usa foi exportado uma vez para [`dados/d1/`](dados/d1/) |
+| Volve WITSML real-time drilling data e relatórios diários de perfuração | D1 | volume `equinor_asa_volve_data_village` no Databricks; o que o D1 usa foi exportado uma vez para [`D1/dados/`](D1/dados/) |
 | USROP, conjunto de referência de ROP (Tunkiel et al., 2021) | D1 | clonado de github.com/AndrzejTunkiel/USROP pelo notebook `D1/notebooks/10_usrop_reproducao.ipynb`, fora do Git |
 
 Fonte: Volve Data Village, https://equinor.com/energy/volve-data-sharing (descrição na SEG Wiki: https://wiki.seg.org/wiki/The_North_Sea_Volve_Data_Village). Os dados pertencem a Equinor (operadora), ExxonMobil e Bayerngas (parceiras) e à Norwegian Petroleum Directorate (hoje Norwegian Offshore Directorate, Sodir) e são publicados pela Equinor ASA. Desde setembro de 2020 valem os termos da Equinor Open Data Licence, que substituiu a CC BY-NC-SA 4.0 original e se aplica retroativamente a todos os arquivos: uso livre para fins acadêmicos e de pesquisa, revenda proibida e atribuição obrigatória aos donos dos dados quando compartilhados. O texto que acompanha os arquivos está em [`dados/license.txt`](dados/license.txt). Os dados são fornecidos "como estão" e podem conter erros.
@@ -52,8 +52,10 @@ requirements.txt          dependências dos três trabalhos
 rodar_tudo.py             executa e confere tudo o que roda fora do Databricks
 .gitignore
 compartilhado/splits/     partição por poço comum ao bloco
-dados/                    dados de produção do Volve (D2, D3), dados derivados do D1 (dados/d1) e licença
-docs/                     auditoria, galeria de resultados e apresentação do bloco (situação de 04/11)
+dados/                    dados de produção do Volve (D2, D3), dados derivados do D1 (D1/dados) e licença
+docs/                     auditoria e galeria de resultados de 04/11
+docs/apresentacoes/       apresentação final do bloco e apresentações de D1, D2 e D3
+docs/artigo/              artigo do bloco, texto conjunto de D1, D2 e D3 (Computers & Geosciences, cas-sc): LaTeX, PDF, Word, figuras, cover letter e highlights
 D1/                       taxa de penetração (ROP)
 D2/                       previsão de produção
 D3/                       conectividade injetor-produtor
@@ -87,6 +89,9 @@ A conferência dos itens pedidos para 04/11 está em [`docs/auditoria_04-11.md`]
 - **D1 (23/11):** os seis itens obrigatórios e a pergunta respondidos; resumo, tabela de resultados e limitações em [`D1/README.md`](D1/README.md), números e decisões em [`D1/docs/diario_de_bordo.md`](D1/docs/diario_de_bordo.md).
 - **D2 (24/11):** notebook único com Arps, Ridge, XGBoost, LSTM, TCN, híbridos, previsão recursiva, incerteza, SHAP e agrupamento por DTW; resumo em [`D2/README.md`](D2/README.md).
 - **D3 (30/11):** notebook único com as etapas 1 a 7 (inspeção, análise não supervisionada, CRM, ML, XAI e incerteza, comparação CRM e XAI, previsão de óleo e água); resumo em [`D3/README.md`](D3/README.md).
+- **Checkpoint de 02/12:** apresentações em [`docs/apresentacoes/`](docs/apresentacoes/): a final do bloco (`apresentacao_final_bloco_D.pptx`, que junta D1, D2 e D3 com abertura, síntese e créditos), e as apresentações individuais do D1, do D2 e do D3. A do D1 abre com o slide do campo de Volve.
+- **Relatórios individuais (8 a 12 páginas, PPGGF0123):** PDF, Word e fonte LaTeX de cada trabalho em [`D1/docs/relatorio/`](D1/docs/relatorio/) (12 páginas), [`D2/docs/relatorio/`](D2/docs/relatorio/) (9) e [`D3/docs/relatorio/`](D3/docs/relatorio/) (8).
+- **Artigo do bloco D (texto conjunto, disciplina de Redação Científica):** LaTeX no modelo da Computers & Geosciences, PDF, Word e as doze figuras em [`docs/artigo/`](docs/artigo/), com cover letter e highlights em arquivos separados; `docs/artigo/scripts/` refaz as figuras de síntese. Para abrir no Overleaf, compacte a pasta e use New Project, Upload Project.
 
 ## Cronograma
 
@@ -104,9 +109,9 @@ A conferência dos itens pedidos para 04/11 está em [`docs/auditoria_04-11.md`]
 
 > Volve field data: Equinor ASA and the former Volve licence partners ExxonMobil E&P Norway AS and Bayerngas Norge AS, and the Norwegian Petroleum Directorate (now the Norwegian Offshore Directorate). Published by Equinor ASA under the Equinor Open Data Licence, https://equinor.com/energy/volve-data-sharing. Provided "as is" and may contain errors and omissions.
 
-Os arquivos de `dados/d1/` e as tabelas de `results/` são derivados desses dados e seguem a mesma licença, sem fim comercial. O acesso no Databricks foi feito pelo catálogo `equinor_asa_volve_data_village`, que reproduz o Volve Data Village.
+Os arquivos de `D1/dados/` e as tabelas de `results/` são derivados desses dados e seguem a mesma licença, sem fim comercial. O acesso no Databricks foi feito pelo catálogo `equinor_asa_volve_data_village`, que reproduz o Volve Data Village.
 
-**USROP.** Conjunto de referência de ROP de Andrzej T. Tunkiel, Dan Sui e Tomasz Wiktorski (Universidade de Stavanger), publicado em https://hdl.handle.net/11250/2731307 e https://github.com/AndrzejTunkiel/USROP sob CC BY-NC-SA 4.0. Não é redistribuído aqui: o notebook 10 do D1 o clona em uma pasta fora do Git. O diâmetro de broca que o D1 aproveita dele aparece em `dados/d1/` como dado derivado, com a mesma atribuição.
+**USROP.** Conjunto de referência de ROP de Andrzej T. Tunkiel, Dan Sui e Tomasz Wiktorski (Universidade de Stavanger), publicado em https://hdl.handle.net/11250/2731307 e https://github.com/AndrzejTunkiel/USROP sob CC BY-NC-SA 4.0. Não é redistribuído aqui: o notebook 10 do D1 o clona em uma pasta fora do Git. O diâmetro de broca que o D1 aproveita dele aparece em `D1/dados/` como dado derivado, com a mesma atribuição.
 
 **Trabalhos de referência reproduzidos.** D1 reproduz o cenário de validação de Tunkiel et al. (2021); D2 partiu do exemplo de Ng, Jahanbani Ghahfarokhi e Nait Amar (2022, NTNU), indicado na aula; D3 implementa o CRM de Yousef et al. (2006). As referências completas estão no README de cada trabalho.
 

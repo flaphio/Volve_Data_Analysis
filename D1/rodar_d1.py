@@ -6,7 +6,7 @@ Uso, dentro da pasta D1:
     python rodar_d1.py --conferir # só confere os números a partir das tabelas já geradas
 
 Os notebooks 00 a 05a leem os logs WITSML no Databricks e não são executados aqui: o que eles
-exportam já está em ../dados/d1/.
+exportam já está em D1/dados/.
 """
 import subprocess
 import sys

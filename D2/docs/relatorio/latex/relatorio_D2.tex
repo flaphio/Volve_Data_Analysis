@@ -1,0 +1,208 @@
+\documentclass[3p,times,authoryear]{elsarticle}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,graphicx,booktabs,textcomp,url}
+\usepackage[hidelinks]{hyperref}
+\usepackage[section]{placeins}
+\graphicspath{{../figuras/}}
+\journal{Geoenergy Science and Engineering}
+\biboptions{authoryear}
+\begin{document}
+\begin{frontmatter}
+\title{Arps decline versus machine learning, deep learning and hybrid models for the daily oil rate of a Volve well: how far ahead does each forecast hold?}
+\author{Gleidson Henrique Brito de Souza}
+\address{Programa de P\'os-Gradua\c{c}\~ao em Geof\'isica (CPGf), Universidade Federal do Par\'a, Bel\'em, Brazil}
+\begin{abstract}
+Decline curves remain the reference for oil-rate forecasting, while machine learning (ML) and deep learning models are often reported to beat them. This work asks when a data-driven model outperforms Arps decline on the daily oil rate of a Volve well and for how many days ahead the advantage holds. Well F-1 C was split in time, with the first 80\% of its producing days (320 days) for fitting and the last 20\% (80 days) for testing. Exponential and hyperbolic Arps curves were compared with Ridge regression, XGBoost, an LSTM, a temporal convolutional network (TCN) and four hybrid forms that combine the hyperbolic curve with an ML model. One step ahead, XGBoost had the lowest root mean square error (RMSE 61.88 m\textsuperscript{3}/d, R\textsuperscript{2} 0.585) against 94.61 m\textsuperscript{3}/d for hyperbolic Arps; the best hybrid, an additive model of the Arps residual tuned by grid search, reached 68.61 m\textsuperscript{3}/d. In recursive forecasts, the tuned hybrid had the lowest error at 1 day (40.81 m\textsuperscript{3}/d) and XGBoost the lowest from 7 to 60 days, while LSTM and TCN errors rose above those of Arps after 7 days. XGBoost had a lower RMSE than Arps in four of five producers. A random split gave a higher R\textsuperscript{2} and a higher RMSE than the chronological split. SHAP values were dominated by the oil rate of the previous day, quantile regression reached the nominal 80\% coverage, and dynamic time warping separated the producers into two decline groups.
+\end{abstract}
+\begin{keyword}
+Production forecasting \sep Decline curve analysis \sep XGBoost \sep LSTM \sep Hybrid model \sep Volve field
+\end{keyword}
+\end{frontmatter}
+
+\noindent\textit{Individual report, work D2 of block D (Volve), PPGGF0123 Special Topics in Processing, 2026.2. Code and results: \url{https://github.com/flaphio/Volve_Data_Analysis} (folder D2).}
+
+\section{Introduction}\label{sec:introduction}
+
+Forecasting the oil rate of a producing well is a daily task in reservoir management. The classical reference is the decline curve of \citet{arps1945}, which describes the rate as an exponential, hyperbolic or harmonic function of time with two or three parameters. Its strength is that it extrapolates smoothly; its weakness is that it ignores the operational events (shut-ins, choke changes, interventions) that dominate the short-term behaviour of a real well.
+
+Data science has been applied across the oil and gas industry \citep{tariq2021}, and production forecasting is one of its most frequent uses. On Volve, \citet{ng2022} predicted daily oil rate with support vector regression and neural networks tuned by metaheuristics, and \citet{abed2026} combined XGBoost \citep{chen2016} with an LSTM \citep{hochreiter1997}. Artificial neural networks with time-series approaches \citep{li2022} and recurrent auto-encoders with uncertainty quantification \citep{xiao2023} have been applied to reservoir forecasting. Temporal convolutional networks (TCN) are an alternative to recurrent networks for sequences \citep{bai2018}. Hybrid approaches add physical knowledge to the learning problem, for example by learning the residual of a physical model \citep{karpatne2017,willard2023}.
+
+Two points of protocol decide how these results should be read. First, daily rates are autocorrelated, so a random split places the neighbours of each test day in the training set; for time series, the validity of cross-validation depends on the dependence structure \citep{bergmeir2018}, and leakage between training and test is a documented source of over-optimistic ML results \citep{kapoor2023,roberts2017}. Second, a one-step forecast uses the observed rate of the previous day, which a forecast several days ahead does not have.
+
+This work therefore asks: when does a data-driven model outperform Arps decline on the daily oil rate of a Volve well, and how far ahead does the advantage hold? The comparison uses a chronological split, one-step and recursive forecasts from 1 to 60 days, a check on the other producers and a leave-one-well-out test.
+
+\section{Data}\label{sec:data}
+
+The Volve field, in the Norwegian North Sea, produced from 2008 to 2016, and its data were released by Equinor and the former licence partners under the Equinor Open Data Licence \citep{equinor2018}. This work uses the sheet \texttt{Daily Production Data} of the file \texttt{Volve production data.xlsx}: 15,634 daily records from September 2007 to December 2016, with oil, gas and water volumes, on-stream hours, choke size, wellhead and downhole pressure and temperature.
+
+The main well is F-1 C (NO 15/9-F-1 C). Only days with positive oil volume were kept, and features were built only from past values: the oil rate lagged by 1, 7 and 30 days, its 7-day rolling mean and standard deviation (shifted by one day), the operational variables of the previous day and the number of days since the first production. After removing the first 30 days needed for the lags, 400 days remained, from 22 May 2014 to 6 April 2016. The first 320 days (until 19 November 2015) were used for fitting and the last 80 days (20 November 2015 to 6 April 2016) for testing (Fig.~\ref{fig:hist}). The same preparation was applied to the five producers with at least 200 producing days (F-1 C, F-11, F-12, F-14 and F-15 D).
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=0.95\textwidth]{d2_history_split}
+\caption{Daily oil rate of F-1 C, chronological split (dotted line) and Arps curves fitted on the training period.}\label{fig:hist}
+\end{figure}
+
+\section{Methods}\label{sec:methods}
+
+\subsection{Arps decline}
+
+The exponential curve $q(t)=q_i e^{-Dt}$ and the hyperbolic curve $q(t)=q_i/(1+bD_it)^{1/b}$ \citep{arps1945} were fitted by non-linear least squares on the training days, with $0\le D_i\le 1$ d\textsuperscript{-1} and $0\le b\le 1$. The fitted values were $q_i=558.6$ m\textsuperscript{3}/d and $D=0.00134$ d\textsuperscript{-1} for the exponential curve, and $q_i=618.5$ m\textsuperscript{3}/d, $D_i=0.00243$ d\textsuperscript{-1} and $b=1.0$ (the upper bound, harmonic decline) for the hyperbolic curve.
+
+\subsection{Data-driven models}
+
+Ridge regression \citep{hoerl1970} with standardized inputs and $\alpha=1$ is the linear reference. XGBoost \citep{chen2016} used 150 trees of depth 4 and a learning rate of 0.05, with the 11 lagged features. The LSTM (two layers of 64 units, dropout 0.2) and the TCN (three causal convolutions with dilations 1, 2 and 4, 32 channels, kernel 3) read windows of 14 days of oil rate and operational variables scaled on the training period, and were trained for 80 epochs with Adam. As a reference for the optimism of a random split, XGBoost was also trained on a random 80:20 split of the same days.
+
+\subsection{Hybrid models}
+
+Six hybrid forms were tested. Two add to the hyperbolic Arps curve a model of its residual with the same inputs as the ML models, XGBoost or LSTM (static residual). Three were built with lagged residual information: an additive hybrid, in which XGBoost predicts the residual of Arps from the residual of the previous day and week, its 7-day mean, the 7-day standard deviation of the rate and the lagged operational variables (dynamic residual); a multiplicative hybrid, in which XGBoost predicts the ratio between observed rate and Arps (operational efficiency, limited to 0.1 to 2.5 in training); and a physics-aware XGBoost that receives the Arps rate and its decline as inputs. Finally, the residual module of the additive hybrid was tuned by grid search over depth, learning rate, subsampling and L2 penalty, with a four-fold \texttt{TimeSeriesSplit} on the training period.
+
+\subsection{Forecast horizons, generalization and validation}
+
+One-step forecasts use the observed values of the previous day. Recursive forecasts at 1, 7, 15, 30, 45 and 60 days were run in walk-forward windows starting every 5 days of the test period: the models fed their own predictions back as lagged rates and kept the last known operational state, while Arps was evaluated on the same windows. The comparison of Arps and XGBoost was repeated on each of the five producers with the same 80:20 chronological split. For the multi-well data, XGBoost was evaluated leaving one well out and with a random split of all days.
+
+\subsection{Unsupervised analysis, explanation and uncertainty}
+
+A principal component analysis of the oil rate and operational variables of F-1 C described the operating states. The 7-day smoothed rate curves of the five producers, normalized in time and rate, were grouped by k-means with dynamic time warping (DTW) \citep{sakoe1978}, with $k=2$ and the silhouette computed on the DTW distance. SHAP values \citep{lundberg2017} explained the one-step XGBoost. P10, P50 and P90 forecasts came from quantile regression \citep{koenker1978} with XGBoost, and were evaluated by empirical coverage, mean width and pinball loss. Errors are given as RMSE, mean absolute error (MAE), R\textsuperscript{2}, weighted absolute percentage error and error of the cumulative volume.
+
+\section{Results}\label{sec:results}
+
+\subsection{One step ahead}
+
+On the test period of F-1 C, XGBoost had the lowest RMSE, 61.88 m\textsuperscript{3}/d (MAE 43.78 m\textsuperscript{3}/d, R\textsuperscript{2} 0.585), followed by Ridge (73.71 m\textsuperscript{3}/d), LSTM (85.26 m\textsuperscript{3}/d), exponential Arps (93.71 m\textsuperscript{3}/d), TCN (94.58 m\textsuperscript{3}/d) and hyperbolic Arps (94.61 m\textsuperscript{3}/d) (Table~\ref{tab:onestep}). The hybrids with a static residual had higher errors than both of their parts: 125.89 m\textsuperscript{3}/d with an XGBoost residual and 98.66 m\textsuperscript{3}/d with an LSTM residual. XGBoost with a random split had R\textsuperscript{2} 0.636 and RMSE 119.27 m\textsuperscript{3}/d.
+
+\begin{table}[!htb]
+\caption{One-step-ahead errors on the last 20\% of F-1 C (80 days).}\label{tab:onestep}
+\centering\small
+\begin{tabular}{lccc}
+\toprule
+Model & RMSE (m\textsuperscript{3}/d) & MAE (m\textsuperscript{3}/d) & R\textsuperscript{2} \\
+\midrule
+Arps exponential & 93.71 & 77.47 & 0.049 \\
+Arps hyperbolic & 94.61 & 76.45 & 0.030 \\
+Ridge & 73.71 & 56.35 & 0.411 \\
+XGBoost & 61.88 & 43.78 & 0.585 \\
+LSTM & 85.26 & 60.14 & 0.212 \\
+TCN & 94.58 & 71.44 & 0.031 \\
+Hybrid, Arps + static XGBoost residual & 125.89 & 100.20 & $-0.717$ \\
+Hybrid, Arps + static LSTM residual & 98.66 & 77.26 & $-0.055$ \\
+Hybrid, Arps + dynamic residual (additive) & 72.27 & 52.01 & 0.434 \\
+Hybrid, Arps $\times$ efficiency (multiplicative) & 81.53 & 65.47 & 0.280 \\
+Hybrid, physics-aware XGBoost & 85.81 & 73.74 & 0.202 \\
+Hybrid additive, tuned & 68.61 & 44.16 & 0.490 \\
+XGBoost, random split (reference) & 119.27 & 60.65 & 0.636 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Among the hybrids built with lagged residual information, the additive form had the lowest RMSE, 72.27 m\textsuperscript{3}/d, followed by the multiplicative (81.53 m\textsuperscript{3}/d) and the physics-aware XGBoost (85.81 m\textsuperscript{3}/d). The grid search selected depth 2, learning rate 0.05, 100 trees, no subsampling and L2 penalty 1, and the tuned additive hybrid reached 68.61 m\textsuperscript{3}/d (R\textsuperscript{2} 0.490); with negative predictions set to zero it reached 67.67 m\textsuperscript{3}/d (R\textsuperscript{2} 0.504). The error of the cumulative volume over the test period was $-1.29$\% for XGBoost, 3.81\% for the tuned hybrid, 4.42\% for hyperbolic Arps, $-4.71$\% for Ridge and about 16\% for LSTM and TCN. Fig.~\ref{fig:test} shows the test forecasts and the residuals; the mean residual was $-10.2$ m\textsuperscript{3}/d for Arps and $-8.2$ m\textsuperscript{3}/d for the tuned hybrid.
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=0.95\textwidth]{d2_test_forecast}
+\caption{Test period of F-1 C: observed oil rate and one-step forecasts of hyperbolic Arps, XGBoost and the tuned additive hybrid (top), and residuals of Arps and of the hybrid (bottom).}\label{fig:test}
+\end{figure}
+
+\subsection{Forecast horizon}
+
+In the recursive forecasts, LSTM and XGBoost had RMSE of 46.70 and 47.43 m\textsuperscript{3}/d at 1 day, against 68.82 m\textsuperscript{3}/d for hyperbolic Arps, and the tuned hybrid had 40.81 m\textsuperscript{3}/d (Table~\ref{tab:horizon}, Fig.~\ref{fig:horizon}). From 7 to 60 days XGBoost had the lowest RMSE, from 77.35 to 99.41 m\textsuperscript{3}/d, against 84.05 to 102.44 m\textsuperscript{3}/d for Arps. LSTM rose to 114.14 m\textsuperscript{3}/d at 7 days and TCN to 155.19 m\textsuperscript{3}/d. The tuned hybrid rose from 81.51 m\textsuperscript{3}/d at 7 days to 147.46 m\textsuperscript{3}/d at 60 days. The untuned additive and multiplicative hybrids stayed between XGBoost and Arps, with 102.54 and 104.08 m\textsuperscript{3}/d at 60 days.
+
+\begin{table}[!htb]
+\caption{RMSE (m\textsuperscript{3}/d) of recursive forecasts of F-1 C by horizon.}\label{tab:horizon}
+\centering\small
+\begin{tabular}{lcccccc}
+\toprule
+Model & 1 d & 7 d & 15 d & 30 d & 45 d & 60 d \\
+\midrule
+Arps hyperbolic & 68.82 & 84.05 & 99.27 & 98.68 & 98.80 & 102.44 \\
+XGBoost & 47.43 & 77.35 & 89.35 & 88.13 & 90.43 & 99.41 \\
+LSTM & 46.70 & 114.14 & 125.47 & 117.09 & 115.06 & 116.83 \\
+TCN & 70.97 & 155.19 & 151.68 & 136.22 & 140.94 & 112.76 \\
+Hybrid additive & 48.15 & 85.10 & 96.02 & 96.11 & 96.41 & 102.54 \\
+Hybrid multiplicative & 54.59 & 87.71 & 97.82 & 97.55 & 97.17 & 104.08 \\
+Hybrid additive, tuned & 40.81 & 81.51 & 110.42 & 124.73 & 139.68 & 147.46 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=0.55\textwidth]{d2_horizon}
+\caption{RMSE of recursive forecasts of F-1 C at 1 to 60 days.}\label{fig:horizon}
+\end{figure}
+
+\subsection{Other producers and leave-one-well-out}
+
+On the five producers, XGBoost had a lower RMSE than hyperbolic Arps in four (Table~\ref{tab:wells}): F-1 C (61.88 against 94.61 m\textsuperscript{3}/d), F-11 (133.68 against 595.96 m\textsuperscript{3}/d), F-12 (73.62 against 182.78 m\textsuperscript{3}/d) and F-14 (153.56 against 189.88 m\textsuperscript{3}/d). On F-15 D, Arps had 34.14 m\textsuperscript{3}/d and XGBoost 48.20 m\textsuperscript{3}/d. On all days of the five wells, the leave-one-well-out test had R\textsuperscript{2} 0.901 (RMSE 425.86 m\textsuperscript{3}/d, MAE 202.70 m\textsuperscript{3}/d) and the random split R\textsuperscript{2} 0.944 (RMSE 323.52 m\textsuperscript{3}/d, MAE 126.04 m\textsuperscript{3}/d).
+
+\begin{table}[!htb]
+\caption{RMSE (m\textsuperscript{3}/d) of hyperbolic Arps and XGBoost on the last 20\% of each producer.}\label{tab:wells}
+\centering\small
+\begin{tabular}{lccc}
+\toprule
+Well & Producing days & Arps hyperbolic & XGBoost \\
+\midrule
+F-1 C & 400 & 94.61 & 61.88 \\
+F-11 & 1093 & 595.96 & 133.68 \\
+F-12 & 2806 & 182.78 & 73.62 \\
+F-14 & 2693 & 189.88 & 153.56 \\
+F-15 D & 737 & 34.14 & 48.20 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Unsupervised analysis, explanation and uncertainty}
+
+Two principal components explained 71.3\% of the variance of the oil rate and operational variables of F-1 C. The DTW clustering separated the producers into two groups with a silhouette of 0.198 (Fig.~\ref{fig:dtw}): F-11, F-12 and F-14, whose full-history Arps fits had $b=0$ (exponential decline), and F-1 C and F-15 D, with $b=1$ (harmonic decline). The mean absolute SHAP value of XGBoost was 108.9 m\textsuperscript{3}/d for the oil rate of the previous day, 61.9 m\textsuperscript{3}/d for the days on production, 19.0 m\textsuperscript{3}/d for the wellhead pressure and 13.6 m\textsuperscript{3}/d for the downhole pressure of the previous day (Fig.~\ref{fig:shap}). The P10 to P90 interval covered 80.0\% of the test days for a nominal 80\%, with a mean width of 230.3 m\textsuperscript{3}/d (56.8\% of the mean rate) and a P50 pinball loss of 23.85 m\textsuperscript{3}/d (Fig.~\ref{fig:int}).
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=0.95\textwidth]{d2_dtw}
+\caption{Normalized oil-rate curves of the five producers grouped by k-means with DTW.}\label{fig:dtw}
+\end{figure}
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=0.5\textwidth]{d2_shap}
+\caption{Mean absolute SHAP value of the one-step XGBoost on the test period of F-1 C.}\label{fig:shap}
+\end{figure}
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=0.95\textwidth]{d2_intervals}
+\caption{P10 to P90 interval and P50 of quantile XGBoost on the test period of F-1 C.}\label{fig:int}
+\end{figure}
+
+\subsection{Reproduction of the reference study}
+
+Before this comparison, the scheme of \citet{ng2022} was reproduced on well F-14 with their nine inputs. Support vector regression reached R\textsuperscript{2} 0.995 on their test set, in agreement with the publication, but $-3.65$ (RMSE 70.99 m\textsuperscript{3}/d) on the last 25\% of the history held out as a blind set, where the published value is 0.95, and the neural network $-4.70$. Without the time input, both reached R\textsuperscript{2} 0.39 on the blind set, and a linear regression on the gas volume of the same day alone reached 0.917, above exponential Arps (0.683). The inputs of the reference study include volumes measured on the day being predicted.
+
+\section{Discussion}\label{sec:discussion}
+
+The answer to the question depends on the horizon. One step ahead, all data-driven models except TCN beat both Arps curves, and XGBoost had about two thirds of the Arps error. The advantage comes mostly from the rate of the previous day, which had the largest SHAP value by a factor of almost two. When that value is replaced by the model's own forecast, the advantage shrinks: XGBoost stayed below Arps up to 60 days, but its margin fell from 35\% one step ahead to 3\% at 60 days. LSTM and TCN accumulated their own errors faster and were worse than Arps from 7 days on, which agrees with the use of hybrids to keep a physical trend in longer forecasts \citep{abed2026}.
+
+The hybrids show that the form of the combination matters more than its presence. A static residual model was worse than Arps and XGBoost alone, because the residual of a smooth curve on a well dominated by shut-ins has little structure that the inputs can explain. Using the residual of the previous days made the additive hybrid competitive one step ahead, and tuning it gave the lowest one-day recursive error, but the same lagged residual made it drift at longer horizons, reaching the largest error at 60 days. For a forecast of weeks to months, XGBoost and Arps were more stable than any hybrid tested.
+
+The protocol changed the measured result in two ways. The random split increased R\textsuperscript{2} and also the RMSE, because it mixes days of high and low rates and inflates the variance of the test set; the two numbers are not comparable with the chronological split. Across wells, the leave-one-well-out R\textsuperscript{2} was 0.04 below the random value. In the reference study, the high test scores depended on inputs measured on the day being predicted, which is a form of leakage \citep{kapoor2023}. Both points support evaluating production forecasts in time, as recommended for dependent data \citep{bergmeir2018,roberts2017}.
+
+The DTW groups follow the decline type of the fitted curves: the long producers F-11, F-12 and F-14 had exponential declines, and the shorter F-1 C and F-15 D harmonic declines. F-15 D, the only well where Arps beat XGBoost, has the lowest and smoothest rates. Quantile regression was calibrated on this well at the nominal level, but the interval was wide, more than half of the mean rate.
+
+\subsection{Limitations}
+
+Most comparisons use one well and a single test window of 80 days. Days with zero oil were removed, so the series skips shut-ins and the recursive forecasts are measured on producing days only. The deep networks were trained with one seed and fixed hyperparameters, and the hybrids that use lagged residuals need the observed rate of previous days. The multi-well comparison used the same hyperparameters for all wells.
+
+\section{Conclusions}\label{sec:conclusions}
+
+On the daily oil rate of Volve well F-1 C, XGBoost outperformed Arps decline one step ahead (RMSE 61.88 against 94.61 m\textsuperscript{3}/d) and kept a lower error up to 60 days, with a margin that fell from 35\% one step ahead to 3\% at 60 days. LSTM was better than Arps only at 1 day, and TCN at no horizon. A hybrid that learns the recent residual of the Arps curve had the lowest error at 1 day but the highest at 60 days. XGBoost beat Arps in four of five producers. Forecasts of daily rates should therefore be compared in time and at the horizon of use, with the decline curve as the reference.
+
+\section*{Declarations}
+
+\textbf{Data and code availability.} Volve data are available from Equinor under the Equinor Open Data Licence (\url{https://www.equinor.com/energy/volve-data-sharing}); the data belong to Equinor and the former Volve licence partners. The notebook and figures are at \url{https://github.com/flaphio/Volve_Data_Analysis} (folder D2).
+
+\textbf{Use of AI tools.} An AI assistant was used to draft the text of this report and the figures from the outputs of the author's notebook. Every number was checked against those outputs and every reference against its source. The author is responsible for the content.
+
+\textbf{Competing interests.} The author declares no competing interests.
+
+\bibliographystyle{elsarticle-harv}
+\bibliography{refs}
+\end{document}
