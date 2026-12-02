@@ -1,0 +1,20 @@
+# material de aula, artigos e apresentações (direitos autorais, não versionar)
+material/
+**/references/
+
+# cópias para apagar (arquivos que saíram do repositório, guardados só localmente)
+_duplicados/
+_to_delete/
+
+# arquivos temporários
+~$*
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.zip
+*.xml
+.databricks/
+mlruns/
+
+# dados baixados por notebooks (USROP)
+**/dados_externos/

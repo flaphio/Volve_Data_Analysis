@@ -1,0 +1,65 @@
+cff-version: 1.2.0
+message: "If you use this code or its results, please cite it as below, and also cite the Volve data (Equinor ASA and the former Volve licence partners) and, for D1, the USROP dataset."
+title: "Block D: physics-based, data-driven and hybrid models on the open Volve field data (PPGGF0123, UFPA, 2026.2)"
+type: software
+authors:
+  - family-names: Borges
+    given-names: Francisco Flavio de Brito
+    affiliation: "Programa de Pós-Graduação em Geofísica (CPGf), Universidade Federal do Pará"
+  - family-names: Souza
+    given-names: Gleidson Henrique Brito de
+    affiliation: "Programa de Pós-Graduação em Geofísica (CPGf), Universidade Federal do Pará"
+  - family-names: Santos
+    given-names: José Pedro da Rocha dos
+    affiliation: "Programa de Pós-Graduação em Geofísica (CPGf), Universidade Federal do Pará"
+repository-code: "https://github.com/flaphio/Volve_Data_Analysis"
+license: MIT
+keywords:
+  - Volve
+  - rate of penetration
+  - production forecasting
+  - capacitance-resistance model
+  - machine learning
+  - explainable AI
+references:
+  - type: data
+    title: "Volve field data set"
+    authors:
+      - name: "Equinor ASA"
+      - name: "ExxonMobil E&P Norway AS"
+      - name: "Bayerngas Norge AS"
+      - name: "Norwegian Petroleum Directorate (now Norwegian Offshore Directorate)"
+    publisher:
+      name: "Equinor ASA"
+    year: 2018
+    url: "https://equinor.com/energy/volve-data-sharing"
+    license-url: "https://equinor.com/energy/volve-data-sharing"
+    notes: "Equinor Open Data Licence (supersedes CC BY-NC-SA 4.0 since September 2020). Data shall not be resold; if shared, the data owners shall be attributed."
+  - type: article
+    title: "Reference dataset for rate of penetration benchmarking"
+    authors:
+      - family-names: Tunkiel
+        given-names: Andrzej T.
+      - family-names: Sui
+        given-names: Dan
+      - family-names: Wiktorski
+        given-names: Tomasz
+    journal: "Journal of Petroleum Science and Engineering"
+    volume: 196
+    start: 108069
+    year: 2021
+    doi: "10.1016/j.petrol.2020.108069"
+  - type: data
+    title: "USROP: reference dataset for rate of penetration benchmarking"
+    authors:
+      - family-names: Tunkiel
+        given-names: Andrzej T.
+      - family-names: Sui
+        given-names: Dan
+      - family-names: Wiktorski
+        given-names: Tomasz
+    institution:
+      name: "University of Stavanger"
+    url: "https://hdl.handle.net/11250/2731307"
+    repository: "https://github.com/AndrzejTunkiel/USROP"
+    license: CC-BY-NC-SA-4.0

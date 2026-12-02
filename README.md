@@ -2,15 +2,15 @@
 
 Trabalho computacional da disciplina PPGGF0123, Tópicos Especiais em IA (UFPA, 2026.2), prof. José Jadsom Sampaio de Figueiredo.
 
-> **English summary.** Computational project of block D (PPGGF0123, UFPA, 2026.2) on the open Volve field data (Equinor). Three studies compare a physics-based reference model, machine learning and a hybrid model, always validated on wells left out of training: D1 rate of penetration (Bourgoyne-Young), D2 production forecasting (Arps decline) and D3 injector-producer connectivity (capacitance-resistance model). The data follow the Equinor Open Data Licence.
+> **English summary.** Computational project of block D (PPGGF0123, UFPA, 2026.2) on the open Volve field data published by Equinor ASA. Three studies compare a physics-based reference model, machine learning and a hybrid model, always validated on data left out of training: D1 rate of penetration (Bourgoyne-Young), D2 production forecasting (Arps decline) and D3 injector-producer connectivity (capacitance-resistance model). Code is MIT-licensed; the data follow the Equinor Open Data Licence and belong to Equinor and the former Volve licence partners (see [Credits](#créditos-e-agradecimentos)).
 
-Pergunta do bloco: **o ML ganha do modelo físico, e o XAI recupera a física?** Cada trabalho compara um modelo físico de referência, modelos de ML e um híbrido, validados por poço.
+Pergunta do bloco: **o ML ganha do modelo físico, e o XAI recupera a física?** Cada trabalho compara um modelo físico de referência, modelos de ML e um híbrido, validados por poço ou no tempo.
 
 | Trabalho | Aluno | Modelo físico | ML | Híbrido | Pasta |
 |---|---|---|---|---|---|
 | D1 Taxa de penetração (ROP) | Francisco Flavio de Brito Borges | Bourgoyne-Young e MSE de Teale | Random Forest, XGBoost, MLP, LSTM | ML sobre o resíduo de B-Y | [`D1/`](D1/) |
-| D2 Previsão de produção | Gleidson Henrique Brito de Souza | Declínio de Arps | XGBoost, LSTM, TCN | ML sobre o resíduo de Arps | [`D2/`](D2/) |
-| D3 Conectividade injetor-produtor | José Pedro da Rocha dos Santos | CRM (capacitância e resistência) | XGBoost, LSTM | Rede com as restrições do CRM | [`D3/`](D3/) |
+| D2 Previsão de produção | Gleidson Henrique Brito de Souza | Declínio de Arps | Ridge, XGBoost, LSTM, TCN | ML sobre o resíduo de Arps | [`D2/`](D2/) |
+| D3 Conectividade injetor-produtor | José Pedro da Rocha dos Santos | CRM (capacitância e resistência) | Ridge, XGBoost, LSTM | Ridge e gradient boosting ponderados | [`D3/`](D3/) |
 
 ## Perguntas de pesquisa
 
@@ -24,9 +24,9 @@ Pergunta do bloco: **o ML ganha do modelo físico, e o XAI recupera a física?**
 |---|---|---|
 | Volve production data (produção e injeção diárias) | D2, D3 | [`dados/Volve production data.xlsx`](dados/) e volume do Databricks |
 | Volve WITSML real-time drilling data e relatórios diários de perfuração | D1 | volume `equinor_asa_volve_data_village` no Databricks; o que o D1 usa foi exportado uma vez para [`dados/d1/`](dados/d1/) |
-| USROP, conjunto de referência de ROP (Tunkiel et al., 2021) | D1 | clonado de github.com/AndrzejTunkiel/USROP pelo notebook `D1/notebooks/10_usrop_reproducao.ipynb` |
+| USROP, conjunto de referência de ROP (Tunkiel et al., 2021) | D1 | clonado de github.com/AndrzejTunkiel/USROP pelo notebook `D1/notebooks/10_usrop_reproducao.ipynb`, fora do Git |
 
-Fonte: Volve Data Village, https://equinor.com/energy/volve-data-sharing (descrição na SEG Wiki: https://wiki.seg.org/wiki/The_North_Sea_Volve_Data_Village). Os dados pertencem a Equinor (operadora), ExxonMobil e Bayerngas (parceiras) e à Norwegian Petroleum Directorate (hoje Sodir) e são publicados pela Equinor ASA. Desde setembro de 2020 valem os termos da Equinor Open Data Licence, que substituiu a CC BY-NC-SA 4.0 original: uso livre para fins acadêmicos e de pesquisa, revenda proibida e atribuição obrigatória aos donos dos dados quando compartilhados. O texto que acompanha os arquivos está em [`dados/license.txt`](dados/license.txt). Os dados são fornecidos "como estão" e podem conter erros.
+Fonte: Volve Data Village, https://equinor.com/energy/volve-data-sharing (descrição na SEG Wiki: https://wiki.seg.org/wiki/The_North_Sea_Volve_Data_Village). Os dados pertencem a Equinor (operadora), ExxonMobil e Bayerngas (parceiras) e à Norwegian Petroleum Directorate (hoje Norwegian Offshore Directorate, Sodir) e são publicados pela Equinor ASA. Desde setembro de 2020 valem os termos da Equinor Open Data Licence, que substituiu a CC BY-NC-SA 4.0 original e se aplica retroativamente a todos os arquivos: uso livre para fins acadêmicos e de pesquisa, revenda proibida e atribuição obrigatória aos donos dos dados quando compartilhados. O texto que acompanha os arquivos está em [`dados/license.txt`](dados/license.txt). Os dados são fornecidos "como estão" e podem conter erros.
 
 ## Recorte comum e partições
 
@@ -34,7 +34,7 @@ A unidade de separação nos três trabalhos é o **poço físico (slot)**: side
 
 **Proposta em discussão:** F-14 e F-15 D como poços de teste comuns do bloco, porque aparecem nos dados de perfuração e nos de produção. Assim a figura do artigo mostra o mesmo poço em D1, D2 e D3.
 
-Dentro dessa regra, cada trabalho segue a validação que o documento da disciplina define: D1 deixa o slot inteiro de fora nos logs WITSML (treino F-4, F-5, F-7, F-9, F-10, F-12; teste comum F-14 e F-15 com F-15 A e F-15 S; novo regime F-1, F-11 e F-15 D, da campanha 2013-14) e repete a comparação no conjunto de referência USROP; D2 usa os últimos 20% da história de cada poço e walk-forward; D3 valida no tempo.
+Dentro dessa regra, cada trabalho segue a validação que o documento da disciplina define: D1 deixa o slot inteiro de fora nos logs WITSML (treino F-4, F-5, F-7, F-9, F-10, F-12; teste comum F-14 e F-15 com F-15 A e F-15 S; novo regime F-1, F-11 e F-15 D, da campanha 2013-14) e repete a comparação no conjunto de referência USROP; D2 ajusta os modelos nos primeiros 80% da história e testa nos 20% finais, com previsão recursiva de 1 a 60 dias; D3 valida no tempo (30% finais na previsão de líquido e 90 dias finais na de óleo e água).
 
 ## Métricas e figuras comuns
 
@@ -46,18 +46,20 @@ Dentro dessa regra, cada trabalho segue a validação que o documento da discipl
 
 ```
 README.md                 este arquivo
+LICENSE                   licença MIT do código (os dados seguem a licença da Equinor)
+CITATION.cff              como citar o repositório e os dados usados
 requirements.txt          dependências dos três trabalhos
 rodar_tudo.py             executa e confere tudo o que roda fora do Databricks
 .gitignore
 compartilhado/splits/     partição por poço comum ao bloco
 dados/                    dados de produção do Volve (D2, D3), dados derivados do D1 (dados/d1) e licença
-docs/                     auditoria, galeria de resultados e apresentação do bloco
+docs/                     auditoria, galeria de resultados e apresentação do bloco (situação de 04/11)
 D1/                       taxa de penetração (ROP)
 D2/                       previsão de produção
 D3/                       conectividade injetor-produtor
 ```
 
-Cada trabalho segue o mesmo padrão:
+Os três trabalhos seguem o mesmo padrão; D2 e D3 têm hoje um notebook principal cada (`01_...`), descrito no README da pasta.
 
 ```
 Dx/
@@ -67,6 +69,8 @@ Dx/
   docs/           opcional: registro de decisões
 ```
 
+Nomes: pastas e arquivos de código, dados e resultados em minúsculas, sem espaços nem acentos, com número de ordem nos notebooks (`01_`, `02_`, ...). A exceção é `dados/Volve production data.xlsx`, que mantém o nome do arquivo publicado pela Equinor.
+
 ## Como rodar
 
 ```
@@ -74,13 +78,15 @@ pip install -r requirements.txt
 python rodar_tudo.py
 ```
 
-`rodar_tudo.py` executa todos os notebooks que rodam fora do Databricks, grava as figuras e tabelas em `results/` de cada trabalho e confere os números citados nos READMEs. O D1 é executado pelo próprio [`D1/rodar_d1.py`](D1/rodar_d1.py) (cerca de 40 minutos); para pular a execução do D1 e só conferir os números dele, use `python rodar_tudo.py --rapido`. Requer Python 3.10 ou mais recente. Os notebooks 00 a 05 do D1 e o 01 do D2 leem os logs WITSML no Databricks e rodam lá, como explicado no README de cada trabalho. A galeria com todas as figuras está em [`docs/resultados_04-11.md`](docs/resultados_04-11.md).
+`rodar_tudo.py` executa o D1 pelo próprio [`D1/rodar_d1.py`](D1/rodar_d1.py) (cerca de 40 minutos), grava figuras e tabelas em `D1/results/` e confere os números citados nos READMEs. Para pular a execução do D1 e só conferir os números, use `python rodar_tudo.py --rapido`. Requer Python 3.10 ou mais recente. Os notebooks 00 a 05 do D1 leem os logs WITSML no Databricks e rodam lá. Os notebooks atuais do D2 e do D3 leem a planilha de produção do volume `equinor_asa_volve_data_village` e também rodam no Databricks; o README de cada pasta explica como. A galeria de figuras de 04/11 está em [`docs/resultados_04-11.md`](docs/resultados_04-11.md).
 
 ## Situação
 
 A conferência dos itens pedidos para 04/11 está em [`docs/auditoria_04-11.md`](docs/auditoria_04-11.md).
 
 - **D1 (23/11):** os seis itens obrigatórios e a pergunta respondidos; resumo, tabela de resultados e limitações em [`D1/README.md`](D1/README.md), números e decisões em [`D1/docs/diario_de_bordo.md`](D1/docs/diario_de_bordo.md).
+- **D2 (24/11):** notebook único com Arps, Ridge, XGBoost, LSTM, TCN, híbridos, previsão recursiva, incerteza, SHAP e agrupamento por DTW; resumo em [`D2/README.md`](D2/README.md).
+- **D3 (30/11):** notebook único com as etapas 1 a 7 (inspeção, análise não supervisionada, CRM, ML, XAI e incerteza, comparação CRM e XAI, previsão de óleo e água); resumo em [`D3/README.md`](D3/README.md).
 
 ## Cronograma
 
@@ -91,3 +97,29 @@ A conferência dos itens pedidos para 04/11 está em [`docs/auditoria_04-11.md`]
 | 02/12 | checkpoint 2: primeira versão da figura principal do bloco |
 | 14/12 | entrega: repositório que roda do início ao fim e relatório de 8 a 12 páginas em inglês |
 | 16/12 | apresentação do bloco D |
+
+## Créditos e agradecimentos
+
+**Dados do campo de Volve.** Este trabalho só existe porque a Equinor ASA e os antigos parceiros da licença de Volve, ExxonMobil E&P Norway AS e Bayerngas Norge AS, decidiram em 2018 abrir todos os dados de subsuperfície e de operação do campo, com a Norwegian Petroleum Directorate (hoje Sodir) entre os donos dos dados. Ao compartilhar qualquer arquivo de [`dados/`](dados/), mantenha a atribuição abaixo, como exige a Equinor Open Data Licence:
+
+> Volve field data: Equinor ASA and the former Volve licence partners ExxonMobil E&P Norway AS and Bayerngas Norge AS, and the Norwegian Petroleum Directorate (now the Norwegian Offshore Directorate). Published by Equinor ASA under the Equinor Open Data Licence, https://equinor.com/energy/volve-data-sharing. Provided "as is" and may contain errors and omissions.
+
+Os arquivos de `dados/d1/` e as tabelas de `results/` são derivados desses dados e seguem a mesma licença, sem fim comercial. O acesso no Databricks foi feito pelo catálogo `equinor_asa_volve_data_village`, que reproduz o Volve Data Village.
+
+**USROP.** Conjunto de referência de ROP de Andrzej T. Tunkiel, Dan Sui e Tomasz Wiktorski (Universidade de Stavanger), publicado em https://hdl.handle.net/11250/2731307 e https://github.com/AndrzejTunkiel/USROP sob CC BY-NC-SA 4.0. Não é redistribuído aqui: o notebook 10 do D1 o clona em uma pasta fora do Git. O diâmetro de broca que o D1 aproveita dele aparece em `dados/d1/` como dado derivado, com a mesma atribuição.
+
+**Trabalhos de referência reproduzidos.** D1 reproduz o cenário de validação de Tunkiel et al. (2021); D2 partiu do exemplo de Ng, Jahanbani Ghahfarokhi e Nait Amar (2022, NTNU), indicado na aula; D3 implementa o CRM de Yousef et al. (2006). As referências completas estão no README de cada trabalho.
+
+**Software.** pandas, NumPy, SciPy, scikit-learn, XGBoost, PyTorch, SHAP, tslearn e matplotlib, cada um sob a própria licença. O processamento dos dados brutos foi feito no Databricks.
+
+**Disciplina.** PPGGF0123, Tópicos Especiais em IA, Programa de Pós-Graduação em Geofísica (CPGf) da UFPA, prof. José Jadsom Sampaio de Figueiredo, que propôs o tema e o roteiro do trabalho.
+
+**Uso de IA.** Cada aluno declara no próprio relatório as ferramentas de IA usadas e em que etapa.
+
+## Como citar
+
+Use o arquivo [`CITATION.cff`](CITATION.cff) (o GitHub mostra o botão "Cite this repository"). Ao citar resultados, cite também os dados: Equinor (2018), *Volve field data set*, Equinor Open Data Licence, https://equinor.com/energy/volve-data-sharing; e, para o D1, Tunkiel, Sui e Wiktorski (2021), *Reference dataset for rate of penetration benchmarking*, J. Pet. Sci. Eng. 196, 108069, https://doi.org/10.1016/j.petrol.2020.108069.
+
+## Licença
+
+O código deste repositório é distribuído sob a licença MIT ([`LICENSE`](LICENSE)). Os dados do Volve e os arquivos derivados deles (em `dados/` e nas pastas `results/`) seguem a Equinor Open Data Licence descrita na seção Dados, e não a licença MIT. O USROP segue a CC BY-NC-SA 4.0 dos autores.
