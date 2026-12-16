@@ -20,10 +20,12 @@ NB = D1 / "notebooks"
 TAB = D1 / "results" / "tabelas"
 ORDEM = ["10_usrop_reproducao", "05b_ddr_local", "06_base_modelagem", "07_exploratoria_regimes",
          "08_bourgoyne_young", "09_ml_classico", "09b_busca_hiperparametros", "10b_usrop_modelos",
-         "11_deep_learning", "12_hibrido", "13_transferencia", "14_xai", "15_incerteza"]
+         "11_deep_learning", "11b_cnn1d", "12_hibrido", "12b_escolha_do_modelo", "12c_hibridos_variantes", "13_transferencia", "14_xai", "15_incerteza"]
 
 
 def executar(nome):
+    if (NB / f"{nome}.py").exists():
+        return subprocess.run([sys.executable, f"{nome}.py"], cwd=NB, capture_output=True, text=True)
     cmd = [sys.executable, "-m", "jupyter", "nbconvert", "--to", "notebook", "--execute", "--inplace",
            "--ExecutePreprocessor.timeout=3600", f"{nome}.ipynb"]
     return subprocess.run(cmd, cwd=NB, capture_output=True, text=True)
@@ -52,6 +54,8 @@ def conferir():
          cob[("teste_comum", "QR_XGB_conf")] >= 0.9 and cob[("novo_regime", "QR_XGB_conf")] >= 0.9),
         ("USROP sem vazamento: B-Y abaixo do XGBoost",
          usrop.loc["BY_fase_corr", "F-7 junto com o F-9"] < usrop.loc["XGB_todas", "F-7 junto com o F-9"]),
+        ("Modelo escolhido na validação = XGBoost",
+         pd.read_csv(TAB / "escolha_modelo_validacao.csv", index_col=0).escolha.eq("ML escolhido").idxmax() == "XGB"),
         ("Transferência por fase: XGBoost com 400 m empata com o B-Y (IC 95% contém zero)",
          tr.loc[("XGB", 400), "IC95_inf"] < 0 < tr.loc[("XGB", 400), "IC95_sup"]),
     ]
@@ -70,4 +74,6 @@ if __name__ == "__main__":
             if r.returncode != 0:
                 print(r.stderr[-3000:])
                 sys.exit(1)
+    if "--conferir" not in sys.argv:
+        subprocess.run([sys.executable, "figuras_d1.py"], cwd=D1 / "docs")
     sys.exit(0 if conferir() else 1)

@@ -1,0 +1,11 @@
+cenario,modelo,escolha,validacao,teste_comum,novo_regime
+"A, sem ROP do poço novo",BY,,16.58,10.44,8.39
+"A, sem ROP do poço novo",XGB,,15.88,11.92,10.7
+"A, sem ROP do poço novo",H_XGB,,17.09,10.84,11.33
+"A, sem ROP do poço novo",H_XGB_enc,lambda = 0.4,16.39,10.3,9.11
+"A, sem ROP do poço novo",H_XGB_oper,,17.16,11.83,11.07
+"A, sem ROP do poço novo",H_Ridge_oper,,16.96,10.11,8.41
+"B, ROP medida até 30 m acima",BY_rt,W = 20 m,13.48,8.02,7.8
+"B, ROP medida até 30 m acima",H_XGB_rt,W = 20 m,13.3,8.71,8.82
+"B, ROP medida até 30 m acima",XGB_rt,W = 20 m,12.72,8.55,9.26
+"B, ROP medida até 30 m acima",Persistencia,W = 20 m,13.55,7.54,7.41

@@ -241,11 +241,49 @@ No esquema do artigo, o ML ganha: XGBoost com as 11 entradas do USROP 9,80, com 
 Dois vazamentos explicam a vantagem:
 
 1. O esquema do artigo trata F-15 e F-15 S, e F-9 e F-9 A, como poços distintos, embora compartilhem o slot. Deixando o slot inteiro de fora: B-Y 12,37, XGBoost 10,56 (11 entradas) e 10,98 (entradas do D1).
-2. O arquivo do F-7 no USROP contém dados do F-9. Entre 301 e 633 m, ele concorda com o log WITSML do F-9 (correlação da ROP 0,93, diferença mediana 0,00 m/h, correlação do WOB 0,92) e não com o do F-7 (-0,19 e 20,7 m/h). Nas 6.147 linhas com a mesma profundidade medida nos dois arquivos do USROP, ROP e WOB são idênticos em 99,3%. Com o F-7 de teste, o modelo tem a resposta no treino; é por isso que o XGBoost chega a 2,95 m/h no F-7, contra 8,27 do GB do artigo e 22,9 do B-Y. Nos logs WITSML originais o F-7 e o F-9 não têm nenhum valor em comum: a duplicação foi introduzida na montagem do USROP.
+2. O arquivo do F-7 no USROP contém dados do F-9. Entre 301 e 633 m, ele concorda com o log WITSML do F-9 (correlação da ROP 0,93, diferença mediana 0,00 m/h, correlação do WOB 0,92) e não com o do F-7 (-0,19 e 20,7 m/h). Nas 6.147 linhas com a mesma profundidade medida nos dois arquivos do USROP, ROP e WOB são idênticos em 99,3%. Com o F-7 de teste, o modelo tem a resposta no treino; é por isso que o XGBoost chega a 2,95 m/h no F-7, contra 8,27 do GB na minha reprodução (11,1 no artigo, figura 6a de Tunkiel et al.) e 22,9 do B-Y. Nos logs WITSML originais o F-7 e o F-9 não têm nenhum valor em comum: a duplicação foi introduzida na montagem do USROP.
 
 Deixando o slot de fora e tratando o F-7 junto com o F-9: B-Y 12,81, XGBoost 13,20 (11 entradas) e 13,74 (entradas do D1). Sem avaliar o F-7: 12,19, 12,31 e 12,83. Sem os vazamentos, o resultado do USROP concorda com o do D1: o ML não supera o Bourgoyne-Young calibrado em poço não visto. O MAE de 10,73 do GB publicado por Tunkiel et al. (2021) é otimista pelos dois motivos.
 
 Consequência para o notebook 06: o diâmetro do F-7 que veio do USROP (147,5 m, 17,5 pol) é na verdade o do F-9. Como o relatório diário do F-7 também registra 17,5 pol nesse trecho, o valor não muda.
+
+## CNN 1D (notebook 11b, 10/12)
+
+Mesma janela de 20 m (40 bins) e mesmas entradas da LSTM, sem ROP passada. Duas convoluções 1D (32 filtros, núcleo 5, a segunda com dilatação 2), média da janela junto com a posição atual, camada densa; ln(ROP), perda L1, 25 épocas, 3 sementes. Sem limite, a ReLU extrapola e algumas janelas passam de 1.000 m/h nos slots de fora (F-12 chegou a 6.431 m/h); a predição foi limitada a 0,5-150 m/h, a faixa dos filtros físicos da base.
+
+MAE sem ROP controlada: 32,66 (treino, slot de fora), 15,09 (teste comum), 14,65 (novo regime). É o pior candidato. Dentro do treino inteiro o erro é 8,58: a rede decora os poços de treino e não generaliza. Uma versão menor (8 filtros, dropout 0,3, 10 épocas) chegou a 25,72, 13,08 e 12,99, ainda a pior na validação. A CNN 1D não muda a escolha nem as conclusões.
+
+## Escolha do modelo (notebook 12b, 10/12)
+
+Até aqui a apresentação mostrava, como "melhor ML" e "melhor híbrido", o Random Forest com busca e o híbrido Ridge, que são os melhores no teste comum. Isso é escolher olhando o teste. Tunkiel et al. (2021, seção 3.5) dizem o mesmo para o USROP: qualquer seleção de modelo tem de usar só os dados disponíveis para treino em cada iteração.
+
+Regra adotada: os 13 candidatos (Ridge, KNN, RF, XGBoost, MLP, LSTM, CNN 1D, RF e XGBoost com busca aninhada, híbridos Ridge, RF e XGBoost) são ordenados pelo MAE no treino com um slot de fora; o primeiro segue. MAE de validação: XGBoost 15,88; RF 16,52; (B-Y 16,58); Ridge 17,09; híbrido XGBoost 17,12; híbrido Ridge 17,21; LSTM 17,23; XGBoost com busca 17,39; RF com busca 17,43; híbrido RF 17,46; MLP 21,30; KNN 22,03; CNN 1D 32,66. Bootstrap nos 6 slots: XGBoost menos RF de -1,68 a -0,34 m/h (o XGBoost é melhor de fato); XGBoost menos B-Y de -3,77 a +1,66 (empate); híbrido XGBoost menos híbrido Ridge de -1,84 a +1,65 (empate). Por slot, o melhor ML varia (XGBoost em F-10 e F-4, LSTM em F-12, Ridge em F-5 e F-9, híbrido XGBoost em F-7).
+
+Seguem o XGBoost e o híbrido XGBoost, que já eram os modelos dos notebooks 13 a 15 (mesmos hiperparâmetros), então transferência, XAI e incerteza não mudam. Nos testes: XGBoost 11,92 e 10,71, híbrido XGBoost 11,01 e 11,21, contra 10,44 e 8,39 do B-Y. O híbrido Ridge (10,25 e 8,50) fica registrado como o melhor a posteriori, que só empata com o B-Y.
+
+Figuras: todas refeitas em inglês e com fontes grandes por `docs/figuras_d1.py`. A dependência parcial foi recalculada com XGBoost 3.4 (curvas quase iguais); as elasticidades citadas continuam as do notebook 14.
+
+## Outros híbridos, sem vazamento (notebook 12c, 10/12)
+
+Pergunta: existe híbrido que ganhe do B-Y sem olhar o teste? B-Y reajustado em cada rodada com a mesma rotina do notebook 08 (a2 a a6 >= 0, a1 médio para diâmetro ausente; reproduz o 16,58 da validação). Tudo escolhido na validação. MAE sem ROP controlada (validação, teste comum, novo regime):
+
+| Modelo | Validação | Teste comum | Novo regime |
+|---|---|---|---|
+| B-Y por fase | 16,58 | 10,44 | 8,39 |
+| Híbrido XGBoost (refeito, XGBoost 3.4) | 17,09 | 10,84 | 11,33 |
+| B-Y + 0,4 x corretor XGBoost (lambda escolhido na validação) | 16,39 | 10,30 | 9,11 |
+| corretor XGBoost só com operação (sem profundidade e diâmetro) | 17,16 | 11,83 | 11,07 |
+| corretor Ridge só com operação | 16,96 | 10,11 | 8,41 |
+| Tempo real, ROP medida até 30 m acima: B-Y + resíduo recente (W = 20 m) | 13,48 | 8,02 | 7,80 |
+| idem, híbrido XGBoost | 13,30 | 8,71 | 8,82 |
+| idem, XGBoost | 12,72 | 8,55 | 9,26 |
+| Persistência (mediana da ROP dos 20 m anteriores) | 13,55 | 7,54 | 7,41 |
+
+O encolhimento é o único híbrido abaixo do B-Y na validação, e perde na campanha. O Ridge só de operação empata nos testes (bootstrap por poço da diferença: -0,97 a 0,37 e -0,19 a 0,18), mas fica atrás na validação. Em tempo real o ganho vem da ROP medida: a persistência ganha de todos nos testes. Resposta: nenhum híbrido escolhido honestamente supera o B-Y nos dois testes.
+
+## Conferência do protocolo de Tunkiel et al. (2021)
+
+Conferido no PDF do artigo: há três cenários (Continuous Learning, com janelas de 30 m do próprio poço; All for One, treina em 6 poços e testa no 7o; One for All, treina em 1 e testa nos outros 6). O D1 reproduziu só o All for One. A lista de poços tem F-9 A e F-9, F-15 e F-15 S como poços separados, o que confirma o ponto do slot; o artigo não fala de slots, então é escolha de protocolo, não erro de conta. Faixas da tabela 1: F-7 de 301 a 634 m e F-9 de 225 a 634 m, compatíveis com a duplicação. Valores da figura 6a conferem: GB 10,73 e Bingham 14,61 no total, GB 11,1 no poço 1 (F-7). O artigo usa modelos sem ajuste e calibra Bingham com as mesmas divisões de treino e teste.
 
 ## Pendências
 

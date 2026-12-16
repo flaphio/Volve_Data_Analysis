@@ -1,0 +1,14 @@
+modelo,validacao,teste_comum,novo_regime,escolha
+XGB,15.88,11.92,10.71,ML escolhido
+RF,16.52,11.62,10.21,
+BY_fase,16.58,10.44,8.39,referência física
+Ridge,17.09,13.1,8.74,
+H_XGB,17.12,11.01,11.21,híbrido escolhido
+H_Ridge,17.21,10.25,8.5,
+LSTM,17.23,11.77,10.15,
+XGB_ajustado,17.39,11.96,10.92,
+RF_ajustado,17.43,11.32,9.7,
+H_RF,17.46,10.26,10.96,
+MLP,21.3,12.27,11.74,
+KNN,22.03,13.76,12.84,
+CNN,32.66,15.09,14.65,

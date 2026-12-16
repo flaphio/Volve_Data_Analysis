@@ -8,13 +8,15 @@ Em poços de Volve não vistos no treino, modelos de ML e um híbrido que corrig
 
 ## Resposta curta
 
-Não reduzem. Em poços não vistos, nem o ML puro (Ridge, KNN, Random Forest, XGBoost, MLP, LSTM), nem o híbrido, nem o ML com hiperparâmetros escolhidos por busca aninhada superam de forma relevante o Bourgoyne-Young calibrado por fase do poço. Os primeiros metros do poço novo não ajudam nenhum modelo, porque estão em outra fase. Por fase, o XGBoost precisa de cerca de 400 m do início da fase do poço novo para empatar com o B-Y, e o ganho não é estatisticamente distinguível de zero. No conjunto de referência USROP, a vantagem do ML que aparece no esquema publicado desaparece quando se removem dois vazamentos: poços do mesmo slot tratados como independentes e um arquivo (F-7) que contém dados de outro poço (F-9).
+Não reduzem. Treze candidatos de ML e híbridos foram ordenados só pela validação dentro do treino (um slot de fora por vez); o XGBoost foi o melhor e é o modelo que segue para a transferência, o XAI e a incerteza (notebook 12b). Em poços não vistos, nem o ML puro (Ridge, KNN, Random Forest, XGBoost, MLP, LSTM, CNN 1D), nem o híbrido, nem o ML com hiperparâmetros escolhidos por busca aninhada superam de forma relevante o Bourgoyne-Young calibrado por fase do poço. Os primeiros metros do poço novo não ajudam nenhum modelo, porque estão em outra fase. Por fase, o XGBoost precisa de cerca de 400 m do início da fase do poço novo para empatar com o B-Y, e o ganho não é estatisticamente distinguível de zero. No conjunto de referência USROP, a vantagem do ML que aparece no esquema publicado desaparece quando se removem dois vazamentos: poços do mesmo slot tratados como independentes e um arquivo (F-7) que contém dados de outro poço (F-9).
 
-| MAE (m/h), sem ROP controlada | B-Y por fase | Melhor ML puro | Melhor híbrido |
+| MAE (m/h), sem ROP controlada | B-Y por fase | XGBoost (escolhido na validação) | Híbrido XGBoost (escolhido na validação) |
 |---|---|---|---|
-| treino, slot de fora | 16,58 | 15,88 (XGBoost) | 17,12 (XGBoost) |
-| teste comum do bloco (F-14, F-15) | 10,44 | 11,32 (RF com busca) | 10,25 (Ridge) |
-| novo regime (campanha 2013-14) | 8,39 | 9,70 (RF com busca) | 8,50 (Ridge) |
+| treino, slot de fora (critério da escolha) | 16,58 | 15,88 | 17,12 |
+| teste comum do bloco (F-14, F-15) | 10,44 | 11,92 | 11,01 |
+| novo regime (campanha 2013-14) | 8,39 | 10,71 | 11,21 |
+
+Escolhendo pelo teste, o candidato seria o híbrido com corretor Ridge (10,25 e 8,50), que só empata com o B-Y; essa escolha usaria o teste como treino e não é a usada. A tabela completa está em `results/tabelas/escolha_modelo_validacao.csv`.
 
 Os números de cada etapa, as decisões e as limitações estão em `docs/diario_de_bordo.md`.
 
@@ -48,7 +50,7 @@ python rodar_d1.py
 
 `rodar_d1.py` executa os notebooks locais na ordem abaixo e confere os números principais. Tempo total de cerca de 40 minutos num notebook comum, a maior parte nos notebooks 09b, 10b, 11 e 13. Os notebooks 00 a 05a só rodam no Databricks e não precisam ser refeitos, porque o que eles exportam está em `dados/`.
 
-Ordem: 10, 05b, 06, 07, 08, 09, 09b, 10b, 11, 12, 13, 14, 15. O 10 vem primeiro porque clona o USROP, cujo diâmetro de broca o 06 usa.
+Ordem: 10, 05b, 06, 07, 08, 09, 09b, 10b, 11, 11b, 12, 12b, 12c, 13, 14, 15; no fim, `docs/figuras_d1.py` refaz as figuras em inglês. O 10 vem primeiro porque clona o USROP, cujo diâmetro de broca o 06 usa.
 
 ## Conteúdo
 
@@ -71,12 +73,15 @@ Ordem: 10, 05b, 06, 07, 08, 09, 09b, 10b, 11, 12, 13, 14, 15. O 10 vem primeiro 
 | `10_usrop_reproducao` | reprodução do cenário All for One de Tunkiel et al. (2021) | local ou Databricks | `usrop_all_for_one.csv`, figura 09 |
 | `10b_usrop_modelos` | B-Y, XGBoost e híbrido no USROP; vazamentos do benchmark (cerca de 4 min) | local | `usrop_*.csv`, figuras 14 e 15 |
 | `11_deep_learning` | MLP e LSTM, ensemble de 3 sementes (cerca de 7 min) | local | `dl_metricas.csv`, `pred_dl.csv.gz` |
+| `11b_cnn1d.py` | CNN 1D na mesma janela de 20 m da LSTM, ensemble de 3 sementes (cerca de 3 min) | local | `pred_cnn.csv.gz`, `cnn_metricas.csv` |
 | `12_hibrido` | B-Y corrigido por ML no resíduo; comparação de todos os modelos | local | `comparacao_*.csv`, `pred_hibrido.csv.gz`, figura 13 |
+| `12c_hibridos_variantes.py` | outros híbridos sem vazamento (encolhimento, corretor só de operação) e versão em tempo real; escolha só na validação (cerca de 1 min) | local | `hibridos_variantes.csv` |
+| `12b_escolha_do_modelo.py` | escolha do modelo que segue, só pela validação com slot de fora; bootstrap por slot | local | `escolha_modelo_*.csv` |
 | `13_transferencia` | curva de transferência por poço e por fase, bootstrap, peso (cerca de 5 min) | local | `transferencia_*.csv`, figura 16 |
 | `14_xai` | SHAP, permutação, dependência parcial, extrapolação, nível versus forma | local | `xai_*.csv`, figuras 17 e 18 |
 | `15_incerteza` | intervalos de 90% e cobertura | local | `incerteza_cobertura.csv`, `pred_intervalos.csv.gz`, figura 19 |
 
-Pastas: `notebooks/`, `results/figuras/` (numeradas na ordem da apresentação), `results/tabelas/`, `docs/diario_de_bordo.md` e `docs/relatorio/` (relatório em inglês, PDF, Word e fonte LaTeX; `gerar_figuras.py` refaz as figuras a partir das tabelas). Os dados intermediários ficam em `dados/`. O USROP é clonado pelo notebook 10 em `dados_externos/`, fora do Git.
+Pastas: `notebooks/`, `results/figuras/` (numeradas na ordem da apresentação), `results/tabelas/`, `docs/diario_de_bordo.md` e `docs/relatorio/` (relatório em inglês, PDF, Word e fonte LaTeX). Todas as figuras do relatório, do artigo do bloco e dos slides estão em inglês e com fontes grandes, geradas por `docs/figuras_d1.py` em `results/figures_en/` (e, com `D1_SLIDES=1`, em `results/figures_en_slides/`, versões para os slides); o script copia as figuras para `docs/relatorio/figuras` e `../docs/artigo/figs`. Os dados intermediários ficam em `dados/`. O USROP é clonado pelo notebook 10 em `dados_externos/`, fora do Git.
 
 ## Limitações
 
