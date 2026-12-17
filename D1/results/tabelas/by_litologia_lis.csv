@@ -1,0 +1,5 @@
+modelo,conjunto,MAE,n,slots_ou_pocos
+BY_fase,teste_comum,8.856517820956999,3500,"15/9-F-14, 15/9-F-15, 15/9-F-15A"
+BY_fase,treino,13.09462199699648,4500,"15/9-F-10, 15/9-F-12, 15/9-F-5"
+BY_fase_litologia,teste_comum,9.329590338922007,3500,"15/9-F-14, 15/9-F-15, 15/9-F-15A"
+BY_fase_litologia,treino,12.739817350365264,4500,"15/9-F-10, 15/9-F-12, 15/9-F-5"

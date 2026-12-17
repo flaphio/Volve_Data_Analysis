@@ -1,0 +1,14 @@
+particao,wellbore,bins_rop,bins_com_classe,bins_com_conflito,cobertura_pct
+teste comum,15/9-F-14 - Main Wellbore,2793,494,0,17.69
+teste comum,15/9-F-15 - Main Wellbore,2578,1206,0,46.78
+teste comum,15/9-F-15A - Main Wellbore,972,488,0,50.21
+teste comum,15/9-F-15S - Main Wellbore,3041,0,0,0.0
+treino,15/9-F-10 - Main Wellbore,9344,1924,0,20.59
+treino,15/9-F-12 - Main Wellbore,5072,1269,0,25.02
+treino,15/9-F-4 - Main Wellbore,936,0,0,0.0
+treino,15/9-F-5 - Main Wellbore,886,334,0,37.7
+treino,15/9-F-7 - Main Wellbore,603,0,0,0.0
+treino,15/9-F-9 - Main Wellbore,412,0,0,0.0
+treino,15/9-F-9 A - Main Wellbore,1204,0,0,0.0
+teste comum,TOTAL,9384,2188,0,23.32
+treino,TOTAL,18457,3527,0,19.11
