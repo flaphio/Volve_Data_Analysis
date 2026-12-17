@@ -1,0 +1,200 @@
+Saída no Databricks em 16/12/2026
+
+== 05d_witsml_trajetoria_litologia.py ==
+Arquivos XML no ZIP
+  trajectory: 63
+  formationMarker: 0
+  mudLog: 8
+
+CSVs exportados
+  /Volumes/workspace/volve_rop/export/trajetoria.csv — 4,504 linhas; 4,504 com os campos para análise
+  /Volumes/workspace/volve_rop/export/topos.csv — 0 linhas; 0 com os campos para análise
+  /Volumes/workspace/volve_rop/export/litologia_mudlog.csv — 3,614 linhas; 3,614 com os campos para análise
+
+Cobertura por wellbore
+                            trajectory  formationMarker  mudLog  estacoes_com_tvd
+wellbore                                                                         
+15/9-F-1 - Main Wellbore             8                0       0                 8
+15/9-F-10 - Main Wellbore          636                0       0               636
+15/9-F-12 - Main Wellbore          454                0       0               454
+15/9-F-14 - Main Wellbore          171                0       0               171
+15/9-F-15 - Main Wellbore          145                0       0               145
+15/9-F-15A - Main Wellbore         122                0       0               122
+15/9-F-15B - Main Wellbore          87                0       0                87
+15/9-F-15S - Main Wellbore         163                0       0               163
+15/9-F-4 - Main Wellbore           229                0       0               229
+15/9-F-5 - Main Wellbore           214                0       0               214
+15/9-F-7 - Main Wellbore            52                0       0                52
+15/9-F-9 - Main Wellbore            41                0       0                23
+15/9-F-9 A - Main Wellbore          30                0       0                30
+NO 15/9-F-1                        205                0     424               205
+NO 15/9-F-1 A                       96                0     467                96
+NO 15/9-F-1 B                       90                0     113                90
+NO 15/9-F-1 C                      180                0     185               180
+NO 15/9-F-11                        20                0       0                20
+NO 15/9-F-11 A                     319                0     479               319
+NO 15/9-F-11 B                     357                0     551               357
+NO 15/9-F-11 T2                    133                0    1054               133
+NO 15/9-F-12                       212                0       0               212
+NO 15/9-F-14                        94                0       0                94
+NO 15/9-F-15 C                      80                0       0                80
+NO 15/9-F-15 D                     114                0     341               114
+NO 15/9-F-4                         87                0       0                87
+NO 15/9-F-5                         98                0       0                98
+NO 15/9-F-7                         42                0       0                42
+NO 15/9-F-9 A                       25                0       0                25
+
+Busca no volume fora de Seismic para: formationMarker
+/Volumes/equinor_asa_volve_data_village/public/volve/Geophysical_Interpretations/Fault_polygons/2014_Volve_Hugin_Top.dat
+/Volumes/equinor_asa_volve_data_village/public/volve/Geophysical_Interpretations/Horizons/Horizons_DEPTH/Official_Horizons/Hugin_Fm_Top+ST10010ZC11_Near_190314_adj2_2760_EasyDC+STAT+DEPTH.dat
+/Volumes/equinor_asa_volve_data_village/public/volve/Geophysical_Interpretations/Horizons/Horizons_DEPTH/Official_Horizons/SHETLAND_GP_Top+ST10010ZC11_160913_unadj_EasyDC+STAT+DEPTH.dat
+/Volumes/equinor_asa_volve_data_village/public/volve/Geophysical_Interpretations/Horizons/Horizons_DEPTH/Official_Horizons/Ty_Fm_Top+ST10010ZC11_270613_updateF11wells_EasyDC+STAT+DEPTH.dat
+/Volumes/equinor_asa_volve_data_village/public/volve/Geophysical_Interpretations/Horizons/Horizons_TWT/Official_Horizons/Hugin_Fm_Top+ST10010ZC11_Near_190314+STAT+TIME.dat
+/Volumes/equinor_asa_volve_data_village/public/volve/Geophysical_Interpretations/Horizons/Horizons_TWT/Official_Horizons/SHETLAND_GP_Top+ST10010ZC11_Full+STAT+TIME.dat
+/Volumes/equinor_asa_volve_data_village/public/volve/Geophysical_Interpretations/Horizons/Horizons_TWT/Official_Horizons/Ty_Fm_Top+ST10010_Full+STAT+TIME.dat
+/Volumes/equinor_asa_volve_data_village/public/volve/Geophysical_Interpretations/Horizons/Horizons_TWT/Other_Horizons/Ty_Fm_Top+ST0202R08_PS_PSDM_FULL_PP+STAT+TIME.dat
+/Volumes/equinor_asa_volve_data_village/public/volve/Geophysical_Interpretations/Horizons/Horizons_TWT/Other_Horizons/Utsira_Top+ST10010_Pz_PSDM_Full+STAT+TIME.dat
+/Volumes/equinor_asa_volve_data_village/public/volve/Geophysical_Interpretations/Horizons/Horizons_TWT/Timelapse_Horizons/Top_Hugin+ST10010-ST0202+PUB+TIME.dat
+/Volumes/equinor_asa_volve_data_village/public/volve/Geophysical_Interpretations/Horizons/Horizons_TWT/Timelapse_Horizons/Top_Hugin_extreme+ST10010-ST0202+PUB+TIME.dat
+/Volumes/equinor_asa_volve_data_village/public/volve/Geophysical_Interpretations/Wells/Well_picks_Volve_v1.dat
+/Volumes/equinor_asa_volve_data_village/public/volve/Reservoir_Model-RMS_model/Export_Data/01-Volve_Production_PUD_PDO_2005/Point_surfaces/Realization_1/Top_Hu12/TopHuginfaultpoly2003.sat
+/Volumes/equinor_asa_volve_data_village/public/volve/Reservoir_Model-RMS_model/Export_Data/01-Volve_Production_PUD_PDO_2005/Point_surfaces/Realization_1/Top_Hu12/TopHuginfaultpoly2003.txt
+/Volumes/equinor_asa_volve_data_village/public/volve/Reservoir_Model-RMS_model/Export_Data/01-Volve_Production_PUD_PDO_2005/Point_surfaces/Realization_1/Top_Hugin/TopHugin_Depth_Mai2003.sat
+/Volumes/equinor_asa_volve_data_village/public/volve/Reservoir_Model-RMS_model/Export_Data/01-Volve_Production_PUD_PDO_2005/Point_surfaces/Realization_1/Top_Hugin/TopHugin_Depth_Mai2003.txt
+/Volumes/equinor_asa_volve_data_village/public/volve/Reservoir_Model-RMS_model/Export_Data/01-Volve_Production_PUD_PDO_2005/Point_surfaces/Realization_1/Top_Hugin/TopHugin_Depth_Mai2003_1.sat
+/Volumes/equinor_asa_volve_data_village/public/volve/Reservoir_Model-RMS_model/Export_Data/01-Volve_Production_PUD_PDO_2005/Point_surfaces/Realization_1/Top_Hugin/TopHugin_Depth_Mai2003_1.txt
+/Volumes/equinor_asa_volve_data_village/public/volve/Reservoir_Model-RMS_model/Volve_Full_Field_Geomodel_2014 (pp04xg03gf01sf01.rms2012.0)/clipboard/depthsurface2013/toptydepthmapbhi
+/Volumes/equinor_asa_volve_data_village/public/volve/Reservoir_Model-RMS_model/Volve_Full_Field_Geomodel_2014 (pp04xg03gf01sf01.rms2012.0)/clipboard/erosionadjustments/tophuginerosionsurface
+/Volumes/equinor_asa_volve_data_village/public/volve/Reservoir_Model-RMS_model/Volve_Full_Field_Geomodel_2014 (pp04xg03gf01sf01.rms2012.0)/clipboard/faciesmodelling/beltmodellinghelplines/unit33top
+/Volumes/equinor_asa_volve_data_village/public/volve/Reservoir_Model-RMS_model/Volve_Full_Field_Geomodel_2014 (pp04xg03gf01sf01.rms2012.0)/clipboard/fipnum2012marspe.2/atdepthnwfaultpolhugintoproxartxt
+/Volumes/equinor_asa_volve_data_village/public/volve/Reservoir_Model-RMS_model/Volve_Full_Field_Geomodel_2014 (pp04xg03gf01sf01.rms2012.0)/clipboard/fipnum2012marspe.2/nwfaultpolhugintoproxartxt
+/Volumes/equinor_asa_volve_data_village/public/volve/Reservoir_Model-RMS_model/Volve_Full_Field_Geomodel_2014 (pp04xg03gf01sf01.rms2012.0)/clipboard/horizonspostf1bnov2013/topcutpolygon
+/Volumes/equinor_asa_volve_data_village/public/volve/Reservoir_Model-RMS_model/Volve_Full_Field_Geomodel_2014 (pp04xg03gf01sf01.rms2012.0)/clipboard/horizonspostf1bnov2013/tophugindepthpointsnov2013
+/Volumes/equinor_asa_volve_data_village/public/volve/Reservoir_Model-RMS_model/Volve_Full_Field_Geomodel_2014 (pp04xg03gf01sf01.rms2012.0)/clipboard/horizonspostf1bnov2013/tophuginupdatenov2013polygons
+/Volumes/equinor_asa_volve_data_village/public/volve/Reservoir_Model-RMS_model/Volve_Full_Field_Geomodel_2014 (pp04xg03gf01sf01.rms2012.0)/clipboard/huginfmvolvetop
+/Volumes/equinor_asa_volve_data_village/public/volve/Reservoir_Model-RMS_model/Volve_Full_Field_Geomodel_2014 (pp04xg03gf01sf01.rms2012.0)/clipboard/postf1/newfaultnupsidetophugin
+/Volumes/equinor_asa_volve_data_village/public/volve/Reservoir_Model-RMS_model/Volve_Full_Field_Geomodel_2014 (pp04xg03gf01sf01.rms2012.0)/clipboard/st10010tophugin
+/Volumes/equinor_asa_volve_data_village/public/volve/Reservoir_Model-RMS_model/Volve_Full_Field_Geomodel_2014 (pp04xg03gf01sf01.rms2012.0)/colourtables/calcitemergedml315alldiscrete25
+/Volumes/equinor_asa_volve_data_village/public/volve/Reservoir_Model-RMS_model/Volve_Full_Field_Geomodel_2014 (pp04xg03gf01sf01.rms2012.0)/colourtables/calcitemergedml315rainbow.1
+/Volumes/equinor_asa_volve_data_village/public/volve/Reservoir_Model-RMS_model/Volve_Full_Field_Geomodel_2014 (pp04xg03gf01sf01.rms2012.0)/colourtables/calcitemergedml315rainbow.2
+/Volumes/equinor_asa_volve_data_village/public/volve/Reservoir_Model-RMS_model/Volve_Full_Field_Geomodel_2014 (pp04xg03gf01sf01.rms2012.0)/colourtables/faciesmergedmlrainbow
+/Volumes/equinor_asa_volve_data_village/public/volve/Reservoir_Model-RMS_model/Volve_Full_Field_Geomodel_2014 (pp04xg03gf01sf01.rms2012.0)/colourtables/pp04bphifeditfaciesmergedmlrainbow
+/Volumes/equinor_asa_volve_data_village/public/volve/Reservoir_Model-RMS_model/Volve_Full_Field_Geomodel_2014 (pp04xg03gf01sf01.rms2012.0)/colourtables/topmap
+/Volumes/equinor_asa_volve_data_village/public/volve/Reservoir_Model-RMS_model/Volve_Full_Field_Geomodel_2014 (pp04xg03gf01sf01.rms2012.0)/colourtables/topmapcontourfill
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_logs/14.DIV. REPORTS/15_9-F-1 A/15-9-F-1 A_Dip picking report no 3.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_logs/14.DIV. REPORTS/15_9-F-1 A/15-9-F-1 A_Dip picking report no 4.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_logs/14.DIV. REPORTS/15_9-F-1 A/15-9-F-1 A_Dip picking report no 5.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_logs/14.DIV. REPORTS/15_9-F-1 A/15-9-F-1 A_Dip picking report no 6.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_logs/14.DIV. REPORTS/15_9-F-1 A/15-9-F-1 A_Dip picking report no 7.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_logs/14.DIV. REPORTS/15_9-F-1 A/F-1 A Dip picking Report no 7.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_logs/14.DIV. REPORTS/15_9-F-1 B/15-9-F-1 B_Dip picking report no 1.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_logs/14.DIV. REPORTS/15_9-F-1 B/15-9-F-1 B_Dip picking report no 2.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_logs/14.DIV. REPORTS/15_9-F-1 B/15-9-F-1 B_Dip picking report no 3.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_logs/14.DIV. REPORTS/15_9-F-1 C/15-9-F-1 C_Dip pick table_real time.xlsx
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_logs/14.DIV. REPORTS/15_9-F-1 C/15-9-F-1 C_Dip picking report no 3.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_logs/14.DIV. REPORTS/15_9-F-1 C/15-9-F-1 C_Dip picking report no 5.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_logs/14.DIV. REPORTS/15_9-F-1 C/15-9-F-1 C_Dip picking report no 6.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_logs/14.DIV. REPORTS/15_9-F-1/15-9-F-1_Dip picking report no 1.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_logs/14.DIV. REPORTS/15_9-F-1/15-9-F-1_Dip picking report no 2.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_logs/14.DIV. REPORTS/15_9-F-1/15-9-F-1_Real time_dip pick table.txt
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_logs/14.DIV. REPORTS/15_9-F-11 T2/F-11 T2_Image data picks report_LWD memory_RNS.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_logs_pr_WELL/15_9-F-1 A/14.DIV.REPORTS/15-9-F-1 A_Dip picking report no 3.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_logs_pr_WELL/15_9-F-1 A/14.DIV.REPORTS/15-9-F-1 A_Dip picking report no 4.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_logs_pr_WELL/15_9-F-1 A/14.DIV.REPORTS/15-9-F-1 A_Dip picking report no 5.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_logs_pr_WELL/15_9-F-1 A/14.DIV.REPORTS/15-9-F-1 A_Dip picking report no 6.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_logs_pr_WELL/15_9-F-1 A/14.DIV.REPORTS/15-9-F-1 A_Dip picking report no 7.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_logs_pr_WELL/15_9-F-1 A/14.DIV.REPORTS/F-1 A Dip picking Report no 7.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_logs_pr_WELL/15_9-F-1 B/14.DIV.REPORTS/15-9-F-1 B_Dip picking report no 1.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_logs_pr_WELL/15_9-F-1 B/14.DIV.REPORTS/15-9-F-1 B_Dip picking report no 2.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_logs_pr_WELL/15_9-F-1 B/14.DIV.REPORTS/15-9-F-1 B_Dip picking report no 3.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_logs_pr_WELL/15_9-F-1 C/14.DIV.REPORTS/15-9-F-1 C_Dip pick table_real time.xlsx
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_logs_pr_WELL/15_9-F-1 C/14.DIV.REPORTS/15-9-F-1 C_Dip picking report no 3.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_logs_pr_WELL/15_9-F-1 C/14.DIV.REPORTS/15-9-F-1 C_Dip picking report no 5.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_logs_pr_WELL/15_9-F-1 C/14.DIV.REPORTS/15-9-F-1 C_Dip picking report no 6.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_logs_pr_WELL/15_9-F-1/14.DIV.REPORTS/15-9-F-1_Dip picking report no 1.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_logs_pr_WELL/15_9-F-1/14.DIV.REPORTS/15-9-F-1_Dip picking report no 2.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_logs_pr_WELL/15_9-F-1/14.DIV.REPORTS/15-9-F-1_Real time_dip pick table.txt
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_logs_pr_WELL/15_9-F-11 T2/14.DIV.REPORTS/F-11 T2_Image data picks report_LWD memory_RNS.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/EDM.XML/Volve F.edm.xml
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/EDM.XML/Volve F.edm.zip
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/EDT_EDM_read_me.txt
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/StressCheck/F-13 _IOR_SE_entry(Top Hugin)  rev1 YH-(170221).sck
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/15_9-19/15_9-19 A/15_9-19 A_Standard_Survey_NPD.txt
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/15_9-19/15_9-19 A/15_9-19_A_Standard Survey - Geographic.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/15_9-19/15_9-19 BT2/15_9-19 BT2_Standard_Survey_NPD.txt
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/15_9-19/15_9-19 BT2/15_9-19_BT2_Standard Survey - Geographic.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/15_9-19/15_9-19 SR/15_9-19 SR_Standard_Survey_NPD.txt
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/15_9-19/15_9-19 SR/15_9-19_SR_Standard Survey - Geographic.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/15_9-F-1/15_9-F-1 A/Standard Survey Report_Volve F_F-1_F-1 A_159-F-1 A rev0_PLAN.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/15_9-F-1/15_9-F-1 A/Standard Survey Report_Volve F_F-1_F-1 A_F-1 A_ACTUAL.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/15_9-F-1/15_9-F-1 B/Standard Survey Report_Volve F_F-1_F-1 B_159-F-1 B Northwest Injector DG2 revp2_PLAN.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/15_9-F-1/15_9-F-1 B/Standard Survey Report_Volve F_F-1_F-1 B_F-1 B_ACTUAL.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/15_9-F-1/15_9-F-1 C/Standard Survey Report_Volve F_F-1_F-1 C_F-1 C InjectorProducer opt3 revp2_PLAN.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/15_9-F-1/15_9-F-1 C/Standard Survey Report_Volve F_F-1_F-1 C_F-1 C_ACTUAL.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/15_9-F-1/15_9-F-1/Standard Survey Report_Volve F_F-1_F-1_159-F-1 North Upside Pilot DG2 revp1_PLAN.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/15_9-F-1/15_9-F-1/Standard Survey Report_Volve F_F-1_F-1_F-1_ACTUAL.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/15_9-F-10/15_9-F-10 A/Standard Survey Report_Volve F_F-10_F-10 A_F-10 A rev#7 LHULT 171115_PLAN.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/15_9-F-10/15_9-F-10/Standard Survey Report_F10 Rev 51 280409_PLAN.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/15_9-F-10/15_9-F-10/Standard Survey Report_Volve F_F-10_F-10_F-10_ACTUAL.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/15_9-F-11/15_9-F-11 A/Standard Survey Report_Volve F_F-11_159-F-11 A_159-F-11 A NWest PIL DG3 rev0_PLAN.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/15_9-F-11/15_9-F-11 A/Standard Survey Report_Volve F_F-11_159-F-11 A_159-F-11 A_ACTUAL.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/15_9-F-11/15_9-F-11 B/Standard Survey Report_Volve F_F-11_159-F-11 B_159-F-11 B IOR DG3 rev0_PLAN.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/15_9-F-11/15_9-F-11 B/Standard Survey Report_Volve F_F-11_159-F-11 B_159-F-11 B_ACTUAL.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/15_9-F-11/15_9-F-11 T2/Standard Survey Report_Volve F_F-11_159-F-11 T2_159-F-11 T2 rev0_PLAN.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/15_9-F-11/15_9-F-11 T2/Standard Survey Report_Volve F_F-11_159-F-11 T2_159-F-11 T2_ACTUAL.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/15_9-F-11/15_9-F-11/Standard Survey Report_Volve F_F-11_159-F-11_159-F-11 rev0_PLAN.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/15_9-F-11/15_9-F-11/Standard Survey Report_Volve F_F-11_159-F-11_159-F-11_ACTUAL.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/15_9-F-12/15_9-F-12/Standard Survey Report_Volve F_F-12_F-12_F-12_ACTUAL.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/15_9-F-12/15_9-F-12/Standard Survey Report_Volve F_F-12_F-12_F12 Rev011 CC 240707_PLAN.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/15_9-F-13/15_9-F-13/Standard Survey Report_Volve F_F-13_F-13_F-13 Main field rev#5 STGAL 051115_PLAN.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/15_9-F-13/15_9-F-13/Volve F_F-13_F-13_F-13 _IOR_SE_entry(Top Hugin)  rev1 YH-(170221)_PROTOTYPE
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/15_9-F-14/15_9-F-14/Standard Survey Report_Volve F_F-14_F-14_F-14_ACTUAL.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/15_9-F-14/15_9-F-14/Standard Survey Report_Volve F_F-14_F-14_F14 Rev6 from 958CP 270508 CC_PLAN.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/15_9-F-15/15_9-F-15 A/Standard Survey Report_Volve F_F-15_F-15A_F-15A_ACTUAL.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/15_9-F-15/15_9-F-15 B/Standard Survey Report_Volve F_F-15_F-15B_F-15B Rev 1 Openhole 060109_PLAN.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/15_9-F-15/15_9-F-15 B/Standard Survey Report_Volve F_F-15_F-15B_F-15B_ACTUAL.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/15_9-F-15/15_9-F-15 C/Standard Survey Report_Volve F_F-15_F-15C_F-15C_ACTUAL.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/15_9-F-15/15_9-F-15 D/Standard Survey Report_Volve F_F-15_F-15D_159-F-15 D revp8_PLAN.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/15_9-F-15/15_9-F-15 D/Standard Survey Report_Volve F_F-15_F-15D_F-15D_ACTUAL.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/15_9-F-15/15_9-F-15/Standard Survey Report_Volve F_F-15_F-15_F-15_ACTUAL.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/15_9-F-2/15_9-F-2/Standard Survey Report_Volve F_F-2_F-2_F-2 rev#2 STGAL 151015_PLAN.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/15_9-F-3/15_9-F-3/Standard Survey Report_Volve F_F-3_F-3_F-3 rev#1 STGAL 151015_PLAN.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/15_9-F-3/15_9-F-3/Volve F_F-3_F-3_F-3 _IOR_SE_entry(Top Hugin)  rev2 YH-(240221)_PROTOTYPE
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/15_9-F-4/15_9-F-4/Standard Survey Report_Volve F_F-4_F-4_F-4_ACTUAL.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/15_9-F-4/15_9-F-4/Standard Survey Report_Volve F_F-4_F-4_F4 Rev 016 FinalCoords CC 310707_PLAN.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/15_9-F-5/15_9-F-5/Standard Survey Report_Volve F_F-5_F-5_F-5_ACTUAL.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/15_9-F-5/15_9-F-5/Standard Survey Report_Volve F_F-5_F-5_F5 Rev 143 131207_PLAN.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/15_9-F-7/15_9-F-7/Standard Survey Report_Volve F_F-7_F-7_F-7_ACTUAL.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/15_9-F-7/15_9-F-7/Standard Survey Report_Volve F_F-7_F-7_F7 Rev013 FinalCoords CC 040707_PLAN.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/15_9-F-8/15_9-F-8/Standard Survey Report_Volve F_F-8_F-8_F8 Volve Sør Prod DRAFT NewRigCoords 220607_PLAN.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/15_9-F-9/15_9-F-9 A/Standard Survey Report_Volve F_F-9_F-9 A_F-9 A_ACTUAL.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/15_9-F-9/15_9-F-9 A/Standard Survey Report_Volve F_F-9_F-9 A_F-9A Utsira Water injector Rev10 RM KO426m 120609_PLAN.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/15_9-F-9/15_9-F-9/Standard Survey Report_Volve F_F-9_F-9_F-9_ACTUAL.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/15_9-F-9/15_9-F-9/Standard Survey Report_Volve F_F-9_F-9_F9 Rev 013 061207 tangent from 750m_PLAN.pdf
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/Relief well location 3/F-15 C Top Resevoir Intersection/Volve F_Relief well location 3_F-15 C Top Resevoir Intersection_F-15 C Top Reservoir Intersection revp1_PLAN
+/Volumes/equinor_asa_volve_data_village/public/volve/Well_technical_data/WellWellbore/Relief well location 4/F-15 C Top Reservoir Intersection/Volve F_Relief well location 4_F-15 C Top Reservoir Intersection_F-15 C Top Reservoir Intersection revp1_PLAN
+== 05e_topos_well_picks.py ==
+Picks da fonte: 409 em 35 wellbores.
+Candidatos na grade de ROP: 112 em 16 wellbores.
+                            bins_rop  md_rop_min  md_rop_max  picks_do_wellbore  topos_candidatos  topos_dentro_da_faixa_rop
+wellbore
+15/9-F-10 - Main Wellbore       9344       175.5      5062.5                 12                 8                          5
+15/9-F-12 - Main Wellbore       5072       225.0      3464.0                 15                 8                          8
+15/9-F-14 - Main Wellbore       2793       193.5      3466.0                 22                 9                          8
+15/9-F-15 - Main Wellbore       2578      1203.0      2591.0                 13                 7                          0
+15/9-F-15A - Main Wellbore       972      2493.0      3231.5                 12                 6                          3
+15/9-F-15S - Main Wellbore      3041      2543.0      4089.5                  0                 0                          0
+15/9-F-4 - Main Wellbore         936       257.0      1359.5                 15                 9                          1
+15/9-F-5 - Main Wellbore         886      2874.5      3793.0                 14                 8                          6
+15/9-F-7 - Main Wellbore         603       209.0       914.0                  4                 1                          1
+15/9-F-9 - Main Wellbore         412       218.5       632.5                  4                 0                          0
+15/9-F-9 A - Main Wellbore      1204       489.5      1205.5                  0                 0                          0
+NO 15/9-F-1                     6333       223.0      3632.0                 13                 7                          7
+NO 15/9-F-1 A                   2163      2593.5      3682.0                 15                 9                          9
+NO 15/9-F-1 B                   1698      2616.5      3465.0                 14                 6                          6
+NO 15/9-F-1 C                   5460      1364.0      4093.5                 16                 5                          5
+NO 15/9-F-11 A                  2364      2580.5      3762.0                 14                 7                          7
+NO 15/9-F-11 B                  4393      2566.5      4770.0                 33                 8                          8
+NO 15/9-F-11 T2                 7614       238.5      4561.5                 14                 8                          8
+NO 15/9-F-15 D                  4134      2618.0      4684.5                 14                 6                          6
+Arquivo gravado: /Volumes/workspace/volve_rop/export/topos.csv

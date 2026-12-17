@@ -1,0 +1,3615 @@
+wellbore,mdTop,mdBottom,lithology,lithPc,tipo_amostra
+NO 15/9-F-1,2750.0,2760.0,claystone,30.0,cuttings
+NO 15/9-F-1,2750.0,2760.0,limestone,30.0,cuttings
+NO 15/9-F-1,2750.0,2760.0,sandstone,40.0,cuttings
+NO 15/9-F-1,2759.9,2769.7,limestone,100.0,interpreted
+NO 15/9-F-1,2760.0,2770.0,sandstone,10.0,cuttings
+NO 15/9-F-1,2760.0,2770.0,claystone,40.0,cuttings
+NO 15/9-F-1,2760.0,2770.0,limestone,50.0,cuttings
+NO 15/9-F-1,2769.7,2779.8,limestone,100.0,interpreted
+NO 15/9-F-1,2770.0,2780.0,claystone,30.0,cuttings
+NO 15/9-F-1,2770.0,2780.0,limestone,60.0,cuttings
+NO 15/9-F-1,2770.0,2780.0,sandstone,10.0,cuttings
+NO 15/9-F-1,2779.8,2790.4,limestone,100.0,interpreted
+NO 15/9-F-1,2780.0,2790.0,claystone,20.0,cuttings
+NO 15/9-F-1,2780.0,2790.0,sandstone,10.0,cuttings
+NO 15/9-F-1,2780.0,2790.0,limestone,70.0,cuttings
+NO 15/9-F-1,2790.0,2800.0,limestone,90.0,cuttings
+NO 15/9-F-1,2790.0,2800.0,claystone,10.0,cuttings
+NO 15/9-F-1,2790.4,2799.9,limestone,100.0,interpreted
+NO 15/9-F-1,2799.9,2809.9,limestone,100.0,interpreted
+NO 15/9-F-1,2800.0,2810.0,claystone,10.0,cuttings
+NO 15/9-F-1,2800.0,2810.0,limestone,90.0,cuttings
+NO 15/9-F-1,2809.9,2820.0,limestone,100.0,interpreted
+NO 15/9-F-1,2810.0,2820.0,claystone,20.0,cuttings
+NO 15/9-F-1,2810.0,2820.0,limestone,100.0,cuttings
+NO 15/9-F-1,2810.0,2820.0,sandstone,10.0,cuttings
+NO 15/9-F-1,2820.0,2829.7,limestone,100.0,interpreted
+NO 15/9-F-1,2820.0,2830.0,limestone,100.0,cuttings
+NO 15/9-F-1,2820.0,2830.0,claystone,30.0,cuttings
+NO 15/9-F-1,2820.0,2830.0,sandstone,10.0,cuttings
+NO 15/9-F-1,2829.7,2839.9,limestone,100.0,interpreted
+NO 15/9-F-1,2830.0,2840.0,limestone,100.0,cuttings
+NO 15/9-F-1,2830.0,2840.0,claystone,40.0,cuttings
+NO 15/9-F-1,2830.0,2840.0,sandstone,10.0,cuttings
+NO 15/9-F-1,2839.9,2849.7,limestone,100.0,interpreted
+NO 15/9-F-1,2840.0,2850.0,limestone,100.0,cuttings
+NO 15/9-F-1,2840.0,2850.0,claystone,30.0,cuttings
+NO 15/9-F-1,2840.0,2850.0,sandstone,40.0,cuttings
+NO 15/9-F-1,2849.7,2860.1,limestone,100.0,interpreted
+NO 15/9-F-1,2850.0,2860.0,limestone,100.0,cuttings
+NO 15/9-F-1,2850.0,2860.0,sandstone,70.0,cuttings
+NO 15/9-F-1,2860.0,2870.0,limestone,100.0,cuttings
+NO 15/9-F-1,2860.0,2870.0,sandstone,70.0,cuttings
+NO 15/9-F-1,2860.1,2869.9,limestone,100.0,interpreted
+NO 15/9-F-1,2869.9,2880.1,limestone,100.0,interpreted
+NO 15/9-F-1,2870.0,2880.0,limestone,100.0,cuttings
+NO 15/9-F-1,2870.0,2880.0,sandstone,80.0,cuttings
+NO 15/9-F-1,2880.0,2890.0,limestone,100.0,cuttings
+NO 15/9-F-1,2880.0,2890.0,sandstone,90.0,cuttings
+NO 15/9-F-1,2880.1,2890.2,limestone,100.0,interpreted
+NO 15/9-F-1,2890.0,2900.0,sandstone,90.0,cuttings
+NO 15/9-F-1,2890.0,2900.0,limestone,100.0,cuttings
+NO 15/9-F-1,2890.2,2900.2,limestone,100.0,interpreted
+NO 15/9-F-1,2900.0,2910.0,limestone,100.0,cuttings
+NO 15/9-F-1,2900.2,2910.3,limestone,100.0,interpreted
+NO 15/9-F-1,2910.0,2920.0,limestone,100.0,cuttings
+NO 15/9-F-1,2910.3,2920.3,limestone,100.0,interpreted
+NO 15/9-F-1,2920.0,2930.0,limestone,100.0,cuttings
+NO 15/9-F-1,2920.3,2930.0,limestone,100.0,interpreted
+NO 15/9-F-1,2930.0,2940.0,limestone,100.0,cuttings
+NO 15/9-F-1,2930.0,2940.2,limestone,100.0,interpreted
+NO 15/9-F-1,2940.0,2950.0,limestone,100.0,cuttings
+NO 15/9-F-1,2940.2,2950.1,limestone,100.0,interpreted
+NO 15/9-F-1,2950.0,2960.0,limestone,100.0,cuttings
+NO 15/9-F-1,2950.1,2959.7,limestone,100.0,interpreted
+NO 15/9-F-1,2959.7,2970.1,limestone,100.0,interpreted
+NO 15/9-F-1,2960.0,2970.0,limestone,100.0,cuttings
+NO 15/9-F-1,2970.0,2980.0,limestone,100.0,cuttings
+NO 15/9-F-1,2970.1,2979.6,limestone,100.0,interpreted
+NO 15/9-F-1,2979.6,2990.3,limestone,100.0,interpreted
+NO 15/9-F-1,2980.0,2990.0,limestone,100.0,cuttings
+NO 15/9-F-1,2990.0,3000.0,limestone,100.0,cuttings
+NO 15/9-F-1,2990.3,3000.7,limestone,100.0,interpreted
+NO 15/9-F-1,3000.0,3010.0,limestone,100.0,cuttings
+NO 15/9-F-1,3000.7,3010.1,limestone,100.0,interpreted
+NO 15/9-F-1,3010.0,3020.0,limestone,100.0,cuttings
+NO 15/9-F-1,3010.1,3019.2,limestone,100.0,interpreted
+NO 15/9-F-1,3019.2,3030.2,limestone,100.0,interpreted
+NO 15/9-F-1,3020.0,3030.0,limestone,100.0,cuttings
+NO 15/9-F-1,3030.0,3040.0,limestone,100.0,cuttings
+NO 15/9-F-1,3030.2,3038.7,limestone,100.0,interpreted
+NO 15/9-F-1,3038.7,3049.6,limestone,100.0,interpreted
+NO 15/9-F-1,3040.0,3050.0,limestone,100.0,cuttings
+NO 15/9-F-1,3049.6,3059.8,limestone,100.0,interpreted
+NO 15/9-F-1,3050.0,3060.0,limestone,100.0,cuttings
+NO 15/9-F-1,3059.8,3070.3,limestone,100.0,interpreted
+NO 15/9-F-1,3060.0,3070.0,limestone,100.0,cuttings
+NO 15/9-F-1,3070.0,3080.0,limestone,100.0,cuttings
+NO 15/9-F-1,3070.0,3080.0,marl,50.0,cuttings
+NO 15/9-F-1,3070.3,3080.0,limestone,100.0,interpreted
+NO 15/9-F-1,3080.0,3088.0,limestone,100.0,interpreted
+NO 15/9-F-1,3080.0,3090.0,limestone,80.0,cuttings
+NO 15/9-F-1,3080.0,3090.0,marl,20.0,cuttings
+NO 15/9-F-1,3088.0,3099.9,marl,100.0,interpreted
+NO 15/9-F-1,3090.0,3100.0,limestone,50.0,cuttings
+NO 15/9-F-1,3090.0,3100.0,marl,50.0,cuttings
+NO 15/9-F-1,3099.9,3109.9,marl,100.0,interpreted
+NO 15/9-F-1,3100.0,3110.0,marl,70.0,cuttings
+NO 15/9-F-1,3100.0,3110.0,limestone,30.0,cuttings
+NO 15/9-F-1,3109.9,3120.2,marl,100.0,interpreted
+NO 15/9-F-1,3110.0,3120.0,limestone,15.0,cuttings
+NO 15/9-F-1,3110.0,3120.0,marl,85.0,cuttings
+NO 15/9-F-1,3120.0,3130.0,marl,90.0,cuttings
+NO 15/9-F-1,3120.0,3130.0,limestone,10.0,cuttings
+NO 15/9-F-1,3120.2,3130.4,marl,100.0,interpreted
+NO 15/9-F-1,3130.0,3140.0,limestone,10.0,cuttings
+NO 15/9-F-1,3130.0,3140.0,marl,90.0,cuttings
+NO 15/9-F-1,3130.4,3140.1,marl,100.0,interpreted
+NO 15/9-F-1,3140.0,3150.0,limestone,5.0,cuttings
+NO 15/9-F-1,3140.0,3150.0,marl,95.0,cuttings
+NO 15/9-F-1,3140.1,3149.7,marl,100.0,interpreted
+NO 15/9-F-1,3149.7,3160.1,marl,100.0,interpreted
+NO 15/9-F-1,3150.0,3160.0,marl,100.0,cuttings
+NO 15/9-F-1,3160.0,3170.0,marl,100.0,cuttings
+NO 15/9-F-1,3160.1,3170.0,marl,100.0,interpreted
+NO 15/9-F-1,3170.0,3180.0,marl,100.0,cuttings
+NO 15/9-F-1,3170.0,3180.0,marl,100.0,interpreted
+NO 15/9-F-1,3180.0,3190.3,marl,100.0,interpreted
+NO 15/9-F-1,3180.0,3190.0,marl,100.0,cuttings
+NO 15/9-F-1,3190.0,3200.0,marl,100.0,cuttings
+NO 15/9-F-1,3190.3,3200.1,marl,100.0,interpreted
+NO 15/9-F-1,3199.9,3209.8,marl,100.0,interpreted
+NO 15/9-F-1,3200.0,3210.0,marl,90.0,cuttings
+NO 15/9-F-1,3200.0,3210.0,limestone,10.0,cuttings
+NO 15/9-F-1,3200.1,3210.1,marl,100.0,interpreted
+NO 15/9-F-1,3209.8,3213.9,marl,100.0,interpreted
+NO 15/9-F-1,3210.0,3216.0,marl,70.0,cuttings
+NO 15/9-F-1,3210.0,3216.0,limestone,30.0,cuttings
+NO 15/9-F-1,3210.1,3214.0,marl,100.0,interpreted
+NO 15/9-F-1,3213.9,3220.0,limestone,100.0,interpreted
+NO 15/9-F-1,3214.0,3220.2,limestone,100.0,interpreted
+NO 15/9-F-1,3216.0,3219.0,marl,40.0,cuttings
+NO 15/9-F-1,3216.0,3219.0,limestone,50.0,cuttings
+NO 15/9-F-1,3216.0,3219.0,sandstone,10.0,cuttings
+NO 15/9-F-1,3219.0,3222.0,marl,70.0,cuttings
+NO 15/9-F-1,3219.0,3222.0,limestone,30.0,cuttings
+NO 15/9-F-1,3220.0,3269.8,marl,100.0,interpreted
+NO 15/9-F-1,3220.2,3230.1,marl,100.0,interpreted
+NO 15/9-F-1,3222.0,3225.0,marl,70.0,cuttings
+NO 15/9-F-1,3222.0,3225.0,limestone,30.0,cuttings
+NO 15/9-F-1,3225.0,3228.0,limestone,20.0,cuttings
+NO 15/9-F-1,3225.0,3228.0,marl,80.0,cuttings
+NO 15/9-F-1,3228.0,3231.0,marl,90.0,cuttings
+NO 15/9-F-1,3228.0,3231.0,limestone,10.0,cuttings
+NO 15/9-F-1,3230.1,3240.2,marl,100.0,interpreted
+NO 15/9-F-1,3231.0,3234.0,marl,100.0,cuttings
+NO 15/9-F-1,3234.0,3237.0,marl,100.0,cuttings
+NO 15/9-F-1,3237.0,3240.0,marl,100.0,cuttings
+NO 15/9-F-1,3240.0,3243.0,marl,100.0,cuttings
+NO 15/9-F-1,3240.2,3250.1,marl,100.0,interpreted
+NO 15/9-F-1,3243.0,3246.0,marl,100.0,cuttings
+NO 15/9-F-1,3246.0,3249.0,marl,100.0,cuttings
+NO 15/9-F-1,3249.0,3252.0,marl,100.0,cuttings
+NO 15/9-F-1,3250.1,3260.0,marl,100.0,interpreted
+NO 15/9-F-1,3252.0,3255.0,marl,100.0,cuttings
+NO 15/9-F-1,3255.0,3258.0,marl,100.0,cuttings
+NO 15/9-F-1,3258.0,3261.0,marl,100.0,cuttings
+NO 15/9-F-1,3260.0,3270.1,marl,100.0,interpreted
+NO 15/9-F-1,3261.0,3264.0,marl,100.0,cuttings
+NO 15/9-F-1,3264.0,3267.0,marl,100.0,cuttings
+NO 15/9-F-1,3267.0,3270.0,marl,90.0,cuttings
+NO 15/9-F-1,3267.0,3270.0,marl,100.0,cuttings
+NO 15/9-F-1,3269.8,3318.7,claystone,100.0,interpreted
+NO 15/9-F-1,3270.0,3273.0,marl,30.0,cuttings
+NO 15/9-F-1,3270.0,3273.0,claystone,70.0,cuttings
+NO 15/9-F-1,3270.1,3280.1,claystone,100.0,interpreted
+NO 15/9-F-1,3273.0,3276.0,claystone,100.0,cuttings
+NO 15/9-F-1,3273.0,3276.0,marl,70.0,cuttings
+NO 15/9-F-1,3276.0,3279.0,claystone,100.0,cuttings
+NO 15/9-F-1,3276.0,3279.0,marl,70.0,cuttings
+NO 15/9-F-1,3279.0,3282.0,claystone,100.0,cuttings
+NO 15/9-F-1,3280.1,3290.2,claystone,100.0,interpreted
+NO 15/9-F-1,3282.0,3285.0,claystone,100.0,cuttings
+NO 15/9-F-1,3285.0,3288.0,claystone,100.0,cuttings
+NO 15/9-F-1,3288.0,3291.0,claystone,100.0,cuttings
+NO 15/9-F-1,3290.2,3300.1,claystone,100.0,interpreted
+NO 15/9-F-1,3291.0,3294.0,claystone,100.0,cuttings
+NO 15/9-F-1,3294.0,3297.0,claystone,100.0,cuttings
+NO 15/9-F-1,3297.0,3300.0,claystone,100.0,cuttings
+NO 15/9-F-1,3300.0,3303.0,claystone,100.0,cuttings
+NO 15/9-F-1,3300.1,3310.1,claystone,100.0,interpreted
+NO 15/9-F-1,3303.0,3306.0,claystone,100.0,cuttings
+NO 15/9-F-1,3306.0,3309.0,claystone,100.0,cuttings
+NO 15/9-F-1,3309.0,3312.0,claystone,100.0,cuttings
+NO 15/9-F-1,3310.1,3319.0,claystone,100.0,interpreted
+NO 15/9-F-1,3312.0,3315.0,claystone,100.0,cuttings
+NO 15/9-F-1,3312.0,3315.0,sandstone,70.0,cuttings
+NO 15/9-F-1,3315.0,3318.0,sandstone,60.0,cuttings
+NO 15/9-F-1,3315.0,3318.0,claystone,100.0,cuttings
+NO 15/9-F-1,3318.0,3321.0,claystone,30.0,cuttings
+NO 15/9-F-1,3318.0,3321.0,sandstone,70.0,cuttings
+NO 15/9-F-1,3318.7,3321.8,sandstone,100.0,interpreted
+NO 15/9-F-1,3319.0,3321.9,sandstone,100.0,interpreted
+NO 15/9-F-1,3321.0,3324.0,sandstone,30.0,cuttings
+NO 15/9-F-1,3321.0,3324.0,claystone,70.0,cuttings
+NO 15/9-F-1,3321.8,3325.2,claystone,100.0,interpreted
+NO 15/9-F-1,3321.9,3325.6,claystone,100.0,interpreted
+NO 15/9-F-1,3324.0,3327.0,sandstone,60.0,cuttings
+NO 15/9-F-1,3324.0,3327.0,claystone,40.0,cuttings
+NO 15/9-F-1,3325.2,3439.6,sandstone,100.0,interpreted
+NO 15/9-F-1,3325.6,3330.1,sandstone,100.0,interpreted
+NO 15/9-F-1,3327.0,3330.0,sandstone,100.0,cuttings
+NO 15/9-F-1,3330.0,3333.0,sandstone,100.0,cuttings
+NO 15/9-F-1,3330.1,3340.2,sandstone,100.0,interpreted
+NO 15/9-F-1,3333.0,3336.0,sandstone,100.0,cuttings
+NO 15/9-F-1,3336.0,3339.0,sandstone,100.0,cuttings
+NO 15/9-F-1,3339.0,3342.0,sandstone,100.0,cuttings
+NO 15/9-F-1,3340.2,3350.1,sandstone,100.0,interpreted
+NO 15/9-F-1,3342.0,3345.0,sandstone,100.0,cuttings
+NO 15/9-F-1,3345.0,3348.0,sandstone,100.0,cuttings
+NO 15/9-F-1,3348.0,3351.0,sandstone,100.0,cuttings
+NO 15/9-F-1,3350.1,3360.1,sandstone,100.0,interpreted
+NO 15/9-F-1,3351.0,3354.0,sandstone,100.0,cuttings
+NO 15/9-F-1,3354.0,3357.0,sandstone,100.0,cuttings
+NO 15/9-F-1,3357.0,3360.0,sandstone,100.0,cuttings
+NO 15/9-F-1,3360.0,3363.0,sandstone,100.0,cuttings
+NO 15/9-F-1,3360.0,3363.0,sandstone,90.0,cuttings
+NO 15/9-F-1,3360.1,3370.1,sandstone,100.0,interpreted
+NO 15/9-F-1,3363.0,3366.0,sandstone,100.0,cuttings
+NO 15/9-F-1,3363.0,3366.0,sandstone,90.0,cuttings
+NO 15/9-F-1,3366.0,3369.0,sandstone,90.0,cuttings
+NO 15/9-F-1,3366.0,3369.0,sandstone,100.0,cuttings
+NO 15/9-F-1,3369.0,3372.0,sandstone,90.0,cuttings
+NO 15/9-F-1,3369.0,3372.0,sandstone,100.0,cuttings
+NO 15/9-F-1,3370.1,3380.0,sandstone,100.0,interpreted
+NO 15/9-F-1,3372.0,3375.0,sandstone,100.0,cuttings
+NO 15/9-F-1,3372.0,3375.0,sandstone,90.0,cuttings
+NO 15/9-F-1,3375.0,3378.0,sandstone,100.0,cuttings
+NO 15/9-F-1,3375.0,3378.0,sandstone,90.0,cuttings
+NO 15/9-F-1,3378.0,3381.0,sandstone,100.0,cuttings
+NO 15/9-F-1,3378.0,3381.0,sandstone,90.0,cuttings
+NO 15/9-F-1,3380.0,3390.0,sandstone,100.0,interpreted
+NO 15/9-F-1,3381.0,3384.0,sandstone,100.0,cuttings
+NO 15/9-F-1,3384.0,3387.0,sandstone,100.0,cuttings
+NO 15/9-F-1,3387.0,3390.0,sandstone,100.0,cuttings
+NO 15/9-F-1,3390.0,3393.0,sandstone,100.0,cuttings
+NO 15/9-F-1,3390.0,3400.1,sandstone,100.0,interpreted
+NO 15/9-F-1,3393.0,3396.0,sandstone,100.0,cuttings
+NO 15/9-F-1,3396.0,3399.0,sandstone,100.0,cuttings
+NO 15/9-F-1,3399.0,3402.0,sandstone,100.0,cuttings
+NO 15/9-F-1,3400.1,3410.0,sandstone,100.0,interpreted
+NO 15/9-F-1,3402.0,3405.0,sandstone,100.0,cuttings
+NO 15/9-F-1,3405.0,3408.0,sandstone,100.0,cuttings
+NO 15/9-F-1,3408.0,3411.0,sandstone,100.0,cuttings
+NO 15/9-F-1,3410.0,3420.1,sandstone,100.0,interpreted
+NO 15/9-F-1,3411.0,3414.0,sandstone,100.0,cuttings
+NO 15/9-F-1,3414.0,3417.0,sandstone,100.0,cuttings
+NO 15/9-F-1,3417.0,3420.0,sandstone,100.0,cuttings
+NO 15/9-F-1,3420.0,3423.0,sandstone,100.0,cuttings
+NO 15/9-F-1,3420.1,3430.0,sandstone,100.0,interpreted
+NO 15/9-F-1,3423.0,3426.0,sandstone,100.0,cuttings
+NO 15/9-F-1,3426.0,3429.0,sandstone,100.0,cuttings
+NO 15/9-F-1,3429.0,3432.0,sandstone,100.0,cuttings
+NO 15/9-F-1,3430.0,3440.0,sandstone,100.0,interpreted
+NO 15/9-F-1,3432.0,3435.0,sandstone,100.0,cuttings
+NO 15/9-F-1,3435.0,3438.0,sandstone,100.0,cuttings
+NO 15/9-F-1,3438.0,3441.0,sandstone,100.0,cuttings
+NO 15/9-F-1,3439.6,3440.9,claystone,100.0,interpreted
+NO 15/9-F-1,3440.0,3443.9,sandstone,100.0,interpreted
+NO 15/9-F-1,3440.9,3444.9,sandstone,100.0,interpreted
+NO 15/9-F-1,3441.0,3444.0,sandstone,100.0,cuttings
+NO 15/9-F-1,3443.9,3445.0,claystone,100.0,interpreted
+NO 15/9-F-1,3444.0,3447.0,claystone,10.0,cuttings
+NO 15/9-F-1,3444.0,3447.0,sandstone,90.0,cuttings
+NO 15/9-F-1,3444.9,3447.0,claystone,100.0,interpreted
+NO 15/9-F-1,3445.0,3447.3,sandstone,100.0,interpreted
+NO 15/9-F-1,3447.0,3500.6,sandstone,100.0,interpreted
+NO 15/9-F-1,3447.0,3450.0,claystone,10.0,cuttings
+NO 15/9-F-1,3447.0,3450.0,sandstone,90.0,cuttings
+NO 15/9-F-1,3447.3,3448.8,claystone,100.0,interpreted
+NO 15/9-F-1,3448.8,3460.1,sandstone,100.0,interpreted
+NO 15/9-F-1,3450.0,3453.0,sandstone,90.0,cuttings
+NO 15/9-F-1,3450.0,3453.0,claystone,10.0,cuttings
+NO 15/9-F-1,3453.0,3456.0,claystone,10.0,cuttings
+NO 15/9-F-1,3453.0,3456.0,sandstone,90.0,cuttings
+NO 15/9-F-1,3456.0,3459.0,claystone,10.0,cuttings
+NO 15/9-F-1,3456.0,3459.0,sandstone,90.0,cuttings
+NO 15/9-F-1,3459.0,3462.0,sandstone,90.0,cuttings
+NO 15/9-F-1,3459.0,3462.0,claystone,10.0,cuttings
+NO 15/9-F-1,3460.1,3470.0,sandstone,100.0,interpreted
+NO 15/9-F-1,3462.0,3465.0,sandstone,90.0,cuttings
+NO 15/9-F-1,3462.0,3465.0,claystone,10.0,cuttings
+NO 15/9-F-1,3465.0,3468.0,sandstone,100.0,cuttings
+NO 15/9-F-1,3468.0,3471.0,sandstone,100.0,cuttings
+NO 15/9-F-1,3470.0,3480.0,sandstone,100.0,interpreted
+NO 15/9-F-1,3471.0,3474.0,sandstone,100.0,cuttings
+NO 15/9-F-1,3474.0,3477.0,sandstone,100.0,cuttings
+NO 15/9-F-1,3477.0,3480.0,sandstone,100.0,cuttings
+NO 15/9-F-1,3480.0,3483.0,sandstone,100.0,cuttings
+NO 15/9-F-1,3480.0,3485.0,sandstone,100.0,interpreted
+NO 15/9-F-1,3483.0,3486.0,sandstone,100.0,cuttings
+NO 15/9-F-1,3485.0,3486.0,claystone,100.0,interpreted
+NO 15/9-F-1,3486.0,3489.0,sandstone,100.0,cuttings
+NO 15/9-F-1,3486.0,3490.2,sandstone,100.0,interpreted
+NO 15/9-F-1,3489.0,3492.0,sandstone,100.0,cuttings
+NO 15/9-F-1,3490.2,3500.1,sandstone,100.0,interpreted
+NO 15/9-F-1,3492.0,3495.0,sandstone,100.0,cuttings
+NO 15/9-F-1,3495.0,3498.0,sandstone,100.0,cuttings
+NO 15/9-F-1,3498.0,3501.0,sandstone,70.0,cuttings
+NO 15/9-F-1,3498.0,3501.0,claystone,30.0,cuttings
+NO 15/9-F-1,3500.1,3501.5,sandstone,100.0,interpreted
+NO 15/9-F-1,3500.6,3506.8,claystone,100.0,interpreted
+NO 15/9-F-1,3501.0,3504.0,claystone,60.0,cuttings
+NO 15/9-F-1,3501.0,3504.0,sandstone,40.0,cuttings
+NO 15/9-F-1,3501.5,3506.5,claystone,100.0,interpreted
+NO 15/9-F-1,3504.0,3507.0,sandstone,40.0,cuttings
+NO 15/9-F-1,3504.0,3507.0,claystone,60.0,cuttings
+NO 15/9-F-1,3506.5,3510.2,sandstone,100.0,interpreted
+NO 15/9-F-1,3506.8,3515.7,sandstone,100.0,interpreted
+NO 15/9-F-1,3507.0,3510.0,sandstone,60.0,cuttings
+NO 15/9-F-1,3507.0,3510.0,claystone,40.0,cuttings
+NO 15/9-F-1,3510.0,3513.0,claystone,30.0,cuttings
+NO 15/9-F-1,3510.0,3513.0,sandstone,70.0,cuttings
+NO 15/9-F-1,3510.2,3517.6,sandstone,100.0,interpreted
+NO 15/9-F-1,3513.0,3516.0,sandstone,80.0,cuttings
+NO 15/9-F-1,3513.0,3516.0,claystone,20.0,cuttings
+NO 15/9-F-1,3515.7,3554.1,claystone,100.0,interpreted
+NO 15/9-F-1,3516.0,3519.0,claystone,50.0,cuttings
+NO 15/9-F-1,3516.0,3519.0,sandstone,50.0,cuttings
+NO 15/9-F-1,3517.6,3525.1,claystone,100.0,interpreted
+NO 15/9-F-1,3519.0,3522.0,claystone,40.0,cuttings
+NO 15/9-F-1,3519.0,3522.0,sandstone,60.0,cuttings
+NO 15/9-F-1,3522.0,3525.0,sandstone,40.0,cuttings
+NO 15/9-F-1,3522.0,3525.0,claystone,60.0,cuttings
+NO 15/9-F-1,3525.0,3528.0,sandstone,40.0,cuttings
+NO 15/9-F-1,3525.0,3528.0,claystone,60.0,cuttings
+NO 15/9-F-1,3525.1,3527.8,sandstone,100.0,interpreted
+NO 15/9-F-1,3527.8,3532.9,claystone,100.0,interpreted
+NO 15/9-F-1,3528.0,3531.0,claystone,60.0,cuttings
+NO 15/9-F-1,3528.0,3531.0,sandstone,40.0,cuttings
+NO 15/9-F-1,3531.0,3534.0,claystone,60.0,cuttings
+NO 15/9-F-1,3531.0,3534.0,sandstone,40.0,cuttings
+NO 15/9-F-1,3532.9,3535.0,sandstone,100.0,interpreted
+NO 15/9-F-1,3534.0,3537.0,claystone,80.0,cuttings
+NO 15/9-F-1,3534.0,3537.0,sandstone,20.0,cuttings
+NO 15/9-F-1,3535.0,3540.1,claystone,100.0,interpreted
+NO 15/9-F-1,3537.0,3540.0,claystone,70.0,cuttings
+NO 15/9-F-1,3537.0,3540.0,sandstone,30.0,cuttings
+NO 15/9-F-1,3540.0,3543.0,sandstone,20.0,cuttings
+NO 15/9-F-1,3540.0,3543.0,claystone,80.0,cuttings
+NO 15/9-F-1,3540.1,3545.4,claystone,100.0,interpreted
+NO 15/9-F-1,3543.0,3546.0,sandstone,20.0,cuttings
+NO 15/9-F-1,3543.0,3546.0,claystone,80.0,cuttings
+NO 15/9-F-1,3545.4,3550.0,claystone,100.0,interpreted
+NO 15/9-F-1,3546.0,3549.0,sandstone,10.0,cuttings
+NO 15/9-F-1,3546.0,3549.0,claystone,90.0,cuttings
+NO 15/9-F-1,3549.0,3552.0,sandstone,10.0,cuttings
+NO 15/9-F-1,3549.0,3552.0,claystone,90.0,cuttings
+NO 15/9-F-1,3550.0,3553.0,claystone,100.0,interpreted
+NO 15/9-F-1,3552.0,3555.0,claystone,90.0,cuttings
+NO 15/9-F-1,3552.0,3555.0,sandstone,10.0,cuttings
+NO 15/9-F-1,3553.0,3557.7,sandstone,100.0,interpreted
+NO 15/9-F-1,3554.1,3557.0,sandstone,100.0,interpreted
+NO 15/9-F-1,3555.0,3558.0,claystone,80.0,cuttings
+NO 15/9-F-1,3555.0,3558.0,sandstone,20.0,cuttings
+NO 15/9-F-1,3557.0,3570.7,claystone,100.0,interpreted
+NO 15/9-F-1,3557.7,3560.1,claystone,100.0,interpreted
+NO 15/9-F-1,3558.0,3561.0,sandstone,10.0,cuttings
+NO 15/9-F-1,3558.0,3561.0,claystone,90.0,cuttings
+NO 15/9-F-1,3560.1,3570.1,claystone,100.0,interpreted
+NO 15/9-F-1,3561.0,3564.0,sandstone,10.0,cuttings
+NO 15/9-F-1,3561.0,3564.0,claystone,90.0,cuttings
+NO 15/9-F-1,3564.0,3567.0,claystone,90.0,cuttings
+NO 15/9-F-1,3564.0,3567.0,sandstone,10.0,cuttings
+NO 15/9-F-1,3567.0,3570.0,sandstone,20.0,cuttings
+NO 15/9-F-1,3567.0,3570.0,claystone,80.0,cuttings
+NO 15/9-F-1,3570.0,3573.0,claystone,30.0,cuttings
+NO 15/9-F-1,3570.0,3573.0,sandstone,70.0,cuttings
+NO 15/9-F-1,3570.1,3580.8,sandstone,100.0,interpreted
+NO 15/9-F-1,3570.7,3579.0,sandstone,100.0,interpreted
+NO 15/9-F-1,3573.0,3576.0,sandstone,70.0,cuttings
+NO 15/9-F-1,3573.0,3576.0,claystone,30.0,cuttings
+NO 15/9-F-1,3576.0,3579.0,sandstone,80.0,cuttings
+NO 15/9-F-1,3576.0,3579.0,claystone,20.0,cuttings
+NO 15/9-F-1,3579.0,3582.0,claystone,60.0,cuttings
+NO 15/9-F-1,3579.0,3582.0,sandstone,40.0,cuttings
+NO 15/9-F-1,3579.0,3593.1,claystone,100.0,interpreted
+NO 15/9-F-1,3580.8,3590.1,claystone,100.0,interpreted
+NO 15/9-F-1,3582.0,3585.0,claystone,70.0,cuttings
+NO 15/9-F-1,3582.0,3585.0,sandstone,30.0,cuttings
+NO 15/9-F-1,3585.0,3588.0,claystone,80.0,cuttings
+NO 15/9-F-1,3585.0,3588.0,sandstone,20.0,cuttings
+NO 15/9-F-1,3588.0,3591.0,sandstone,10.0,cuttings
+NO 15/9-F-1,3588.0,3591.0,claystone,90.0,cuttings
+NO 15/9-F-1,3590.1,3593.1,claystone,100.0,interpreted
+NO 15/9-F-1,3591.0,3594.0,claystone,80.0,cuttings
+NO 15/9-F-1,3591.0,3594.0,sandstone,20.0,cuttings
+NO 15/9-F-1,3593.1,3594.9,sandstone,100.0,interpreted
+NO 15/9-F-1,3593.1,3594.6,sandstone,100.0,interpreted
+NO 15/9-F-1,3594.0,3597.0,sandstone,10.0,cuttings
+NO 15/9-F-1,3594.0,3597.0,claystone,90.0,cuttings
+NO 15/9-F-1,3594.6,3608.8,claystone,100.0,interpreted
+NO 15/9-F-1,3594.9,3600.2,claystone,100.0,interpreted
+NO 15/9-F-1,3597.0,3600.0,claystone,90.0,cuttings
+NO 15/9-F-1,3597.0,3600.0,sandstone,10.0,cuttings
+NO 15/9-F-1,3600.0,3603.0,sandstone,10.0,cuttings
+NO 15/9-F-1,3600.0,3603.0,claystone,100.0,cuttings
+NO 15/9-F-1,3600.2,3608.6,claystone,100.0,interpreted
+NO 15/9-F-1,3603.0,3606.0,sandstone,10.0,cuttings
+NO 15/9-F-1,3603.0,3606.0,claystone,100.0,cuttings
+NO 15/9-F-1,3606.0,3609.0,sandstone,60.0,cuttings
+NO 15/9-F-1,3606.0,3609.0,claystone,40.0,cuttings
+NO 15/9-F-1,3608.6,3611.7,sandstone,100.0,interpreted
+NO 15/9-F-1,3608.8,3611.7,sandstone,100.0,interpreted
+NO 15/9-F-1,3609.0,3612.0,sandstone,50.0,cuttings
+NO 15/9-F-1,3609.0,3612.0,claystone,50.0,cuttings
+NO 15/9-F-1,3611.7,3632.0,claystone,100.0,interpreted
+NO 15/9-F-1,3611.7,3618.2,claystone,100.0,interpreted
+NO 15/9-F-1,3612.0,3615.0,claystone,60.0,cuttings
+NO 15/9-F-1,3612.0,3615.0,sandstone,40.0,cuttings
+NO 15/9-F-1,3615.0,3618.0,sandstone,30.0,cuttings
+NO 15/9-F-1,3615.0,3618.0,claystone,70.0,cuttings
+NO 15/9-F-1,3618.0,3621.0,claystone,70.0,cuttings
+NO 15/9-F-1,3618.0,3621.0,sandstone,30.0,cuttings
+NO 15/9-F-1,3618.2,3620.1,claystone,100.0,interpreted
+NO 15/9-F-1,3620.1,3630.1,claystone,100.0,interpreted
+NO 15/9-F-1,3621.0,3624.0,sandstone,10.0,cuttings
+NO 15/9-F-1,3621.0,3624.0,claystone,90.0,cuttings
+NO 15/9-F-1,3624.0,3627.0,sandstone,10.0,cuttings
+NO 15/9-F-1,3624.0,3627.0,claystone,90.0,cuttings
+NO 15/9-F-1,3627.0,3630.0,sandstone,10.0,cuttings
+NO 15/9-F-1,3627.0,3630.0,claystone,90.0,cuttings
+NO 15/9-F-1,3630.0,3632.0,sandstone,10.0,cuttings
+NO 15/9-F-1,3630.0,3632.0,claystone,90.0,cuttings
+NO 15/9-F-1,3630.1,3631.9,claystone,100.0,interpreted
+NO 15/9-F-1 A,2602.0,2605.0,no sample,75.0,cuttings
+NO 15/9-F-1 A,2602.0,2605.0,claystone,25.0,cuttings
+NO 15/9-F-1 A,2605.0,2610.0,claystone,30.0,cuttings
+NO 15/9-F-1 A,2605.0,2610.0,no sample,70.0,cuttings
+NO 15/9-F-1 A,2610.0,2615.0,no sample,60.0,cuttings
+NO 15/9-F-1 A,2610.0,2615.0,claystone,40.0,cuttings
+NO 15/9-F-1 A,2610.1,2620.1,claystone,100.0,interpreted
+NO 15/9-F-1 A,2615.0,2620.0,claystone,60.0,cuttings
+NO 15/9-F-1 A,2615.0,2620.0,claystone,50.0,cuttings
+NO 15/9-F-1 A,2615.0,2620.0,sandstone,20.0,cuttings
+NO 15/9-F-1 A,2615.0,2620.0,no sample,50.0,cuttings
+NO 15/9-F-1 A,2620.0,2625.0,no sample,40.0,cuttings
+NO 15/9-F-1 A,2620.0,2625.0,claystone,60.0,cuttings
+NO 15/9-F-1 A,2620.1,2629.8,claystone,100.0,interpreted
+NO 15/9-F-1 A,2625.0,2630.0,no sample,30.0,cuttings
+NO 15/9-F-1 A,2625.0,2630.0,claystone,70.0,cuttings
+NO 15/9-F-1 A,2629.8,2634.9,claystone,100.0,interpreted
+NO 15/9-F-1 A,2630.0,2635.0,claystone,60.0,cuttings
+NO 15/9-F-1 A,2630.0,2635.0,sandstone,20.0,cuttings
+NO 15/9-F-1 A,2630.0,2635.0,no sample,10.0,cuttings
+NO 15/9-F-1 A,2630.0,2635.0,limestone,10.0,cuttings
+NO 15/9-F-1 A,2634.9,2639.3,sandstone,100.0,interpreted
+NO 15/9-F-1 A,2635.0,2640.0,claystone,15.0,cuttings
+NO 15/9-F-1 A,2635.0,2640.0,claystone,5.0,cuttings
+NO 15/9-F-1 A,2635.0,2640.0,limestone,10.0,cuttings
+NO 15/9-F-1 A,2635.0,2640.0,sandstone,70.0,cuttings
+NO 15/9-F-1 A,2635.1,2640.0,sandstone,100.0,interpreted
+NO 15/9-F-1 A,2639.3,2639.8,limestone,100.0,interpreted
+NO 15/9-F-1 A,2639.8,2641.0,sandstone,100.0,interpreted
+NO 15/9-F-1 A,2640.0,2645.0,sandstone,90.0,cuttings
+NO 15/9-F-1 A,2640.0,2645.0,limestone,10.0,cuttings
+NO 15/9-F-1 A,2641.0,2643.3,sandstone,100.0,interpreted
+NO 15/9-F-1 A,2643.3,2649.9,sandstone,100.0,interpreted
+NO 15/9-F-1 A,2645.0,2650.0,claystone,10.0,cuttings
+NO 15/9-F-1 A,2645.0,2650.0,sandstone,90.0,cuttings
+NO 15/9-F-1 A,2649.9,2659.8,sandstone,100.0,interpreted
+NO 15/9-F-1 A,2650.0,2655.0,claystone,10.0,cuttings
+NO 15/9-F-1 A,2650.0,2655.0,sandstone,90.0,cuttings
+NO 15/9-F-1 A,2655.0,2660.0,sandstone,95.0,cuttings
+NO 15/9-F-1 A,2655.0,2660.0,claystone,5.0,cuttings
+NO 15/9-F-1 A,2659.8,2670.6,sandstone,100.0,interpreted
+NO 15/9-F-1 A,2660.0,2670.0,sandstone,95.0,cuttings
+NO 15/9-F-1 A,2660.0,2670.0,claystone,5.0,cuttings
+NO 15/9-F-1 A,2670.0,2680.0,claystone,40.0,cuttings
+NO 15/9-F-1 A,2670.0,2680.0,sandstone,60.0,cuttings
+NO 15/9-F-1 A,2670.6,2672.6,claystone,100.0,interpreted
+NO 15/9-F-1 A,2672.6,2675.0,sandstone,100.0,interpreted
+NO 15/9-F-1 A,2675.0,2678.3,claystone,100.0,interpreted
+NO 15/9-F-1 A,2678.3,2685.0,sandstone,100.0,interpreted
+NO 15/9-F-1 A,2680.0,2690.0,claystone,50.0,cuttings
+NO 15/9-F-1 A,2680.0,2690.0,sandstone,50.0,cuttings
+NO 15/9-F-1 A,2685.0,2685.5,claystone,100.0,interpreted
+NO 15/9-F-1 A,2685.5,2687.0,sandstone,100.0,interpreted
+NO 15/9-F-1 A,2687.0,2689.2,claystone,100.0,interpreted
+NO 15/9-F-1 A,2689.2,2690.3,sandstone,100.0,interpreted
+NO 15/9-F-1 A,2690.0,2700.0,sandstone,70.0,cuttings
+NO 15/9-F-1 A,2690.0,2700.0,claystone,15.0,cuttings
+NO 15/9-F-1 A,2690.0,2700.0,sandstone,60.0,cuttings
+NO 15/9-F-1 A,2690.0,2700.0,claystone,40.0,cuttings
+NO 15/9-F-1 A,2690.3,2691.7,claystone,100.0,interpreted
+NO 15/9-F-1 A,2691.7,2692.8,sandstone,100.0,interpreted
+NO 15/9-F-1 A,2692.8,2694.0,claystone,100.0,interpreted
+NO 15/9-F-1 A,2694.0,2694.9,sandstone,100.0,interpreted
+NO 15/9-F-1 A,2694.9,2699.3,claystone,100.0,interpreted
+NO 15/9-F-1 A,2699.3,2704.8,sandstone,100.0,interpreted
+NO 15/9-F-1 A,2700.0,2720.0,sandstone,70.0,cuttings
+NO 15/9-F-1 A,2700.0,2720.0,claystone,30.0,cuttings
+NO 15/9-F-1 A,2704.8,2705.1,claystone,100.0,interpreted
+NO 15/9-F-1 A,2705.1,2706.1,sandstone,100.0,interpreted
+NO 15/9-F-1 A,2706.1,2706.8,claystone,100.0,interpreted
+NO 15/9-F-1 A,2709.9,2720.3,sandstone,100.0,interpreted
+NO 15/9-F-1 A,2720.0,2730.0,claystone,15.0,cuttings
+NO 15/9-F-1 A,2720.0,2730.0,sandstone,85.0,cuttings
+NO 15/9-F-1 A,2720.3,2728.7,sandstone,100.0,interpreted
+NO 15/9-F-1 A,2728.7,2730.1,claystone,100.0,interpreted
+NO 15/9-F-1 A,2728.7,2709.9,sandstone,100.0,interpreted
+NO 15/9-F-1 A,2730.0,2740.0,sandstone,80.0,cuttings
+NO 15/9-F-1 A,2730.0,2740.0,claystone,20.0,cuttings
+NO 15/9-F-1 A,2730.1,2735.6,sandstone,100.0,interpreted
+NO 15/9-F-1 A,2735.6,2740.2,sandstone,100.0,interpreted
+NO 15/9-F-1 A,2740.0,2750.0,sandstone,85.0,cuttings
+NO 15/9-F-1 A,2740.0,2750.0,claystone,15.0,cuttings
+NO 15/9-F-1 A,2740.2,2741.3,claystone,100.0,interpreted
+NO 15/9-F-1 A,2741.3,2742.0,sandstone,100.0,interpreted
+NO 15/9-F-1 A,2742.0,2745.0,claystone,100.0,interpreted
+NO 15/9-F-1 A,2745.0,2747.7,sandstone,100.0,interpreted
+NO 15/9-F-1 A,2747.7,2750.8,claystone,100.0,interpreted
+NO 15/9-F-1 A,2750.0,2760.0,sandstone,85.0,cuttings
+NO 15/9-F-1 A,2750.0,2760.0,claystone,15.0,cuttings
+NO 15/9-F-1 A,2750.8,2760.1,sandstone,100.0,interpreted
+NO 15/9-F-1 A,2760.0,2770.0,claystone,15.0,cuttings
+NO 15/9-F-1 A,2760.0,2770.0,sandstone,85.0,cuttings
+NO 15/9-F-1 A,2760.1,2760.9,sandstone,100.0,interpreted
+NO 15/9-F-1 A,2760.9,2761.8,claystone,100.0,interpreted
+NO 15/9-F-1 A,2761.8,2764.9,sandstone,100.0,interpreted
+NO 15/9-F-1 A,2764.9,2766.1,claystone,100.0,interpreted
+NO 15/9-F-1 A,2766.1,2768.6,sandstone,100.0,interpreted
+NO 15/9-F-1 A,2768.6,2770.0,claystone,100.0,interpreted
+NO 15/9-F-1 A,2770.0,2780.0,limestone,90.0,cuttings
+NO 15/9-F-1 A,2770.0,2780.0,claystone,10.0,cuttings
+NO 15/9-F-1 A,2770.0,2778.6,limestone,100.0,interpreted
+NO 15/9-F-1 A,2778.6,2780.0,claystone,100.0,interpreted
+NO 15/9-F-1 A,2780.0,2790.0,claystone,10.0,cuttings
+NO 15/9-F-1 A,2780.0,2790.0,limestone,90.0,cuttings
+NO 15/9-F-1 A,2780.0,2783.2,limestone,100.0,interpreted
+NO 15/9-F-1 A,2783.2,2783.8,claystone,100.0,interpreted
+NO 15/9-F-1 A,2783.8,2789.9,limestone,100.0,interpreted
+NO 15/9-F-1 A,2789.9,2800.2,limestone,100.0,interpreted
+NO 15/9-F-1 A,2790.0,2900.0,sandstone,85.0,cuttings
+NO 15/9-F-1 A,2790.0,2900.0,limestone,100.0,cuttings
+NO 15/9-F-1 A,2800.2,2810.0,limestone,100.0,interpreted
+NO 15/9-F-1 A,2810.0,2819.9,limestone,100.0,interpreted
+NO 15/9-F-1 A,2819.9,2829.9,limestone,100.0,interpreted
+NO 15/9-F-1 A,2829.9,2840.1,limestone,100.0,interpreted
+NO 15/9-F-1 A,2840.1,2849.9,limestone,100.0,interpreted
+NO 15/9-F-1 A,2849.9,2859.9,limestone,100.0,interpreted
+NO 15/9-F-1 A,2859.9,2870.1,limestone,100.0,interpreted
+NO 15/9-F-1 A,2870.1,2880.2,limestone,100.0,interpreted
+NO 15/9-F-1 A,2880.2,2890.3,limestone,100.0,interpreted
+NO 15/9-F-1 A,2890.3,2899.8,limestone,100.0,interpreted
+NO 15/9-F-1 A,2899.8,2910.0,limestone,100.0,interpreted
+NO 15/9-F-1 A,2900.0,2910.0,limestone,100.0,cuttings
+NO 15/9-F-1 A,2910.0,2920.0,limestone,100.0,interpreted
+NO 15/9-F-1 A,2910.0,2920.0,limestone,100.0,cuttings
+NO 15/9-F-1 A,2920.0,2929.7,limestone,100.0,interpreted
+NO 15/9-F-1 A,2920.0,3010.0,limestone,100.0,cuttings
+NO 15/9-F-1 A,2929.7,2939.6,limestone,100.0,interpreted
+NO 15/9-F-1 A,2939.6,2950.1,limestone,100.0,interpreted
+NO 15/9-F-1 A,2950.1,2960.4,limestone,100.0,interpreted
+NO 15/9-F-1 A,2960.4,2969.7,limestone,100.0,interpreted
+NO 15/9-F-1 A,2969.7,2979.8,limestone,100.0,interpreted
+NO 15/9-F-1 A,2979.8,2990.1,limestone,100.0,interpreted
+NO 15/9-F-1 A,2990.1,2999.9,limestone,100.0,interpreted
+NO 15/9-F-1 A,2999.9,3010.0,limestone,100.0,interpreted
+NO 15/9-F-1 A,3010.0,3019.7,limestone,100.0,interpreted
+NO 15/9-F-1 A,3010.0,3020.0,limestone,100.0,cuttings
+NO 15/9-F-1 A,3019.7,3030.5,limestone,100.0,interpreted
+NO 15/9-F-1 A,3020.0,3030.0,limestone,100.0,cuttings
+NO 15/9-F-1 A,3030.0,3040.0,limestone,100.0,cuttings
+NO 15/9-F-1 A,3030.5,3040.0,limestone,100.0,interpreted
+NO 15/9-F-1 A,3040.0,3050.1,limestone,100.0,interpreted
+NO 15/9-F-1 A,3040.0,3050.0,limestone,100.0,cuttings
+NO 15/9-F-1 A,3050.0,3070.0,limestone,100.0,cuttings
+NO 15/9-F-1 A,3050.1,3060.0,limestone,100.0,interpreted
+NO 15/9-F-1 A,3060.0,3070.1,limestone,100.0,interpreted
+NO 15/9-F-1 A,3070.0,3080.0,limestone,100.0,cuttings
+NO 15/9-F-1 A,3070.1,3079.8,limestone,100.0,interpreted
+NO 15/9-F-1 A,3079.8,3089.9,limestone,100.0,interpreted
+NO 15/9-F-1 A,3080.0,3090.0,limestone,100.0,cuttings
+NO 15/9-F-1 A,3089.9,3099.9,limestone,100.0,interpreted
+NO 15/9-F-1 A,3090.0,3100.0,marl,70.0,cuttings
+NO 15/9-F-1 A,3090.0,3100.0,limestone,100.0,cuttings
+NO 15/9-F-1 A,3099.9,3109.9,limestone,100.0,interpreted
+NO 15/9-F-1 A,3100.0,3110.0,marl,80.0,cuttings
+NO 15/9-F-1 A,3100.0,3110.0,limestone,100.0,cuttings
+NO 15/9-F-1 A,3109.9,3120.2,limestone,100.0,interpreted
+NO 15/9-F-1 A,3110.0,3120.0,limestone,100.0,cuttings
+NO 15/9-F-1 A,3120.0,3130.0,limestone,100.0,cuttings
+NO 15/9-F-1 A,3120.2,3130.1,limestone,100.0,interpreted
+NO 15/9-F-1 A,3130.0,3140.0,limestone,100.0,cuttings
+NO 15/9-F-1 A,3130.1,3139.9,limestone,100.0,interpreted
+NO 15/9-F-1 A,3139.9,3149.9,limestone,100.0,interpreted
+NO 15/9-F-1 A,3140.0,3150.0,limestone,100.0,cuttings
+NO 15/9-F-1 A,3149.9,3160.1,limestone,100.0,interpreted
+NO 15/9-F-1 A,3150.0,3160.0,limestone,100.0,cuttings
+NO 15/9-F-1 A,3160.0,3170.0,limestone,100.0,cuttings
+NO 15/9-F-1 A,3160.1,3170.0,limestone,100.0,interpreted
+NO 15/9-F-1 A,3170.0,3180.0,limestone,100.0,cuttings
+NO 15/9-F-1 A,3170.0,3180.2,limestone,100.0,interpreted
+NO 15/9-F-1 A,3180.0,3190.0,limestone,100.0,cuttings
+NO 15/9-F-1 A,3180.2,3190.0,limestone,100.0,interpreted
+NO 15/9-F-1 A,3190.0,3199.9,limestone,100.0,interpreted
+NO 15/9-F-1 A,3190.0,3200.0,limestone,100.0,cuttings
+NO 15/9-F-1 A,3199.9,3209.9,limestone,100.0,interpreted
+NO 15/9-F-1 A,3200.0,3210.0,limestone,100.0,cuttings
+NO 15/9-F-1 A,3209.9,3219.9,marl,100.0,interpreted
+NO 15/9-F-1 A,3210.0,3220.0,marl,100.0,cuttings
+NO 15/9-F-1 A,3219.9,3230.2,marl,100.0,interpreted
+NO 15/9-F-1 A,3220.0,3230.0,marl,100.0,cuttings
+NO 15/9-F-1 A,3230.0,3240.0,marl,100.0,cuttings
+NO 15/9-F-1 A,3230.2,3239.9,marl,100.0,interpreted
+NO 15/9-F-1 A,3239.9,3249.9,marl,100.0,interpreted
+NO 15/9-F-1 A,3240.0,3250.0,marl,100.0,cuttings
+NO 15/9-F-1 A,3249.9,3259.8,marl,100.0,interpreted
+NO 15/9-F-1 A,3250.0,3260.0,marl,100.0,cuttings
+NO 15/9-F-1 A,3259.8,3270.0,marl,100.0,interpreted
+NO 15/9-F-1 A,3260.0,3270.0,marl,100.0,cuttings
+NO 15/9-F-1 A,3270.0,3280.0,marl,100.0,cuttings
+NO 15/9-F-1 A,3270.0,3279.2,marl,100.0,interpreted
+NO 15/9-F-1 A,3279.2,3287.0,limestone,100.0,interpreted
+NO 15/9-F-1 A,3280.0,3283.0,marl,80.0,cuttings
+NO 15/9-F-1 A,3280.0,3283.0,limestone,20.0,cuttings
+NO 15/9-F-1 A,3283.0,3286.0,marl,70.0,cuttings
+NO 15/9-F-1 A,3283.0,3286.0,limestone,30.0,cuttings
+NO 15/9-F-1 A,3286.0,3289.0,limestone,15.0,cuttings
+NO 15/9-F-1 A,3286.0,3289.0,marl,85.0,cuttings
+NO 15/9-F-1 A,3287.0,3290.0,marl,100.0,interpreted
+NO 15/9-F-1 A,3289.0,3292.0,marl,90.0,cuttings
+NO 15/9-F-1 A,3289.0,3292.0,limestone,10.0,cuttings
+NO 15/9-F-1 A,3290.0,3300.2,marl,100.0,interpreted
+NO 15/9-F-1 A,3292.0,3295.0,marl,95.0,cuttings
+NO 15/9-F-1 A,3292.0,3295.0,limestone,5.0,cuttings
+NO 15/9-F-1 A,3295.0,3298.0,sandstone,85.0,cuttings
+NO 15/9-F-1 A,3295.0,3298.0,marl,100.0,cuttings
+NO 15/9-F-1 A,3298.0,3301.0,marl,95.0,cuttings
+NO 15/9-F-1 A,3298.0,3301.0,limestone,5.0,cuttings
+NO 15/9-F-1 A,3300.2,3303.9,marl,100.0,interpreted
+NO 15/9-F-1 A,3301.0,3304.0,marl,100.0,cuttings
+NO 15/9-F-1 A,3301.0,3304.0,sandstone,75.0,cuttings
+NO 15/9-F-1 A,3303.9,3304.9,sandstone,100.0,interpreted
+NO 15/9-F-1 A,3304.0,3307.0,sandstone,10.0,cuttings
+NO 15/9-F-1 A,3304.0,3307.0,marl,90.0,cuttings
+NO 15/9-F-1 A,3304.9,3309.9,marl,100.0,interpreted
+NO 15/9-F-1 A,3307.0,3310.0,marl,90.0,cuttings
+NO 15/9-F-1 A,3307.0,3310.0,sandstone,10.0,cuttings
+NO 15/9-F-1 A,3309.9,3315.0,marl,100.0,interpreted
+NO 15/9-F-1 A,3310.0,3313.0,marl,90.0,cuttings
+NO 15/9-F-1 A,3310.0,3313.0,sandstone,10.0,cuttings
+NO 15/9-F-1 A,3313.0,3316.0,marl,90.0,cuttings
+NO 15/9-F-1 A,3313.0,3316.0,sandstone,10.0,cuttings
+NO 15/9-F-1 A,3315.0,3315.7,sandstone,100.0,interpreted
+NO 15/9-F-1 A,3315.7,3320.0,marl,100.0,interpreted
+NO 15/9-F-1 A,3316.0,3319.0,marl,90.0,cuttings
+NO 15/9-F-1 A,3316.0,3319.0,sandstone,10.0,cuttings
+NO 15/9-F-1 A,3319.0,3322.0,sandstone,10.0,cuttings
+NO 15/9-F-1 A,3319.0,3322.0,marl,90.0,cuttings
+NO 15/9-F-1 A,3320.0,3323.6,marl,100.0,interpreted
+NO 15/9-F-1 A,3322.0,3325.0,marl,90.0,cuttings
+NO 15/9-F-1 A,3322.0,3325.0,sandstone,10.0,cuttings
+NO 15/9-F-1 A,3323.6,3324.1,sandstone,100.0,interpreted
+NO 15/9-F-1 A,3324.1,3329.8,marl,100.0,interpreted
+NO 15/9-F-1 A,3325.0,3328.0,marl,90.0,cuttings
+NO 15/9-F-1 A,3325.0,3328.0,sandstone,10.0,cuttings
+NO 15/9-F-1 A,3328.0,3331.0,marl,90.0,cuttings
+NO 15/9-F-1 A,3328.0,3331.0,sandstone,10.0,cuttings
+NO 15/9-F-1 A,3329.8,3332.7,marl,100.0,interpreted
+NO 15/9-F-1 A,3331.0,3334.0,sandstone,10.0,cuttings
+NO 15/9-F-1 A,3331.0,3334.0,marl,90.0,cuttings
+NO 15/9-F-1 A,3332.7,3333.3,sandstone,100.0,interpreted
+NO 15/9-F-1 A,3333.3,3336.7,marl,100.0,interpreted
+NO 15/9-F-1 A,3334.0,3337.0,sandstone,10.0,cuttings
+NO 15/9-F-1 A,3334.0,3337.0,marl,90.0,cuttings
+NO 15/9-F-1 A,3336.7,3338.9,sandstone,100.0,interpreted
+NO 15/9-F-1 A,3337.0,3340.0,marl,85.0,cuttings
+NO 15/9-F-1 A,3337.0,3340.0,claystone,5.0,cuttings
+NO 15/9-F-1 A,3337.0,3340.0,sandstone,10.0,cuttings
+NO 15/9-F-1 A,3338.9,3340.2,marl,100.0,interpreted
+NO 15/9-F-1 A,3340.0,3343.0,limestone,10.0,cuttings
+NO 15/9-F-1 A,3340.0,3343.0,marl,90.0,cuttings
+NO 15/9-F-1 A,3340.2,3340.7,limestone,100.0,interpreted
+NO 15/9-F-1 A,3340.7,3346.6,marl,100.0,interpreted
+NO 15/9-F-1 A,3343.0,3346.0,marl,90.0,cuttings
+NO 15/9-F-1 A,3343.0,3346.0,limestone,10.0,cuttings
+NO 15/9-F-1 A,3346.0,3349.0,marl,90.0,cuttings
+NO 15/9-F-1 A,3346.0,3349.0,limestone,10.0,cuttings
+NO 15/9-F-1 A,3346.6,3347.1,limestone,100.0,interpreted
+NO 15/9-F-1 A,3347.1,3351.3,marl,100.0,interpreted
+NO 15/9-F-1 A,3349.0,3352.0,marl,90.0,cuttings
+NO 15/9-F-1 A,3349.0,3352.0,marl,100.0,cuttings
+NO 15/9-F-1 A,3351.3,3357.7,claystone,100.0,interpreted
+NO 15/9-F-1 A,3352.0,3355.0,claystone,60.0,cuttings
+NO 15/9-F-1 A,3352.0,3355.0,marl,40.0,cuttings
+NO 15/9-F-1 A,3355.0,3358.0,claystone,80.0,cuttings
+NO 15/9-F-1 A,3355.0,3358.0,marl,20.0,cuttings
+NO 15/9-F-1 A,3357.7,3358.2,marl,100.0,interpreted
+NO 15/9-F-1 A,3358.0,3361.0,sandstone,10.0,cuttings
+NO 15/9-F-1 A,3358.0,3361.0,claystone,15.0,cuttings
+NO 15/9-F-1 A,3358.0,3361.0,marl,85.0,cuttings
+NO 15/9-F-1 A,3358.2,3370.1,claystone,100.0,interpreted
+NO 15/9-F-1 A,3361.0,3364.0,marl,10.0,cuttings
+NO 15/9-F-1 A,3361.0,3364.0,claystone,90.0,cuttings
+NO 15/9-F-1 A,3364.0,3367.0,marl,15.0,cuttings
+NO 15/9-F-1 A,3364.0,3367.0,claystone,85.0,cuttings
+NO 15/9-F-1 A,3367.0,3370.0,marl,5.0,cuttings
+NO 15/9-F-1 A,3367.0,3370.0,claystone,95.0,cuttings
+NO 15/9-F-1 A,3370.0,3373.0,marl,5.0,cuttings
+NO 15/9-F-1 A,3370.0,3373.0,claystone,95.0,cuttings
+NO 15/9-F-1 A,3370.1,3379.9,claystone,100.0,interpreted
+NO 15/9-F-1 A,3373.0,3376.0,claystone,95.0,cuttings
+NO 15/9-F-1 A,3373.0,3376.0,marl,5.0,cuttings
+NO 15/9-F-1 A,3376.0,3421.0,claystone,95.0,cuttings
+NO 15/9-F-1 A,3376.0,3421.0,marl,5.0,cuttings
+NO 15/9-F-1 A,3379.9,3390.3,claystone,100.0,interpreted
+NO 15/9-F-1 A,3390.3,3400.0,claystone,100.0,interpreted
+NO 15/9-F-1 A,3400.0,3410.1,claystone,100.0,interpreted
+NO 15/9-F-1 A,3410.1,3420.2,claystone,100.0,interpreted
+NO 15/9-F-1 A,3420.2,3428.7,claystone,100.0,interpreted
+NO 15/9-F-1 A,3421.0,3424.0,sandstone,10.0,cuttings
+NO 15/9-F-1 A,3421.0,3424.0,claystone,100.0,cuttings
+NO 15/9-F-1 A,3424.0,3427.0,claystone,100.0,cuttings
+NO 15/9-F-1 A,3424.0,3427.0,sandstone,10.0,cuttings
+NO 15/9-F-1 A,3427.0,3430.0,claystone,90.0,cuttings
+NO 15/9-F-1 A,3427.0,3430.0,sandstone,10.0,cuttings
+NO 15/9-F-1 A,3428.7,3431.1,sandstone,100.0,interpreted
+NO 15/9-F-1 A,3430.0,3433.0,claystone,50.0,cuttings
+NO 15/9-F-1 A,3430.0,3433.0,sandstone,50.0,cuttings
+NO 15/9-F-1 A,3431.1,3431.7,claystone,100.0,interpreted
+NO 15/9-F-1 A,3431.7,3440.0,sandstone,100.0,interpreted
+NO 15/9-F-1 A,3433.0,3436.0,sandstone,70.0,cuttings
+NO 15/9-F-1 A,3433.0,3436.0,claystone,30.0,cuttings
+NO 15/9-F-1 A,3436.0,3439.0,claystone,25.0,cuttings
+NO 15/9-F-1 A,3436.0,3439.0,sandstone,75.0,cuttings
+NO 15/9-F-1 A,3439.0,3442.0,sandstone,80.0,cuttings
+NO 15/9-F-1 A,3439.0,3442.0,claystone,20.0,cuttings
+NO 15/9-F-1 A,3442.0,3445.0,sandstone,85.0,cuttings
+NO 15/9-F-1 A,3442.0,3445.0,claystone,15.0,cuttings
+NO 15/9-F-1 A,3445.0,3448.0,sandstone,90.0,cuttings
+NO 15/9-F-1 A,3445.0,3448.0,claystone,10.0,cuttings
+NO 15/9-F-1 A,3446.0,3447.8,claystone,100.0,interpreted
+NO 15/9-F-1 A,3447.8,3449.8,sandstone,100.0,interpreted
+NO 15/9-F-1 A,3448.0,3451.0,claystone,100.0,cuttings
+NO 15/9-F-1 A,3448.0,3451.0,marl,90.0,cuttings
+NO 15/9-F-1 A,3449.8,3451.4,claystone,100.0,interpreted
+NO 15/9-F-1 A,3451.0,3454.0,claystone,100.0,cuttings
+NO 15/9-F-1 A,3451.0,3454.0,marl,85.0,cuttings
+NO 15/9-F-1 A,3451.4,3452.3,sandstone,100.0,interpreted
+NO 15/9-F-1 A,3452.3,3453.8,claystone,100.0,interpreted
+NO 15/9-F-1 A,3452.8,3446.0,sandstone,100.0,interpreted
+NO 15/9-F-1 A,3453.8,3456.6,sandstone,100.0,interpreted
+NO 15/9-F-1 A,3454.0,3457.0,claystone,20.0,cuttings
+NO 15/9-F-1 A,3454.0,3457.0,sandstone,80.0,cuttings
+NO 15/9-F-1 A,3456.6,3457.1,claystone,100.0,interpreted
+NO 15/9-F-1 A,3457.0,3460.0,claystone,10.0,cuttings
+NO 15/9-F-1 A,3457.0,3460.0,sandstone,90.0,cuttings
+NO 15/9-F-1 A,3457.1,3461.6,sandstone,100.0,interpreted
+NO 15/9-F-1 A,3460.0,3463.0,sandstone,90.0,cuttings
+NO 15/9-F-1 A,3460.0,3463.0,claystone,10.0,cuttings
+NO 15/9-F-1 A,3461.6,3464.7,sandstone,100.0,interpreted
+NO 15/9-F-1 A,3463.0,3466.0,sandstone,90.0,cuttings
+NO 15/9-F-1 A,3463.0,3466.0,claystone,10.0,cuttings
+NO 15/9-F-1 A,3464.7,3465.3,claystone,100.0,interpreted
+NO 15/9-F-1 A,3465.3,3467.4,sandstone,100.0,interpreted
+NO 15/9-F-1 A,3466.0,3469.0,sandstone,100.0,cuttings
+NO 15/9-F-1 A,3466.0,3469.0,sandstone,95.0,cuttings
+NO 15/9-F-1 A,3467.4,3468.0,claystone,100.0,interpreted
+NO 15/9-F-1 A,3468.0,3475.3,sandstone,100.0,interpreted
+NO 15/9-F-1 A,3469.0,3472.0,sandstone,100.0,cuttings
+NO 15/9-F-1 A,3469.0,3472.0,sandstone,95.0,cuttings
+NO 15/9-F-1 A,3472.0,3475.0,sandstone,90.0,cuttings
+NO 15/9-F-1 A,3472.0,3475.0,claystone,10.0,cuttings
+NO 15/9-F-1 A,3475.0,3478.0,claystone,10.0,cuttings
+NO 15/9-F-1 A,3475.0,3478.0,sandstone,90.0,cuttings
+NO 15/9-F-1 A,3475.3,3476.4,claystone,100.0,interpreted
+NO 15/9-F-1 A,3476.4,3480.1,sandstone,100.0,interpreted
+NO 15/9-F-1 A,3478.0,3481.0,claystone,10.0,cuttings
+NO 15/9-F-1 A,3478.0,3481.0,sandstone,90.0,cuttings
+NO 15/9-F-1 A,3480.1,3489.9,sandstone,100.0,interpreted
+NO 15/9-F-1 A,3481.0,3484.0,claystone,10.0,cuttings
+NO 15/9-F-1 A,3481.0,3484.0,sandstone,90.0,cuttings
+NO 15/9-F-1 A,3484.0,3487.0,claystone,10.0,cuttings
+NO 15/9-F-1 A,3484.0,3487.0,sandstone,90.0,cuttings
+NO 15/9-F-1 A,3487.0,3508.0,claystone,10.0,cuttings
+NO 15/9-F-1 A,3487.0,3508.0,sandstone,90.0,cuttings
+NO 15/9-F-1 A,3489.9,3492.9,sandstone,100.0,interpreted
+NO 15/9-F-1 A,3492.9,3493.4,claystone,100.0,interpreted
+NO 15/9-F-1 A,3493.4,3500.1,sandstone,100.0,interpreted
+NO 15/9-F-1 A,3500.1,3509.9,sandstone,100.0,interpreted
+NO 15/9-F-1 A,3508.0,3511.0,sandstone,90.0,cuttings
+NO 15/9-F-1 A,3508.0,3511.0,claystone,10.0,cuttings
+NO 15/9-F-1 A,3509.9,3514.3,sandstone,100.0,interpreted
+NO 15/9-F-1 A,3511.0,3514.0,claystone,10.0,cuttings
+NO 15/9-F-1 A,3511.0,3514.0,sandstone,90.0,cuttings
+NO 15/9-F-1 A,3514.0,3517.0,sandstone,90.0,cuttings
+NO 15/9-F-1 A,3514.0,3517.0,claystone,10.0,cuttings
+NO 15/9-F-1 A,3514.3,3514.8,claystone,100.0,interpreted
+NO 15/9-F-1 A,3514.8,3520.1,sandstone,100.0,interpreted
+NO 15/9-F-1 A,3517.0,3520.0,sandstone,90.0,cuttings
+NO 15/9-F-1 A,3517.0,3520.0,claystone,10.0,cuttings
+NO 15/9-F-1 A,3520.0,3523.0,sandstone,95.0,cuttings
+NO 15/9-F-1 A,3520.0,3523.0,claystone,5.0,cuttings
+NO 15/9-F-1 A,3520.1,3524.6,sandstone,100.0,interpreted
+NO 15/9-F-1 A,3523.0,3526.0,sandstone,95.0,cuttings
+NO 15/9-F-1 A,3523.0,3526.0,claystone,5.0,cuttings
+NO 15/9-F-1 A,3524.6,3525.1,claystone,100.0,interpreted
+NO 15/9-F-1 A,3525.1,3530.0,sandstone,100.0,interpreted
+NO 15/9-F-1 A,3526.0,3529.0,sandstone,95.0,cuttings
+NO 15/9-F-1 A,3526.0,3529.0,claystone,5.0,cuttings
+NO 15/9-F-1 A,3529.0,3532.0,claystone,5.0,cuttings
+NO 15/9-F-1 A,3529.0,3532.0,sandstone,95.0,cuttings
+NO 15/9-F-1 A,3530.0,3536.6,sandstone,100.0,interpreted
+NO 15/9-F-1 A,3532.0,3550.0,sandstone,95.0,cuttings
+NO 15/9-F-1 A,3532.0,3550.0,claystone,5.0,cuttings
+NO 15/9-F-1 A,3536.6,3537.1,claystone,100.0,interpreted
+NO 15/9-F-1 A,3537.1,3540.3,sandstone,100.0,interpreted
+NO 15/9-F-1 A,3540.3,3543.2,sandstone,100.0,interpreted
+NO 15/9-F-1 A,3543.2,3549.9,sandstone,100.0,interpreted
+NO 15/9-F-1 A,3549.9,3550.8,claystone,100.0,interpreted
+NO 15/9-F-1 A,3550.0,3553.0,claystone,5.0,cuttings
+NO 15/9-F-1 A,3550.0,3553.0,sandstone,95.0,cuttings
+NO 15/9-F-1 A,3550.8,3552.7,sandstone,100.0,interpreted
+NO 15/9-F-1 A,3552.7,3553.6,claystone,100.0,interpreted
+NO 15/9-F-1 A,3553.0,3556.0,claystone,5.0,cuttings
+NO 15/9-F-1 A,3553.0,3556.0,sandstone,95.0,cuttings
+NO 15/9-F-1 A,3553.6,3560.1,sandstone,100.0,interpreted
+NO 15/9-F-1 A,3556.0,3559.0,claystone,5.0,cuttings
+NO 15/9-F-1 A,3556.0,3559.0,sandstone,95.0,cuttings
+NO 15/9-F-1 A,3559.0,3562.0,claystone,5.0,cuttings
+NO 15/9-F-1 A,3559.0,3562.0,sandstone,95.0,cuttings
+NO 15/9-F-1 A,3560.1,3565.5,sandstone,100.0,interpreted
+NO 15/9-F-1 A,3562.0,3565.0,claystone,5.0,cuttings
+NO 15/9-F-1 A,3562.0,3565.0,sandstone,95.0,cuttings
+NO 15/9-F-1 A,3565.0,3568.0,claystone,5.0,cuttings
+NO 15/9-F-1 A,3565.0,3568.0,sandstone,95.0,cuttings
+NO 15/9-F-1 A,3565.5,3566.0,claystone,100.0,interpreted
+NO 15/9-F-1 A,3566.0,3570.0,sandstone,100.0,interpreted
+NO 15/9-F-1 A,3568.0,3571.0,claystone,5.0,cuttings
+NO 15/9-F-1 A,3568.0,3571.0,sandstone,95.0,cuttings
+NO 15/9-F-1 A,3570.0,3573.5,sandstone,100.0,interpreted
+NO 15/9-F-1 A,3571.0,3574.0,sandstone,95.0,cuttings
+NO 15/9-F-1 A,3571.0,3574.0,claystone,5.0,cuttings
+NO 15/9-F-1 A,3573.5,3574.0,claystone,100.0,interpreted
+NO 15/9-F-1 A,3574.0,3577.0,sandstone,95.0,cuttings
+NO 15/9-F-1 A,3574.0,3577.0,claystone,5.0,cuttings
+NO 15/9-F-1 A,3574.0,3579.9,sandstone,100.0,interpreted
+NO 15/9-F-1 A,3577.0,3580.0,claystone,5.0,cuttings
+NO 15/9-F-1 A,3577.0,3580.0,sandstone,95.0,cuttings
+NO 15/9-F-1 A,3579.9,3589.8,sandstone,100.0,interpreted
+NO 15/9-F-1 A,3580.0,3583.0,claystone,5.0,cuttings
+NO 15/9-F-1 A,3580.0,3583.0,sandstone,95.0,cuttings
+NO 15/9-F-1 A,3583.0,3586.0,sandstone,95.0,cuttings
+NO 15/9-F-1 A,3583.0,3586.0,claystone,5.0,cuttings
+NO 15/9-F-1 A,3586.0,3590.0,claystone,5.0,cuttings
+NO 15/9-F-1 A,3586.0,3590.0,sandstone,95.0,cuttings
+NO 15/9-F-1 A,3589.8,3594.3,sandstone,100.0,interpreted
+NO 15/9-F-1 A,3590.0,3600.0,sandstone,95.0,cuttings
+NO 15/9-F-1 A,3590.0,3600.0,claystone,5.0,cuttings
+NO 15/9-F-1 A,3594.3,3594.8,claystone,100.0,interpreted
+NO 15/9-F-1 A,3594.8,3600.0,sandstone,100.0,interpreted
+NO 15/9-F-1 A,3600.0,3610.0,sandstone,95.0,cuttings
+NO 15/9-F-1 A,3600.0,3610.0,claystone,5.0,cuttings
+NO 15/9-F-1 A,3600.0,3601.5,sandstone,100.0,interpreted
+NO 15/9-F-1 A,3601.5,3602.0,claystone,100.0,interpreted
+NO 15/9-F-1 A,3602.0,3605.8,sandstone,100.0,interpreted
+NO 15/9-F-1 A,3605.8,3606.3,claystone,100.0,interpreted
+NO 15/9-F-1 A,3606.3,3609.1,sandstone,100.0,interpreted
+NO 15/9-F-1 A,3609.1,3610.7,claystone,100.0,interpreted
+NO 15/9-F-1 A,3610.0,3620.0,sandstone,95.0,cuttings
+NO 15/9-F-1 A,3610.0,3620.0,claystone,5.0,cuttings
+NO 15/9-F-1 A,3610.7,3614.0,sandstone,100.0,interpreted
+NO 15/9-F-1 A,3614.0,3615.5,claystone,100.0,interpreted
+NO 15/9-F-1 A,3615.5,3616.5,sandstone,100.0,interpreted
+NO 15/9-F-1 A,3616.5,3619.0,claystone,100.0,interpreted
+NO 15/9-F-1 A,3619.0,3620.1,sandstone,100.0,interpreted
+NO 15/9-F-1 A,3620.0,3630.0,sandstone,85.0,cuttings
+NO 15/9-F-1 A,3620.0,3630.0,claystone,15.0,cuttings
+NO 15/9-F-1 A,3620.1,3630.2,claystone,100.0,interpreted
+NO 15/9-F-1 A,3630.0,3640.0,claystone,25.0,cuttings
+NO 15/9-F-1 A,3630.0,3640.0,sandstone,75.0,cuttings
+NO 15/9-F-1 A,3630.2,3633.3,claystone,100.0,interpreted
+NO 15/9-F-1 A,3633.3,3638.6,sandstone,100.0,interpreted
+NO 15/9-F-1 A,3638.6,3645.0,claystone,100.0,interpreted
+NO 15/9-F-1 A,3640.0,3650.0,claystone,40.0,cuttings
+NO 15/9-F-1 A,3640.0,3650.0,sandstone,60.0,cuttings
+NO 15/9-F-1 A,3645.0,3650.1,sandstone,100.0,interpreted
+NO 15/9-F-1 A,3650.0,3660.0,claystone,50.0,cuttings
+NO 15/9-F-1 A,3650.0,3660.0,sandstone,50.0,cuttings
+NO 15/9-F-1 A,3650.1,3659.8,claystone,100.0,interpreted
+NO 15/9-F-1 A,3659.8,3667.9,claystone,100.0,interpreted
+NO 15/9-F-1 A,3660.0,3670.0,claystone,50.0,cuttings
+NO 15/9-F-1 A,3660.0,3670.0,sandstone,50.0,cuttings
+NO 15/9-F-1 A,3667.9,3670.0,sandstone,100.0,interpreted
+NO 15/9-F-1 A,3670.0,3672.3,sandstone,100.0,interpreted
+NO 15/9-F-1 A,3670.0,3682.0,sandstone,40.0,cuttings
+NO 15/9-F-1 A,3670.0,3682.0,claystone,60.0,cuttings
+NO 15/9-F-1 A,3672.3,3674.2,claystone,100.0,interpreted
+NO 15/9-F-1 A,3674.2,3680.2,claystone,100.0,interpreted
+NO 15/9-F-1 A,3680.2,3682.1,claystone,100.0,interpreted
+NO 15/9-F-1 B,2602.0,3097.0,no sample,100.0,interpreted
+NO 15/9-F-1 B,2602.0,2612.0,no sample,100.0,cuttings
+NO 15/9-F-1 B,2602.0,2612.0,claystone,80.0,cuttings
+NO 15/9-F-1 B,2612.0,2712.0,claystone,90.0,cuttings
+NO 15/9-F-1 B,2612.0,2712.0,no sample,100.0,cuttings
+NO 15/9-F-1 B,2712.0,2812.0,claystone,80.0,cuttings
+NO 15/9-F-1 B,2712.0,2812.0,no sample,100.0,cuttings
+NO 15/9-F-1 B,2812.0,2912.0,no sample,100.0,cuttings
+NO 15/9-F-1 B,2912.0,3012.0,no sample,100.0,cuttings
+NO 15/9-F-1 B,3012.0,3097.0,no sample,100.0,cuttings
+NO 15/9-F-1 B,3097.0,3100.0,claystone,80.0,cuttings
+NO 15/9-F-1 B,3097.0,3100.0,limestone,20.0,cuttings
+NO 15/9-F-1 B,3097.0,3098.1,claystone,100.0,interpreted
+NO 15/9-F-1 B,3098.1,3100.8,limestone,100.0,interpreted
+NO 15/9-F-1 B,3100.0,3110.0,claystone,90.0,cuttings
+NO 15/9-F-1 B,3100.0,3110.0,limestone,10.0,cuttings
+NO 15/9-F-1 B,3100.8,3115.0,claystone,100.0,interpreted
+NO 15/9-F-1 B,3110.0,3120.0,limestone,20.0,cuttings
+NO 15/9-F-1 B,3110.0,3120.0,claystone,80.0,cuttings
+NO 15/9-F-1 B,3115.0,3117.1,limestone,100.0,interpreted
+NO 15/9-F-1 B,3117.1,3123.9,claystone,100.0,interpreted
+NO 15/9-F-1 B,3120.0,3130.0,claystone,90.0,cuttings
+NO 15/9-F-1 B,3120.0,3130.0,limestone,10.0,cuttings
+NO 15/9-F-1 B,3123.9,3125.1,limestone,100.0,interpreted
+NO 15/9-F-1 B,3125.1,3141.3,claystone,100.0,interpreted
+NO 15/9-F-1 B,3130.0,3140.0,claystone,90.0,cuttings
+NO 15/9-F-1 B,3130.0,3140.0,limestone,10.0,cuttings
+NO 15/9-F-1 B,3140.0,3150.0,claystone,70.0,cuttings
+NO 15/9-F-1 B,3140.0,3150.0,limestone,30.0,cuttings
+NO 15/9-F-1 B,3141.3,3145.6,limestone,100.0,interpreted
+NO 15/9-F-1 B,3145.6,3163.4,claystone,100.0,interpreted
+NO 15/9-F-1 B,3150.0,3160.0,limestone,10.0,cuttings
+NO 15/9-F-1 B,3150.0,3160.0,claystone,90.0,cuttings
+NO 15/9-F-1 B,3160.0,3170.0,limestone,10.0,cuttings
+NO 15/9-F-1 B,3160.0,3170.0,claystone,90.0,cuttings
+NO 15/9-F-1 B,3163.4,3163.9,limestone,100.0,interpreted
+NO 15/9-F-1 B,3163.9,3167.8,claystone,100.0,interpreted
+NO 15/9-F-1 B,3167.8,3179.9,claystone,100.0,interpreted
+NO 15/9-F-1 B,3170.0,3180.0,claystone,80.0,cuttings
+NO 15/9-F-1 B,3170.0,3180.0,claystone,20.0,cuttings
+NO 15/9-F-1 B,3179.9,3190.1,claystone,100.0,interpreted
+NO 15/9-F-1 B,3180.0,3190.0,claystone,100.0,cuttings
+NO 15/9-F-1 B,3190.0,3200.0,claystone,100.0,cuttings
+NO 15/9-F-1 B,3190.1,3200.0,claystone,100.0,interpreted
+NO 15/9-F-1 B,3200.0,3210.0,claystone,100.0,cuttings
+NO 15/9-F-1 B,3200.0,3210.3,claystone,100.0,interpreted
+NO 15/9-F-1 B,3210.0,3220.0,claystone,100.0,cuttings
+NO 15/9-F-1 B,3210.3,3220.1,claystone,100.0,interpreted
+NO 15/9-F-1 B,3220.0,3230.0,claystone,100.0,cuttings
+NO 15/9-F-1 B,3220.1,3230.0,claystone,100.0,interpreted
+NO 15/9-F-1 B,3230.0,3245.0,claystone,100.0,interpreted
+NO 15/9-F-1 B,3230.0,3240.0,claystone,80.0,cuttings
+NO 15/9-F-1 B,3230.0,3240.0,sandstone,20.0,cuttings
+NO 15/9-F-1 B,3240.0,3310.1,sandstone,100.0,interpreted
+NO 15/9-F-1 B,3240.0,3250.0,claystone,50.0,cuttings
+NO 15/9-F-1 B,3240.0,3250.0,sandstone,50.0,cuttings
+NO 15/9-F-1 B,3245.0,3260.2,sandstone,100.0,interpreted
+NO 15/9-F-1 B,3250.0,3260.0,sandstone,80.0,cuttings
+NO 15/9-F-1 B,3250.0,3260.0,claystone,20.0,cuttings
+NO 15/9-F-1 B,3260.0,3270.0,claystone,10.0,cuttings
+NO 15/9-F-1 B,3260.0,3270.0,sandstone,90.0,cuttings
+NO 15/9-F-1 B,3260.2,3279.9,sandstone,100.0,interpreted
+NO 15/9-F-1 B,3270.0,3280.0,claystone,10.0,cuttings
+NO 15/9-F-1 B,3270.0,3280.0,sandstone,90.0,cuttings
+NO 15/9-F-1 B,3279.9,3300.4,sandstone,100.0,interpreted
+NO 15/9-F-1 B,3280.0,3290.0,sandstone,100.0,cuttings
+NO 15/9-F-1 B,3280.0,3290.0,sandstone,20.0,cuttings
+NO 15/9-F-1 B,3290.0,3300.0,sandstone,100.0,cuttings
+NO 15/9-F-1 B,3300.0,3310.0,sandstone,100.0,cuttings
+NO 15/9-F-1 B,3300.4,3310.1,sandstone,100.0,interpreted
+NO 15/9-F-1 B,3310.0,3320.0,sandstone,20.0,cuttings
+NO 15/9-F-1 B,3310.0,3320.0,sandstone,100.0,cuttings
+NO 15/9-F-1 B,3310.1,3319.9,limestone,100.0,interpreted
+NO 15/9-F-1 B,3310.1,3326.7,sandstone,100.0,interpreted
+NO 15/9-F-1 B,3320.0,3330.0,sandstone,100.0,cuttings
+NO 15/9-F-1 B,3320.0,3330.0,sandstone,80.0,cuttings
+NO 15/9-F-1 B,3326.7,3340.0,sandstone,100.0,interpreted
+NO 15/9-F-1 B,3330.0,3340.0,sandstone,90.0,cuttings
+NO 15/9-F-1 B,3330.0,3340.0,sandstone,10.0,cuttings
+NO 15/9-F-1 B,3330.0,3340.0,sandstone,80.0,cuttings
+NO 15/9-F-1 B,3330.1,3331.8,tuff,100.0,interpreted
+NO 15/9-F-1 B,3331.8,3360.4,sandstone,100.0,interpreted
+NO 15/9-F-1 B,3340.0,3360.0,sandstone,100.0,interpreted
+NO 15/9-F-1 B,3340.0,3350.0,sandstone,100.0,cuttings
+NO 15/9-F-1 B,3350.0,3360.0,sandstone,100.0,cuttings
+NO 15/9-F-1 B,3360.0,3379.9,sandstone,100.0,interpreted
+NO 15/9-F-1 B,3360.0,3370.0,sandstone,100.0,cuttings
+NO 15/9-F-1 B,3370.0,3380.0,sandstone,100.0,cuttings
+NO 15/9-F-1 B,3379.9,3400.0,sandstone,100.0,interpreted
+NO 15/9-F-1 B,3380.0,3390.0,sandstone,100.0,cuttings
+NO 15/9-F-1 B,3390.0,3400.0,sandstone,100.0,cuttings
+NO 15/9-F-1 B,3400.0,3410.0,sandstone,100.0,cuttings
+NO 15/9-F-1 B,3400.0,3420.1,sandstone,100.0,interpreted
+NO 15/9-F-1 B,3410.0,3420.0,sandstone,100.0,cuttings
+NO 15/9-F-1 B,3420.0,3430.0,sandstone,100.0,cuttings
+NO 15/9-F-1 B,3420.1,3422.3,sandstone,100.0,interpreted
+NO 15/9-F-1 B,3422.3,3427.0,sandstone,100.0,interpreted
+NO 15/9-F-1 B,3427.0,3433.1,sandstone,100.0,interpreted
+NO 15/9-F-1 B,3430.0,3440.0,sandstone,80.0,cuttings
+NO 15/9-F-1 B,3430.0,3440.0,siltstone,20.0,cuttings
+NO 15/9-F-1 B,3433.1,3435.4,siltstone,100.0,interpreted
+NO 15/9-F-1 B,3435.4,3437.2,sandstone,100.0,interpreted
+NO 15/9-F-1 B,3437.2,3437.7,siltstone,100.0,interpreted
+NO 15/9-F-1 B,3437.7,3440.1,sandstone,100.0,interpreted
+NO 15/9-F-1 B,3440.0,3450.0,sandstone,90.0,cuttings
+NO 15/9-F-1 B,3440.0,3450.0,siltstone,10.0,cuttings
+NO 15/9-F-1 B,3440.1,3441.2,siltstone,100.0,interpreted
+NO 15/9-F-1 B,3441.2,3449.1,sandstone,100.0,interpreted
+NO 15/9-F-1 B,3449.1,3456.0,sandstone,100.0,interpreted
+NO 15/9-F-1 B,3450.0,3460.0,siltstone,5.0,cuttings
+NO 15/9-F-1 B,3450.0,3460.0,sandstone,95.0,cuttings
+NO 15/9-F-1 B,3456.0,3465.0,sandstone,100.0,interpreted
+NO 15/9-F-1 B,3460.0,3465.0,sandstone,100.0,cuttings
+NO 15/9-F-1 C,3056.0,3060.0,marl,100.0,interpreted
+NO 15/9-F-1 C,3056.0,3060.0,claystone,40.0,cuttings
+NO 15/9-F-1 C,3056.0,3060.0,limestone,60.0,cuttings
+NO 15/9-F-1 C,3060.0,3080.0,sandstone,40.0,cuttings
+NO 15/9-F-1 C,3060.0,3080.0,marl,100.0,cuttings
+NO 15/9-F-1 C,3060.0,3080.2,marl,100.0,interpreted
+NO 15/9-F-1 C,3080.0,3100.0,sandstone,40.0,cuttings
+NO 15/9-F-1 C,3080.0,3100.0,marl,100.0,cuttings
+NO 15/9-F-1 C,3080.2,3099.8,marl,100.0,interpreted
+NO 15/9-F-1 C,3099.8,3120.2,marl,100.0,interpreted
+NO 15/9-F-1 C,3100.0,3120.0,marl,100.0,cuttings
+NO 15/9-F-1 C,3100.0,3120.0,sandstone,70.0,cuttings
+NO 15/9-F-1 C,3120.0,3140.0,marl,100.0,cuttings
+NO 15/9-F-1 C,3120.0,3140.0,sandstone,30.0,cuttings
+NO 15/9-F-1 C,3120.2,3141.8,marl,100.0,interpreted
+NO 15/9-F-1 C,3140.0,3160.0,sandstone,60.0,cuttings
+NO 15/9-F-1 C,3140.0,3160.0,limestone,100.0,cuttings
+NO 15/9-F-1 C,3141.8,3155.8,limestone,100.0,interpreted
+NO 15/9-F-1 C,3155.8,3160.2,marl,100.0,interpreted
+NO 15/9-F-1 C,3160.0,3180.0,marl,100.0,cuttings
+NO 15/9-F-1 C,3160.0,3180.0,sandstone,20.0,cuttings
+NO 15/9-F-1 C,3160.2,3179.6,marl,100.0,interpreted
+NO 15/9-F-1 C,3179.6,3188.9,marl,100.0,interpreted
+NO 15/9-F-1 C,3180.0,3200.0,marl,100.0,cuttings
+NO 15/9-F-1 C,3180.0,3200.0,sandstone,20.0,cuttings
+NO 15/9-F-1 C,3188.9,3190.7,limestone,100.0,interpreted
+NO 15/9-F-1 C,3190.7,3194.3,marl,100.0,interpreted
+NO 15/9-F-1 C,3192.9,3195.6,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3194.3,3196.6,limestone,100.0,interpreted
+NO 15/9-F-1 C,3195.6,3200.2,claystone,100.0,interpreted
+NO 15/9-F-1 C,3196.6,3204.4,marl,100.0,interpreted
+NO 15/9-F-1 C,3200.0,3220.0,claystone,80.0,cuttings
+NO 15/9-F-1 C,3200.0,3220.0,sandstone,20.0,cuttings
+NO 15/9-F-1 C,3204.4,3219.8,claystone,100.0,interpreted
+NO 15/9-F-1 C,3219.8,3229.1,claystone,100.0,interpreted
+NO 15/9-F-1 C,3220.0,3240.0,claystone,100.0,cuttings
+NO 15/9-F-1 C,3220.0,3240.0,sandstone,70.0,cuttings
+NO 15/9-F-1 C,3229.1,3239.8,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3239.8,3260.2,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3240.0,3260.0,sandstone,30.0,cuttings
+NO 15/9-F-1 C,3240.0,3260.0,claystone,70.0,cuttings
+NO 15/9-F-1 C,3260.0,3280.0,claystone,30.0,cuttings
+NO 15/9-F-1 C,3260.0,3280.0,sandstone,70.0,cuttings
+NO 15/9-F-1 C,3260.2,3266.7,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3266.7,3268.7,claystone,100.0,interpreted
+NO 15/9-F-1 C,3268.7,3269.2,claystone,100.0,interpreted
+NO 15/9-F-1 C,3269.2,3279.8,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3279.8,3281.2,claystone,100.0,interpreted
+NO 15/9-F-1 C,3280.0,3300.0,claystone,40.0,cuttings
+NO 15/9-F-1 C,3280.0,3300.0,sandstone,60.0,cuttings
+NO 15/9-F-1 C,3281.2,3301.0,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3300.0,3320.0,claystone,20.0,cuttings
+NO 15/9-F-1 C,3300.0,3320.0,sandstone,80.0,cuttings
+NO 15/9-F-1 C,3301.0,3303.4,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3303.4,3305.0,claystone,100.0,interpreted
+NO 15/9-F-1 C,3305.0,3318.0,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3318.0,3318.5,claystone,100.0,interpreted
+NO 15/9-F-1 C,3318.5,3320.6,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3320.0,3340.0,sandstone,70.0,cuttings
+NO 15/9-F-1 C,3320.0,3340.0,claystone,30.0,cuttings
+NO 15/9-F-1 C,3320.6,3334.1,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3334.1,3335.9,claystone,100.0,interpreted
+NO 15/9-F-1 C,3335.9,3339.2,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3339.2,3360.2,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3340.0,3360.0,sandstone,70.0,cuttings
+NO 15/9-F-1 C,3340.0,3360.0,claystone,30.0,cuttings
+NO 15/9-F-1 C,3360.0,3380.0,claystone,30.0,cuttings
+NO 15/9-F-1 C,3360.0,3380.0,sandstone,70.0,cuttings
+NO 15/9-F-1 C,3360.2,3367.1,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3367.1,3379.8,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3379.8,3384.0,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3380.0,3400.0,sandstone,85.0,cuttings
+NO 15/9-F-1 C,3380.0,3400.0,claystone,15.0,cuttings
+NO 15/9-F-1 C,3384.0,3385.9,claystone,100.0,interpreted
+NO 15/9-F-1 C,3385.9,3389.1,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3389.1,3399.8,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3399.8,3417.6,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3400.0,3420.0,sandstone,85.0,cuttings
+NO 15/9-F-1 C,3400.0,3420.0,claystone,15.0,cuttings
+NO 15/9-F-1 C,3417.6,3420.1,claystone,100.0,interpreted
+NO 15/9-F-1 C,3420.0,3440.0,claystone,10.0,cuttings
+NO 15/9-F-1 C,3420.0,3440.0,sandstone,90.0,cuttings
+NO 15/9-F-1 C,3420.1,3420.6,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3420.6,3440.0,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3440.0,3453.5,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3440.0,3460.0,sandstone,95.0,cuttings
+NO 15/9-F-1 C,3440.0,3460.0,claystone,5.0,cuttings
+NO 15/9-F-1 C,3453.5,3454.6,claystone,100.0,interpreted
+NO 15/9-F-1 C,3454.6,3460.2,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3460.0,3480.0,claystone,3.0,cuttings
+NO 15/9-F-1 C,3460.0,3480.0,sandstone,97.0,cuttings
+NO 15/9-F-1 C,3460.2,3480.2,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3480.0,3500.0,sandstone,90.0,cuttings
+NO 15/9-F-1 C,3480.0,3500.0,claystone,10.0,cuttings
+NO 15/9-F-1 C,3480.2,3495.4,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3495.4,3497.4,claystone,100.0,interpreted
+NO 15/9-F-1 C,3497.4,3503.0,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3500.0,3520.0,sandstone,90.0,cuttings
+NO 15/9-F-1 C,3500.0,3520.0,sandstone,100.0,cuttings
+NO 15/9-F-1 C,3503.0,3520.0,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3520.0,3540.0,sandstone,95.0,cuttings
+NO 15/9-F-1 C,3520.0,3540.0,claystone,5.0,cuttings
+NO 15/9-F-1 C,3520.0,3540.2,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3540.0,3560.0,claystone,10.0,cuttings
+NO 15/9-F-1 C,3540.0,3560.0,sandstone,90.0,cuttings
+NO 15/9-F-1 C,3540.2,3560.4,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3560.0,3580.0,sandstone,100.0,cuttings
+NO 15/9-F-1 C,3560.4,3580.2,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3580.0,3600.0,sandstone,80.0,cuttings
+NO 15/9-F-1 C,3580.0,3600.0,claystone,20.0,cuttings
+NO 15/9-F-1 C,3580.2,3589.3,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3589.3,3590.3,claystone,100.0,interpreted
+NO 15/9-F-1 C,3590.3,3597.0,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3597.0,3598.5,claystone,100.0,interpreted
+NO 15/9-F-1 C,3598.5,3600.6,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3600.0,3620.0,sandstone,80.0,cuttings
+NO 15/9-F-1 C,3600.0,3620.0,claystone,20.0,cuttings
+NO 15/9-F-1 C,3600.6,3605.1,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3605.1,3606.6,claystone,100.0,interpreted
+NO 15/9-F-1 C,3606.6,3610.5,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3610.5,3612.0,claystone,100.0,interpreted
+NO 15/9-F-1 C,3612.0,3619.8,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3619.8,3640.2,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3620.0,3640.0,sandstone,100.0,cuttings
+NO 15/9-F-1 C,3640.0,3660.0,sandstone,100.0,cuttings
+NO 15/9-F-1 C,3640.2,3660.0,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3660.0,3679.8,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3660.0,3680.0,sandstone,100.0,cuttings
+NO 15/9-F-1 C,3679.8,3700.4,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3680.0,3700.0,sandstone,100.0,cuttings
+NO 15/9-F-1 C,3700.0,3720.0,sandstone,100.0,cuttings
+NO 15/9-F-1 C,3700.4,3720.2,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3720.0,3740.0,sandstone,40.0,cuttings
+NO 15/9-F-1 C,3720.0,3740.0,sandstone,100.0,cuttings
+NO 15/9-F-1 C,3720.2,3740.4,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3740.0,3760.0,claystone,40.0,cuttings
+NO 15/9-F-1 C,3740.0,3760.0,sandstone,60.0,cuttings
+NO 15/9-F-1 C,3740.4,3759.8,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3759.8,3780.2,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3760.0,3780.0,sandstone,60.0,cuttings
+NO 15/9-F-1 C,3760.0,3780.0,claystone,40.0,cuttings
+NO 15/9-F-1 C,3780.0,3800.0,sandstone,100.0,cuttings
+NO 15/9-F-1 C,3780.2,3800.6,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3800.0,3820.0,sandstone,100.0,cuttings
+NO 15/9-F-1 C,3800.6,3820.2,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3820.0,3840.0,sandstone,100.0,cuttings
+NO 15/9-F-1 C,3820.2,3840.0,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3840.0,3850.1,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3840.0,3860.0,claystone,20.0,cuttings
+NO 15/9-F-1 C,3840.0,3860.0,sandstone,80.0,cuttings
+NO 15/9-F-1 C,3850.1,3852.5,claystone,100.0,interpreted
+NO 15/9-F-1 C,3852.5,3860.2,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3860.0,3880.0,claystone,10.0,cuttings
+NO 15/9-F-1 C,3860.0,3880.0,sandstone,90.0,cuttings
+NO 15/9-F-1 C,3860.2,3880.0,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3880.0,3900.2,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3880.0,3900.0,claystone,10.0,cuttings
+NO 15/9-F-1 C,3880.0,3900.0,sandstone,90.0,cuttings
+NO 15/9-F-1 C,3900.0,3920.0,claystone,10.0,cuttings
+NO 15/9-F-1 C,3900.0,3920.0,sandstone,90.0,cuttings
+NO 15/9-F-1 C,3900.2,3920.2,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3920.0,3940.0,claystone,10.0,cuttings
+NO 15/9-F-1 C,3920.0,3940.0,sandstone,90.0,cuttings
+NO 15/9-F-1 C,3920.2,3940.0,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3940.0,3960.0,sandstone,95.0,cuttings
+NO 15/9-F-1 C,3940.0,3960.0,claystone,5.0,cuttings
+NO 15/9-F-1 C,3940.0,3960.2,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3960.0,3980.0,sandstone,95.0,cuttings
+NO 15/9-F-1 C,3960.0,3980.0,claystone,5.0,cuttings
+NO 15/9-F-1 C,3960.2,3980.0,sandstone,100.0,interpreted
+NO 15/9-F-1 C,3980.0,4000.0,sandstone,90.0,cuttings
+NO 15/9-F-1 C,3980.0,4000.0,claystone,10.0,cuttings
+NO 15/9-F-1 C,3980.0,4004.0,sandstone,100.0,interpreted
+NO 15/9-F-1 C,4000.0,4020.0,claystone,80.0,cuttings
+NO 15/9-F-1 C,4000.0,4020.0,sandstone,20.0,cuttings
+NO 15/9-F-1 C,4004.0,4020.4,claystone,100.0,interpreted
+NO 15/9-F-1 C,4020.0,4040.0,claystone,90.0,cuttings
+NO 15/9-F-1 C,4020.0,4040.0,sandstone,10.0,cuttings
+NO 15/9-F-1 C,4020.4,4040.0,claystone,100.0,interpreted
+NO 15/9-F-1 C,4040.0,4060.0,claystone,100.0,cuttings
+NO 15/9-F-1 C,4040.0,4060.0,claystone,100.0,interpreted
+NO 15/9-F-1 C,4060.0,4080.0,claystone,100.0,cuttings
+NO 15/9-F-1 C,4060.0,4080.2,claystone,100.0,interpreted
+NO 15/9-F-1 C,4080.0,4094.0,claystone,100.0,cuttings
+NO 15/9-F-1 C,4080.2,4094.1,claystone,100.0,interpreted
+NO 15/9-F-11 A,2590.0,2592.0,claystone,100.0,cuttings
+NO 15/9-F-11 A,2590.0,2592.0,claystone,100.0,interpreted
+NO 15/9-F-11 A,2592.0,2595.0,claystone,100.0,interpreted
+NO 15/9-F-11 A,2592.0,2595.0,claystone,100.0,cuttings
+NO 15/9-F-11 A,2595.0,2600.0,claystone,100.0,cuttings
+NO 15/9-F-11 A,2595.0,2600.0,claystone,100.0,interpreted
+NO 15/9-F-11 A,2600.0,2610.0,sandstone,10.0,cuttings
+NO 15/9-F-11 A,2600.0,2610.0,claystone,90.0,cuttings
+NO 15/9-F-11 A,2600.0,2600.5,claystone,100.0,interpreted
+NO 15/9-F-11 A,2600.5,2602.1,sandstone,100.0,interpreted
+NO 15/9-F-11 A,2602.1,2603.7,claystone,100.0,interpreted
+NO 15/9-F-11 A,2603.7,2608.0,sandstone,100.0,interpreted
+NO 15/9-F-11 A,2608.0,2610.0,claystone,100.0,interpreted
+NO 15/9-F-11 A,2610.0,2620.0,claystone,90.0,cuttings
+NO 15/9-F-11 A,2610.0,2620.0,sandstone,10.0,cuttings
+NO 15/9-F-11 A,2610.0,2615.9,claystone,100.0,interpreted
+NO 15/9-F-11 A,2615.9,2617.1,sandstone,100.0,interpreted
+NO 15/9-F-11 A,2617.1,2619.3,sandstone,100.0,interpreted
+NO 15/9-F-11 A,2619.3,2620.5,claystone,100.0,interpreted
+NO 15/9-F-11 A,2620.0,2630.0,claystone,90.0,cuttings
+NO 15/9-F-11 A,2620.0,2630.0,sandstone,10.0,cuttings
+NO 15/9-F-11 A,2620.5,2621.0,claystone,100.0,interpreted
+NO 15/9-F-11 A,2621.0,2630.0,claystone,100.0,interpreted
+NO 15/9-F-11 A,2630.0,2640.0,sandstone,100.0,interpreted
+NO 15/9-F-11 A,2630.0,2640.0,claystone,20.0,cuttings
+NO 15/9-F-11 A,2630.0,2640.0,sandstone,80.0,cuttings
+NO 15/9-F-11 A,2640.0,2650.0,claystone,35.0,cuttings
+NO 15/9-F-11 A,2640.0,2650.0,limestone,5.0,cuttings
+NO 15/9-F-11 A,2640.0,2650.0,sandstone,60.0,cuttings
+NO 15/9-F-11 A,2640.0,2640.2,sandstone,100.0,interpreted
+NO 15/9-F-11 A,2640.2,2641.6,limestone,100.0,interpreted
+NO 15/9-F-11 A,2641.6,2641.9,sandstone,100.0,interpreted
+NO 15/9-F-11 A,2641.9,2643.0,claystone,100.0,interpreted
+NO 15/9-F-11 A,2643.0,2649.1,sandstone,100.0,interpreted
+NO 15/9-F-11 A,2649.1,2649.5,claystone,100.0,interpreted
+NO 15/9-F-11 A,2649.5,2650.0,sandstone,100.0,interpreted
+NO 15/9-F-11 A,2650.0,2650.5,sandstone,100.0,interpreted
+NO 15/9-F-11 A,2650.0,2660.0,sandstone,60.0,cuttings
+NO 15/9-F-11 A,2650.0,2660.0,claystone,40.0,cuttings
+NO 15/9-F-11 A,2650.5,2651.6,claystone,100.0,interpreted
+NO 15/9-F-11 A,2651.6,2652.6,sandstone,100.0,interpreted
+NO 15/9-F-11 A,2652.6,2653.1,claystone,100.0,interpreted
+NO 15/9-F-11 A,2653.1,2655.2,sandstone,100.0,interpreted
+NO 15/9-F-11 A,2655.2,2656.3,claystone,100.0,interpreted
+NO 15/9-F-11 A,2656.3,2659.2,sandstone,100.0,interpreted
+NO 15/9-F-11 A,2659.2,2661.3,sandstone,100.0,interpreted
+NO 15/9-F-11 A,2660.0,2670.0,sandstone,70.0,cuttings
+NO 15/9-F-11 A,2660.0,2670.0,claystone,30.0,cuttings
+NO 15/9-F-11 A,2660.0,2670.0,sandstone,100.0,interpreted
+NO 15/9-F-11 A,2661.3,2660.0,sandstone,100.0,interpreted
+NO 15/9-F-11 A,2670.0,2680.0,sandstone,100.0,interpreted
+NO 15/9-F-11 A,2670.0,2680.0,sandstone,70.0,cuttings
+NO 15/9-F-11 A,2670.0,2680.0,claystone,30.0,cuttings
+NO 15/9-F-11 A,2680.0,2690.0,claystone,30.0,cuttings
+NO 15/9-F-11 A,2680.0,2690.0,sandstone,70.0,cuttings
+NO 15/9-F-11 A,2680.0,2680.0,sandstone,100.0,interpreted
+NO 15/9-F-11 A,2680.0,2680.9,claystone,100.0,interpreted
+NO 15/9-F-11 A,2680.9,2683.0,sandstone,100.0,interpreted
+NO 15/9-F-11 A,2683.0,2684.2,claystone,100.0,interpreted
+NO 15/9-F-11 A,2684.2,2690.0,sandstone,100.0,interpreted
+NO 15/9-F-11 A,2690.0,2700.0,claystone,20.0,cuttings
+NO 15/9-F-11 A,2690.0,2700.0,sandstone,80.0,cuttings
+NO 15/9-F-11 A,2690.0,2700.0,sandstone,100.0,interpreted
+NO 15/9-F-11 A,2700.0,2710.0,claystone,40.0,cuttings
+NO 15/9-F-11 A,2700.0,2710.0,sandstone,60.0,cuttings
+NO 15/9-F-11 A,2700.0,2702.9,sandstone,100.0,interpreted
+NO 15/9-F-11 A,2702.9,2704.8,claystone,100.0,interpreted
+NO 15/9-F-11 A,2704.8,2706.6,sandstone,100.0,interpreted
+NO 15/9-F-11 A,2706.6,2707.1,claystone,100.0,interpreted
+NO 15/9-F-11 A,2707.1,2710.0,sandstone,100.0,interpreted
+NO 15/9-F-11 A,2710.0,2720.0,sandstone,80.0,cuttings
+NO 15/9-F-11 A,2710.0,2720.0,claystone,20.0,cuttings
+NO 15/9-F-11 A,2710.0,2715.0,sandstone,100.0,interpreted
+NO 15/9-F-11 A,2715.0,2716.5,sandstone,100.0,interpreted
+NO 15/9-F-11 A,2716.5,2720.0,sandstone,100.0,interpreted
+NO 15/9-F-11 A,2720.0,2730.0,claystone,40.0,cuttings
+NO 15/9-F-11 A,2720.0,2730.0,sandstone,60.0,cuttings
+NO 15/9-F-11 A,2720.0,2722.2,sandstone,100.0,interpreted
+NO 15/9-F-11 A,2722.2,2722.7,claystone,100.0,interpreted
+NO 15/9-F-11 A,2722.7,2730.0,sandstone,100.0,interpreted
+NO 15/9-F-11 A,2730.0,2740.0,sandstone,100.0,interpreted
+NO 15/9-F-11 A,2730.0,2740.0,claystone,20.0,cuttings
+NO 15/9-F-11 A,2730.0,2740.0,sandstone,80.0,cuttings
+NO 15/9-F-11 A,2740.0,2742.0,sandstone,100.0,interpreted
+NO 15/9-F-11 A,2740.0,2750.0,sandstone,70.0,cuttings
+NO 15/9-F-11 A,2740.0,2750.0,claystone,30.0,cuttings
+NO 15/9-F-11 A,2742.0,2743.1,claystone,100.0,interpreted
+NO 15/9-F-11 A,2743.1,2750.0,sandstone,100.0,interpreted
+NO 15/9-F-11 A,2750.0,2751.0,sandstone,100.0,interpreted
+NO 15/9-F-11 A,2750.0,2760.0,claystone,30.0,cuttings
+NO 15/9-F-11 A,2750.0,2760.0,sandstone,70.0,cuttings
+NO 15/9-F-11 A,2751.0,2752.4,claystone,100.0,interpreted
+NO 15/9-F-11 A,2752.4,2760.0,sandstone,100.0,interpreted
+NO 15/9-F-11 A,2760.0,2770.0,sandstone,70.0,cuttings
+NO 15/9-F-11 A,2760.0,2770.0,claystone,30.0,cuttings
+NO 15/9-F-11 A,2760.0,2770.0,sandstone,100.0,interpreted
+NO 15/9-F-11 A,2770.0,2780.0,limestone,5.0,cuttings
+NO 15/9-F-11 A,2770.0,2780.0,sandstone,65.0,cuttings
+NO 15/9-F-11 A,2770.0,2780.0,claystone,30.0,cuttings
+NO 15/9-F-11 A,2770.0,2776.9,sandstone,100.0,interpreted
+NO 15/9-F-11 A,2776.9,2777.9,claystone,100.0,interpreted
+NO 15/9-F-11 A,2777.9,2780.0,sandstone,100.0,interpreted
+NO 15/9-F-11 A,2780.0,2790.0,claystone,30.0,cuttings
+NO 15/9-F-11 A,2780.0,2790.0,sandstone,50.0,cuttings
+NO 15/9-F-11 A,2780.0,2790.0,limestone,20.0,cuttings
+NO 15/9-F-11 A,2780.0,2790.0,sandstone,100.0,interpreted
+NO 15/9-F-11 A,2790.0,2800.0,sandstone,40.0,cuttings
+NO 15/9-F-11 A,2790.0,2800.0,limestone,30.0,cuttings
+NO 15/9-F-11 A,2790.0,2800.0,claystone,30.0,cuttings
+NO 15/9-F-11 A,2790.0,2792.9,sandstone,100.0,interpreted
+NO 15/9-F-11 A,2792.9,2794.2,claystone,100.0,interpreted
+NO 15/9-F-11 A,2794.2,2800.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,2800.0,2810.0,sandstone,5.0,cuttings
+NO 15/9-F-11 A,2800.0,2810.0,claystone,10.0,cuttings
+NO 15/9-F-11 A,2800.0,2810.0,limestone,85.0,cuttings
+NO 15/9-F-11 A,2800.0,2810.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,2810.0,2818.5,limestone,100.0,interpreted
+NO 15/9-F-11 A,2810.0,2820.0,limestone,90.0,cuttings
+NO 15/9-F-11 A,2810.0,2820.0,claystone,10.0,cuttings
+NO 15/9-F-11 A,2818.5,2819.0,claystone,100.0,interpreted
+NO 15/9-F-11 A,2819.0,2820.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,2820.0,2830.0,claystone,10.0,cuttings
+NO 15/9-F-11 A,2820.0,2830.0,limestone,90.0,cuttings
+NO 15/9-F-11 A,2820.0,2830.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,2830.0,2840.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,2830.0,2840.0,claystone,10.0,cuttings
+NO 15/9-F-11 A,2830.0,2840.0,limestone,90.0,cuttings
+NO 15/9-F-11 A,2840.0,2850.0,claystone,10.0,cuttings
+NO 15/9-F-11 A,2840.0,2850.0,limestone,90.0,cuttings
+NO 15/9-F-11 A,2840.0,2842.4,limestone,100.0,interpreted
+NO 15/9-F-11 A,2842.4,2842.9,claystone,100.0,interpreted
+NO 15/9-F-11 A,2842.9,2850.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,2850.0,2860.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,2850.0,2860.0,limestone,95.0,cuttings
+NO 15/9-F-11 A,2850.0,2860.0,claystone,5.0,cuttings
+NO 15/9-F-11 A,2860.0,2870.0,limestone,100.0,cuttings
+NO 15/9-F-11 A,2860.0,2870.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,2870.0,2880.0,limestone,100.0,cuttings
+NO 15/9-F-11 A,2870.0,2880.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,2880.0,2890.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,2880.0,2890.0,limestone,100.0,cuttings
+NO 15/9-F-11 A,2890.0,2900.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,2890.0,2900.0,claystone,0.0,cuttings
+NO 15/9-F-11 A,2890.0,2900.0,limestone,100.0,cuttings
+NO 15/9-F-11 A,2900.0,2910.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,2900.0,2910.0,limestone,100.0,cuttings
+NO 15/9-F-11 A,2910.0,2920.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,2910.0,2920.0,limestone,100.0,cuttings
+NO 15/9-F-11 A,2920.0,2930.0,limestone,100.0,cuttings
+NO 15/9-F-11 A,2920.0,2930.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,2930.0,2940.0,limestone,100.0,cuttings
+NO 15/9-F-11 A,2930.0,2940.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,2940.0,2950.0,limestone,100.0,cuttings
+NO 15/9-F-11 A,2940.0,2950.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,2950.0,2960.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,2950.0,2960.0,limestone,100.0,cuttings
+NO 15/9-F-11 A,2960.0,2970.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,2960.0,2970.0,limestone,100.0,cuttings
+NO 15/9-F-11 A,2970.0,2980.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,2970.0,2980.0,limestone,100.0,cuttings
+NO 15/9-F-11 A,2980.0,2990.0,limestone,100.0,cuttings
+NO 15/9-F-11 A,2980.0,2990.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,2990.0,3000.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,2990.0,3000.0,limestone,100.0,cuttings
+NO 15/9-F-11 A,3000.0,3010.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,3000.0,3010.0,limestone,100.0,cuttings
+NO 15/9-F-11 A,3010.0,3020.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,3010.0,3020.0,limestone,100.0,cuttings
+NO 15/9-F-11 A,3020.0,3030.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,3020.0,3030.0,limestone,100.0,cuttings
+NO 15/9-F-11 A,3030.0,3040.0,limestone,100.0,cuttings
+NO 15/9-F-11 A,3030.0,3040.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,3040.0,3050.0,limestone,100.0,cuttings
+NO 15/9-F-11 A,3040.0,3050.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,3050.0,3060.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,3050.0,3060.0,limestone,100.0,cuttings
+NO 15/9-F-11 A,3060.0,3070.0,limestone,100.0,cuttings
+NO 15/9-F-11 A,3060.0,3070.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,3070.0,3080.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,3070.0,3080.0,limestone,100.0,cuttings
+NO 15/9-F-11 A,3080.0,3090.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,3080.0,3090.0,limestone,100.0,cuttings
+NO 15/9-F-11 A,3090.0,3100.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,3090.0,3100.0,limestone,100.0,cuttings
+NO 15/9-F-11 A,3100.0,3110.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,3100.0,3110.0,limestone,100.0,cuttings
+NO 15/9-F-11 A,3110.0,3120.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,3110.0,3120.0,limestone,100.0,cuttings
+NO 15/9-F-11 A,3120.0,3130.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,3120.0,3130.0,limestone,100.0,cuttings
+NO 15/9-F-11 A,3130.0,3140.0,limestone,100.0,cuttings
+NO 15/9-F-11 A,3130.0,3140.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,3140.0,3150.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,3140.0,3150.0,limestone,100.0,cuttings
+NO 15/9-F-11 A,3150.0,3160.0,limestone,100.0,cuttings
+NO 15/9-F-11 A,3150.0,3160.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,3160.0,3170.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,3160.0,3170.0,limestone,100.0,cuttings
+NO 15/9-F-11 A,3170.0,3174.7,limestone,100.0,interpreted
+NO 15/9-F-11 A,3170.0,3180.0,claystone,10.0,cuttings
+NO 15/9-F-11 A,3170.0,3180.0,limestone,90.0,cuttings
+NO 15/9-F-11 A,3174.7,3175.7,claystone,100.0,interpreted
+NO 15/9-F-11 A,3175.7,3180.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,3180.0,3190.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,3180.0,3190.0,claystone,5.0,cuttings
+NO 15/9-F-11 A,3180.0,3190.0,limestone,95.0,cuttings
+NO 15/9-F-11 A,3190.0,3200.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,3190.0,3200.0,claystone,5.0,cuttings
+NO 15/9-F-11 A,3190.0,3200.0,limestone,95.0,cuttings
+NO 15/9-F-11 A,3200.0,3208.3,limestone,100.0,interpreted
+NO 15/9-F-11 A,3200.0,3210.0,claystone,5.0,cuttings
+NO 15/9-F-11 A,3200.0,3210.0,limestone,95.0,cuttings
+NO 15/9-F-11 A,3208.3,3208.8,claystone,100.0,interpreted
+NO 15/9-F-11 A,3208.8,3220.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,3209.0,3210.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,3210.0,3220.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,3210.0,3220.0,limestone,95.0,cuttings
+NO 15/9-F-11 A,3210.0,3220.0,claystone,5.0,cuttings
+NO 15/9-F-11 A,3220.0,3224.6,limestone,100.0,interpreted
+NO 15/9-F-11 A,3220.0,3230.0,limestone,95.0,cuttings
+NO 15/9-F-11 A,3220.0,3230.0,claystone,5.0,cuttings
+NO 15/9-F-11 A,3224.6,3225.1,claystone,100.0,interpreted
+NO 15/9-F-11 A,3225.1,3230.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,3230.0,3240.0,limestone,95.0,cuttings
+NO 15/9-F-11 A,3230.0,3240.0,claystone,5.0,cuttings
+NO 15/9-F-11 A,3230.0,3240.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,3240.0,3246.1,limestone,100.0,interpreted
+NO 15/9-F-11 A,3240.0,3250.0,claystone,5.0,cuttings
+NO 15/9-F-11 A,3240.0,3250.0,limestone,95.0,cuttings
+NO 15/9-F-11 A,3246.1,3246.6,claystone,100.0,interpreted
+NO 15/9-F-11 A,3246.6,3250.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,3250.0,3260.0,limestone,100.0,cuttings
+NO 15/9-F-11 A,3250.0,3260.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,3260.0,3270.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,3260.0,3270.0,limestone,100.0,cuttings
+NO 15/9-F-11 A,3270.0,3280.0,limestone,100.0,cuttings
+NO 15/9-F-11 A,3270.0,3280.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,3280.0,3290.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,3280.0,3290.0,limestone,100.0,cuttings
+NO 15/9-F-11 A,3290.0,3300.0,limestone,100.0,cuttings
+NO 15/9-F-11 A,3290.0,3300.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,3300.0,3300.5,limestone,100.0,interpreted
+NO 15/9-F-11 A,3300.0,3310.0,limestone,80.0,cuttings
+NO 15/9-F-11 A,3300.0,3310.0,claystone,20.0,cuttings
+NO 15/9-F-11 A,3300.5,3302.1,claystone,100.0,interpreted
+NO 15/9-F-11 A,3302.1,3310.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,3310.0,3320.0,limestone,100.0,cuttings
+NO 15/9-F-11 A,3310.0,3320.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,3320.0,3330.0,limestone,100.0,cuttings
+NO 15/9-F-11 A,3320.0,3330.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,3330.0,3340.0,limestone,100.0,cuttings
+NO 15/9-F-11 A,3330.0,3340.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,3340.0,3350.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,3340.0,3350.0,limestone,100.0,cuttings
+NO 15/9-F-11 A,3350.0,3351.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,3350.0,3360.0,claystone,10.0,cuttings
+NO 15/9-F-11 A,3350.0,3360.0,limestone,90.0,cuttings
+NO 15/9-F-11 A,3351.0,3351.5,claystone,100.0,interpreted
+NO 15/9-F-11 A,3351.5,3360.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,3360.0,3370.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,3360.0,3370.0,limestone,100.0,cuttings
+NO 15/9-F-11 A,3370.0,3380.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,3370.0,3380.0,limestone,100.0,cuttings
+NO 15/9-F-11 A,3380.0,3390.0,limestone,100.0,cuttings
+NO 15/9-F-11 A,3380.0,3390.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,3390.0,3400.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,3390.0,3400.0,limestone,100.0,cuttings
+NO 15/9-F-11 A,3400.0,3410.0,limestone,100.0,cuttings
+NO 15/9-F-11 A,3400.0,3410.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,3410.0,3420.0,limestone,100.0,cuttings
+NO 15/9-F-11 A,3410.0,3420.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,3420.0,3430.0,limestone,100.0,cuttings
+NO 15/9-F-11 A,3420.0,3430.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,3430.0,3440.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,3430.0,3440.0,limestone,100.0,cuttings
+NO 15/9-F-11 A,3440.0,3450.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,3440.0,3450.0,limestone,100.0,cuttings
+NO 15/9-F-11 A,3450.0,3460.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,3450.0,3460.0,limestone,100.0,cuttings
+NO 15/9-F-11 A,3460.0,3470.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,3460.0,3470.0,limestone,100.0,cuttings
+NO 15/9-F-11 A,3470.0,3473.1,limestone,100.0,interpreted
+NO 15/9-F-11 A,3470.0,3480.0,marl,40.0,cuttings
+NO 15/9-F-11 A,3470.0,3480.0,limestone,60.0,cuttings
+NO 15/9-F-11 A,3473.1,3474.2,marl,100.0,interpreted
+NO 15/9-F-11 A,3474.2,3480.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,3480.0,3482.0,limestone,100.0,interpreted
+NO 15/9-F-11 A,3480.0,3490.0,limestone,50.0,cuttings
+NO 15/9-F-11 A,3480.0,3490.0,marl,50.0,cuttings
+NO 15/9-F-11 A,3482.0,3485.8,marl,100.0,interpreted
+NO 15/9-F-11 A,3485.8,3490.0,marl,100.0,interpreted
+NO 15/9-F-11 A,3490.0,3500.0,marl,50.0,cuttings
+NO 15/9-F-11 A,3490.0,3500.0,limestone,50.0,cuttings
+NO 15/9-F-11 A,3490.0,3500.0,marl,100.0,interpreted
+NO 15/9-F-11 A,3500.0,3506.0,marl,100.0,interpreted
+NO 15/9-F-11 A,3500.0,3510.0,marl,50.0,cuttings
+NO 15/9-F-11 A,3500.0,3510.0,limestone,50.0,cuttings
+NO 15/9-F-11 A,3506.0,3514.2,limestone,100.0,interpreted
+NO 15/9-F-11 A,3510.0,3520.0,limestone,50.0,cuttings
+NO 15/9-F-11 A,3510.0,3520.0,marl,50.0,cuttings
+NO 15/9-F-11 A,3514.2,3518.5,marl,100.0,interpreted
+NO 15/9-F-11 A,3518.5,3520.0,marl,100.0,interpreted
+NO 15/9-F-11 A,3520.0,3526.0,marl,100.0,interpreted
+NO 15/9-F-11 A,3520.0,3530.0,limestone,50.0,cuttings
+NO 15/9-F-11 A,3520.0,3530.0,marl,50.0,cuttings
+NO 15/9-F-11 A,3526.0,3529.0,claystone,100.0,interpreted
+NO 15/9-F-11 A,3529.0,3532.0,claystone,100.0,interpreted
+NO 15/9-F-11 A,3530.0,3532.0,claystone,90.0,cuttings
+NO 15/9-F-11 A,3530.0,3532.0,limestone,10.0,cuttings
+NO 15/9-F-11 A,3532.0,3535.0,limestone,5.0,cuttings
+NO 15/9-F-11 A,3532.0,3535.0,claystone,95.0,cuttings
+NO 15/9-F-11 A,3532.0,3535.0,claystone,100.0,interpreted
+NO 15/9-F-11 A,3535.0,3538.0,limestone,5.0,cuttings
+NO 15/9-F-11 A,3535.0,3538.0,claystone,95.0,cuttings
+NO 15/9-F-11 A,3535.0,3559.0,claystone,100.0,interpreted
+NO 15/9-F-11 A,3538.0,3541.0,claystone,95.0,cuttings
+NO 15/9-F-11 A,3538.0,3541.0,limestone,5.0,cuttings
+NO 15/9-F-11 A,3541.0,3544.0,limestone,5.0,cuttings
+NO 15/9-F-11 A,3541.0,3544.0,claystone,95.0,cuttings
+NO 15/9-F-11 A,3544.0,3547.0,limestone,5.0,cuttings
+NO 15/9-F-11 A,3544.0,3547.0,claystone,95.0,cuttings
+NO 15/9-F-11 A,3547.0,3550.0,claystone,95.0,cuttings
+NO 15/9-F-11 A,3547.0,3550.0,limestone,5.0,cuttings
+NO 15/9-F-11 A,3550.0,3553.0,limestone,5.0,cuttings
+NO 15/9-F-11 A,3550.0,3553.0,claystone,95.0,cuttings
+NO 15/9-F-11 A,3553.0,3556.0,claystone,95.0,cuttings
+NO 15/9-F-11 A,3553.0,3556.0,limestone,5.0,cuttings
+NO 15/9-F-11 A,3556.0,3559.0,claystone,95.0,cuttings
+NO 15/9-F-11 A,3556.0,3559.0,limestone,5.0,cuttings
+NO 15/9-F-11 A,3559.0,3562.0,claystone,90.0,cuttings
+NO 15/9-F-11 A,3559.0,3562.0,limestone,10.0,cuttings
+NO 15/9-F-11 A,3559.0,3562.0,sandstone,85.0,cuttings
+NO 15/9-F-11 A,3559.0,3586.3,claystone,100.0,interpreted
+NO 15/9-F-11 A,3562.0,3565.0,limestone,5.0,cuttings
+NO 15/9-F-11 A,3562.0,3565.0,sandstone,85.0,cuttings
+NO 15/9-F-11 A,3562.0,3565.0,claystone,95.0,cuttings
+NO 15/9-F-11 A,3565.0,3568.0,claystone,95.0,cuttings
+NO 15/9-F-11 A,3565.0,3568.0,limestone,5.0,cuttings
+NO 15/9-F-11 A,3565.0,3568.0,sandstone,85.0,cuttings
+NO 15/9-F-11 A,3568.0,3571.0,claystone,95.0,cuttings
+NO 15/9-F-11 A,3568.0,3571.0,limestone,5.0,cuttings
+NO 15/9-F-11 A,3571.0,3574.0,limestone,5.0,cuttings
+NO 15/9-F-11 A,3571.0,3574.0,claystone,95.0,cuttings
+NO 15/9-F-11 A,3574.0,3577.0,limestone,5.0,cuttings
+NO 15/9-F-11 A,3574.0,3577.0,claystone,95.0,cuttings
+NO 15/9-F-11 A,3577.0,3580.0,claystone,95.0,cuttings
+NO 15/9-F-11 A,3577.0,3580.0,limestone,5.0,cuttings
+NO 15/9-F-11 A,3580.0,3583.0,limestone,5.0,cuttings
+NO 15/9-F-11 A,3580.0,3583.0,claystone,95.0,cuttings
+NO 15/9-F-11 A,3583.0,3586.0,limestone,5.0,cuttings
+NO 15/9-F-11 A,3583.0,3586.0,claystone,95.0,cuttings
+NO 15/9-F-11 A,3586.0,3589.0,siltstone,5.0,cuttings
+NO 15/9-F-11 A,3586.0,3589.0,claystone,90.0,cuttings
+NO 15/9-F-11 A,3586.0,3589.0,sandstone,5.0,cuttings
+NO 15/9-F-11 A,3586.3,3587.3,siltstone,100.0,interpreted
+NO 15/9-F-11 A,3587.3,3587.8,sandstone,100.0,interpreted
+NO 15/9-F-11 A,3587.8,3588.0,claystone,100.0,interpreted
+NO 15/9-F-11 A,3588.0,3588.9,sandstone,100.0,interpreted
+NO 15/9-F-11 A,3588.0,3592.8,sandstone,100.0,interpreted
+NO 15/9-F-11 A,3589.0,3592.0,claystone,70.0,cuttings
+NO 15/9-F-11 A,3589.0,3592.0,sandstone,30.0,cuttings
+NO 15/9-F-11 A,3592.0,3595.0,sandstone,5.0,cuttings
+NO 15/9-F-11 A,3592.0,3595.0,claystone,80.0,cuttings
+NO 15/9-F-11 A,3592.0,3595.0,sandstone,20.0,cuttings
+NO 15/9-F-11 A,3592.8,3594.5,claystone,100.0,interpreted
+NO 15/9-F-11 A,3594.5,3595.0,sandstone,100.0,interpreted
+NO 15/9-F-11 A,3595.0,3596.3,sandstone,100.0,interpreted
+NO 15/9-F-11 A,3595.0,3598.0,sandstone,50.0,cuttings
+NO 15/9-F-11 A,3595.0,3598.0,claystone,50.0,cuttings
+NO 15/9-F-11 A,3596.3,3598.0,sandstone,100.0,interpreted
+NO 15/9-F-11 A,3598.0,3601.0,sandstone,100.0,interpreted
+NO 15/9-F-11 A,3598.0,3601.0,sandstone,100.0,cuttings
+NO 15/9-F-11 A,3598.0,3601.0,claystone,95.0,cuttings
+NO 15/9-F-11 A,3601.0,3604.0,sandstone,100.0,interpreted
+NO 15/9-F-11 A,3601.0,3604.0,claystone,50.0,cuttings
+NO 15/9-F-11 A,3601.0,3604.0,sandstone,50.0,cuttings
+NO 15/9-F-11 A,3604.0,3607.0,claystone,100.0,interpreted
+NO 15/9-F-11 A,3604.0,3607.0,sandstone,30.0,cuttings
+NO 15/9-F-11 A,3604.0,3607.0,claystone,70.0,cuttings
+NO 15/9-F-11 A,3607.0,3610.0,claystone,100.0,interpreted
+NO 15/9-F-11 A,3607.0,3610.0,sandstone,20.0,cuttings
+NO 15/9-F-11 A,3607.0,3610.0,claystone,80.0,cuttings
+NO 15/9-F-11 A,3610.0,3623.5,sandstone,100.0,interpreted
+NO 15/9-F-11 A,3610.0,3613.0,sandstone,50.0,cuttings
+NO 15/9-F-11 A,3610.0,3613.0,claystone,50.0,cuttings
+NO 15/9-F-11 A,3613.0,3616.0,claystone,10.0,cuttings
+NO 15/9-F-11 A,3613.0,3616.0,sandstone,85.0,cuttings
+NO 15/9-F-11 A,3613.0,3616.0,limestone,5.0,cuttings
+NO 15/9-F-11 A,3616.0,3619.0,sandstone,85.0,cuttings
+NO 15/9-F-11 A,3616.0,3619.0,claystone,10.0,cuttings
+NO 15/9-F-11 A,3616.0,3619.0,limestone,5.0,cuttings
+NO 15/9-F-11 A,3619.0,3622.0,sandstone,85.0,cuttings
+NO 15/9-F-11 A,3619.0,3622.0,limestone,5.0,cuttings
+NO 15/9-F-11 A,3619.0,3622.0,claystone,10.0,cuttings
+NO 15/9-F-11 A,3622.0,3625.0,siltstone,20.0,cuttings
+NO 15/9-F-11 A,3622.0,3625.0,sandstone,80.0,cuttings
+NO 15/9-F-11 A,3623.5,3624.9,siltstone,100.0,interpreted
+NO 15/9-F-11 A,3624.9,3652.0,sandstone,100.0,interpreted
+NO 15/9-F-11 A,3625.0,3628.0,claystone,10.0,cuttings
+NO 15/9-F-11 A,3625.0,3628.0,sandstone,90.0,cuttings
+NO 15/9-F-11 A,3628.0,3631.0,claystone,30.0,cuttings
+NO 15/9-F-11 A,3628.0,3631.0,sandstone,70.0,cuttings
+NO 15/9-F-11 A,3631.0,3634.0,sandstone,80.0,cuttings
+NO 15/9-F-11 A,3631.0,3634.0,claystone,20.0,cuttings
+NO 15/9-F-11 A,3634.0,3637.0,sandstone,80.0,cuttings
+NO 15/9-F-11 A,3634.0,3637.0,claystone,20.0,cuttings
+NO 15/9-F-11 A,3637.0,3640.0,sandstone,90.0,cuttings
+NO 15/9-F-11 A,3637.0,3640.0,claystone,10.0,cuttings
+NO 15/9-F-11 A,3640.0,3643.0,claystone,10.0,cuttings
+NO 15/9-F-11 A,3640.0,3643.0,sandstone,90.0,cuttings
+NO 15/9-F-11 A,3643.0,3646.0,claystone,10.0,cuttings
+NO 15/9-F-11 A,3643.0,3646.0,sandstone,90.0,cuttings
+NO 15/9-F-11 A,3646.0,3649.0,claystone,10.0,cuttings
+NO 15/9-F-11 A,3646.0,3649.0,sandstone,90.0,cuttings
+NO 15/9-F-11 A,3649.0,3652.0,sandstone,90.0,cuttings
+NO 15/9-F-11 A,3649.0,3652.0,claystone,10.0,cuttings
+NO 15/9-F-11 A,3652.0,3655.0,sandstone,95.0,cuttings
+NO 15/9-F-11 A,3652.0,3655.0,claystone,5.0,cuttings
+NO 15/9-F-11 A,3652.0,3662.0,sandstone,100.0,interpreted
+NO 15/9-F-11 A,3655.0,3658.0,claystone,10.0,cuttings
+NO 15/9-F-11 A,3655.0,3658.0,sandstone,90.0,cuttings
+NO 15/9-F-11 A,3658.0,3661.0,claystone,10.0,cuttings
+NO 15/9-F-11 A,3658.0,3661.0,sandstone,90.0,cuttings
+NO 15/9-F-11 A,3661.0,3664.0,coal,5.0,cuttings
+NO 15/9-F-11 A,3661.0,3664.0,sandstone,85.0,cuttings
+NO 15/9-F-11 A,3661.0,3664.0,claystone,10.0,cuttings
+NO 15/9-F-11 A,3662.0,3672.0,sandstone,100.0,interpreted
+NO 15/9-F-11 A,3664.0,3667.0,sandstone,90.0,cuttings
+NO 15/9-F-11 A,3664.0,3667.0,claystone,10.0,cuttings
+NO 15/9-F-11 A,3667.0,3670.0,sandstone,90.0,cuttings
+NO 15/9-F-11 A,3667.0,3670.0,claystone,10.0,cuttings
+NO 15/9-F-11 A,3670.0,3673.0,claystone,10.0,cuttings
+NO 15/9-F-11 A,3670.0,3673.0,sandstone,90.0,cuttings
+NO 15/9-F-11 A,3672.0,3682.0,sandstone,100.0,interpreted
+NO 15/9-F-11 A,3673.0,3676.0,claystone,10.0,cuttings
+NO 15/9-F-11 A,3673.0,3676.0,sandstone,90.0,cuttings
+NO 15/9-F-11 A,3676.0,3688.0,sandstone,90.0,cuttings
+NO 15/9-F-11 A,3676.0,3688.0,claystone,10.0,cuttings
+NO 15/9-F-11 A,3682.0,3692.0,sandstone,100.0,interpreted
+NO 15/9-F-11 A,3688.0,3697.0,sandstone,95.0,cuttings
+NO 15/9-F-11 A,3688.0,3697.0,claystone,5.0,cuttings
+NO 15/9-F-11 A,3692.0,3702.0,sandstone,100.0,interpreted
+NO 15/9-F-11 A,3697.0,3700.0,sandstone,95.0,cuttings
+NO 15/9-F-11 A,3697.0,3700.0,claystone,5.0,cuttings
+NO 15/9-F-11 A,3700.0,3703.0,sandstone,100.0,cuttings
+NO 15/9-F-11 A,3702.0,3712.0,sandstone,100.0,interpreted
+NO 15/9-F-11 A,3703.0,3706.0,sandstone,85.0,cuttings
+NO 15/9-F-11 A,3703.0,3706.0,claystone,10.0,cuttings
+NO 15/9-F-11 A,3703.0,3706.0,sandstone,90.0,cuttings
+NO 15/9-F-11 A,3706.0,3709.0,claystone,10.0,cuttings
+NO 15/9-F-11 A,3706.0,3709.0,sandstone,90.0,cuttings
+NO 15/9-F-11 A,3709.0,3712.0,sandstone,90.0,cuttings
+NO 15/9-F-11 A,3709.0,3712.0,sandstone,85.0,cuttings
+NO 15/9-F-11 A,3709.0,3712.0,claystone,10.0,cuttings
+NO 15/9-F-11 A,3712.0,3715.0,claystone,10.0,cuttings
+NO 15/9-F-11 A,3712.0,3715.0,sandstone,90.0,cuttings
+NO 15/9-F-11 A,3712.0,3715.0,sandstone,100.0,interpreted
+NO 15/9-F-11 A,3715.0,3724.0,claystone,20.0,cuttings
+NO 15/9-F-11 A,3715.0,3724.0,sandstone,80.0,cuttings
+NO 15/9-F-11 A,3715.0,3716.9,claystone,100.0,interpreted
+NO 15/9-F-11 A,3716.9,3722.0,sandstone,100.0,interpreted
+NO 15/9-F-11 A,3722.0,3732.0,sandstone,100.0,interpreted
+NO 15/9-F-11 A,3724.0,3727.0,sandstone,70.0,cuttings
+NO 15/9-F-11 A,3724.0,3727.0,claystone,30.0,cuttings
+NO 15/9-F-11 A,3727.0,3730.0,sandstone,80.0,cuttings
+NO 15/9-F-11 A,3727.0,3730.0,claystone,20.0,cuttings
+NO 15/9-F-11 A,3730.0,3736.0,claystone,20.0,cuttings
+NO 15/9-F-11 A,3730.0,3736.0,sandstone,80.0,cuttings
+NO 15/9-F-11 A,3732.0,3742.0,sandstone,100.0,interpreted
+NO 15/9-F-11 A,3736.0,3739.0,sandstone,80.0,cuttings
+NO 15/9-F-11 A,3736.0,3739.0,claystone,20.0,cuttings
+NO 15/9-F-11 A,3739.0,3742.0,sandstone,90.0,cuttings
+NO 15/9-F-11 A,3739.0,3742.0,claystone,10.0,cuttings
+NO 15/9-F-11 A,3742.0,3748.9,sandstone,100.0,interpreted
+NO 15/9-F-11 A,3742.0,3762.0,claystone,10.0,cuttings
+NO 15/9-F-11 A,3742.0,3762.0,sandstone,90.0,cuttings
+NO 15/9-F-11 A,3748.9,3750.1,claystone,100.0,interpreted
+NO 15/9-F-11 A,3750.1,3752.0,sandstone,100.0,interpreted
+NO 15/9-F-11 A,3752.0,3762.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,2580.0,2585.0,claystone,100.0,interpreted
+NO 15/9-F-11 B,2580.0,2585.0,sandstone,20.0,cuttings
+NO 15/9-F-11 B,2580.0,2585.0,claystone,100.0,cuttings
+NO 15/9-F-11 B,2585.0,2600.0,claystone,100.0,interpreted
+NO 15/9-F-11 B,2585.0,2595.0,claystone,100.0,cuttings
+NO 15/9-F-11 B,2595.0,2605.0,sandstone,20.0,cuttings
+NO 15/9-F-11 B,2595.0,2605.0,claystone,80.0,cuttings
+NO 15/9-F-11 B,2600.0,2610.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,2605.0,2615.0,claystone,80.0,cuttings
+NO 15/9-F-11 B,2605.0,2615.0,sandstone,20.0,cuttings
+NO 15/9-F-11 B,2610.0,2624.0,claystone,100.0,interpreted
+NO 15/9-F-11 B,2615.0,2625.0,claystone,80.0,cuttings
+NO 15/9-F-11 B,2615.0,2625.0,sandstone,20.0,cuttings
+NO 15/9-F-11 B,2624.0,2639.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,2625.0,2635.0,claystone,50.0,cuttings
+NO 15/9-F-11 B,2625.0,2635.0,sandstone,50.0,cuttings
+NO 15/9-F-11 B,2635.0,2645.0,sandstone,50.0,cuttings
+NO 15/9-F-11 B,2635.0,2645.0,claystone,50.0,cuttings
+NO 15/9-F-11 B,2639.0,2656.0,claystone,100.0,interpreted
+NO 15/9-F-11 B,2645.0,2655.0,sandstone,50.0,cuttings
+NO 15/9-F-11 B,2645.0,2655.0,claystone,50.0,cuttings
+NO 15/9-F-11 B,2655.0,2665.0,sandstone,50.0,cuttings
+NO 15/9-F-11 B,2655.0,2665.0,claystone,50.0,cuttings
+NO 15/9-F-11 B,2656.0,2670.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,2665.0,2675.0,claystone,40.0,cuttings
+NO 15/9-F-11 B,2665.0,2675.0,sandstone,60.0,cuttings
+NO 15/9-F-11 B,2670.0,2680.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,2675.0,2685.0,sandstone,70.0,cuttings
+NO 15/9-F-11 B,2675.0,2685.0,claystone,30.0,cuttings
+NO 15/9-F-11 B,2680.0,2684.0,claystone,100.0,interpreted
+NO 15/9-F-11 B,2684.0,2700.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,2685.0,2695.0,claystone,20.0,cuttings
+NO 15/9-F-11 B,2685.0,2695.0,sandstone,80.0,cuttings
+NO 15/9-F-11 B,2695.0,2705.0,claystone,20.0,cuttings
+NO 15/9-F-11 B,2695.0,2705.0,sandstone,80.0,cuttings
+NO 15/9-F-11 B,2700.0,2710.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,2705.0,2715.0,sandstone,90.0,cuttings
+NO 15/9-F-11 B,2705.0,2715.0,claystone,10.0,cuttings
+NO 15/9-F-11 B,2710.0,2720.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,2715.0,2725.0,sandstone,90.0,cuttings
+NO 15/9-F-11 B,2715.0,2725.0,claystone,10.0,cuttings
+NO 15/9-F-11 B,2720.0,2730.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,2725.0,2735.0,sandstone,90.0,cuttings
+NO 15/9-F-11 B,2725.0,2735.0,claystone,10.0,cuttings
+NO 15/9-F-11 B,2730.0,2736.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,2735.0,2745.0,claystone,10.0,cuttings
+NO 15/9-F-11 B,2735.0,2745.0,sandstone,90.0,cuttings
+NO 15/9-F-11 B,2736.0,2738.0,claystone,100.0,interpreted
+NO 15/9-F-11 B,2738.0,2756.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,2745.0,2755.0,sandstone,90.0,cuttings
+NO 15/9-F-11 B,2745.0,2755.0,claystone,10.0,cuttings
+NO 15/9-F-11 B,2755.0,2765.0,sandstone,90.0,cuttings
+NO 15/9-F-11 B,2755.0,2765.0,claystone,10.0,cuttings
+NO 15/9-F-11 B,2756.0,2763.0,claystone,100.0,interpreted
+NO 15/9-F-11 B,2763.0,2770.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,2765.0,2775.0,claystone,10.0,cuttings
+NO 15/9-F-11 B,2765.0,2775.0,sandstone,90.0,cuttings
+NO 15/9-F-11 B,2770.0,2781.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,2775.0,2785.0,claystone,10.0,cuttings
+NO 15/9-F-11 B,2775.0,2785.0,limestone,10.0,cuttings
+NO 15/9-F-11 B,2775.0,2785.0,sandstone,80.0,cuttings
+NO 15/9-F-11 B,2781.0,2787.5,claystone,100.0,interpreted
+NO 15/9-F-11 B,2785.0,2795.0,claystone,10.0,cuttings
+NO 15/9-F-11 B,2785.0,2795.0,sandstone,30.0,cuttings
+NO 15/9-F-11 B,2785.0,2795.0,limestone,60.0,cuttings
+NO 15/9-F-11 B,2787.5,2795.0,limestone,100.0,interpreted
+NO 15/9-F-11 B,2795.0,2810.0,limestone,100.0,interpreted
+NO 15/9-F-11 B,2795.0,2805.0,sandstone,10.0,cuttings
+NO 15/9-F-11 B,2795.0,2805.0,limestone,80.0,cuttings
+NO 15/9-F-11 B,2795.0,2805.0,claystone,10.0,cuttings
+NO 15/9-F-11 B,2805.0,2815.0,claystone,10.0,cuttings
+NO 15/9-F-11 B,2805.0,2815.0,limestone,90.0,cuttings
+NO 15/9-F-11 B,2810.0,2820.0,limestone,100.0,interpreted
+NO 15/9-F-11 B,2815.0,2825.0,limestone,90.0,cuttings
+NO 15/9-F-11 B,2815.0,2825.0,claystone,10.0,cuttings
+NO 15/9-F-11 B,2820.0,2830.0,limestone,100.0,interpreted
+NO 15/9-F-11 B,2825.0,2835.0,limestone,100.0,cuttings
+NO 15/9-F-11 B,2825.0,2835.0,claystone,10.0,cuttings
+NO 15/9-F-11 B,2830.0,2840.0,limestone,100.0,interpreted
+NO 15/9-F-11 B,2835.0,2845.0,limestone,100.0,cuttings
+NO 15/9-F-11 B,2840.0,2850.0,limestone,100.0,interpreted
+NO 15/9-F-11 B,2845.0,2855.0,limestone,100.0,cuttings
+NO 15/9-F-11 B,2850.0,2860.0,limestone,100.0,interpreted
+NO 15/9-F-11 B,2855.0,2865.0,limestone,100.0,cuttings
+NO 15/9-F-11 B,2860.0,2870.0,limestone,100.0,interpreted
+NO 15/9-F-11 B,2865.0,2875.0,limestone,100.0,cuttings
+NO 15/9-F-11 B,2870.0,2880.0,limestone,100.0,interpreted
+NO 15/9-F-11 B,2875.0,2885.0,limestone,100.0,cuttings
+NO 15/9-F-11 B,2880.0,2890.0,limestone,100.0,interpreted
+NO 15/9-F-11 B,2885.0,2895.0,limestone,100.0,cuttings
+NO 15/9-F-11 B,2890.0,2900.0,limestone,100.0,interpreted
+NO 15/9-F-11 B,2895.0,2905.0,limestone,100.0,cuttings
+NO 15/9-F-11 B,2900.0,2910.0,limestone,100.0,interpreted
+NO 15/9-F-11 B,2905.0,2915.0,limestone,100.0,cuttings
+NO 15/9-F-11 B,2910.0,2920.0,limestone,100.0,interpreted
+NO 15/9-F-11 B,2915.0,2925.0,limestone,100.0,cuttings
+NO 15/9-F-11 B,2920.0,2930.0,limestone,100.0,interpreted
+NO 15/9-F-11 B,2925.0,2935.0,limestone,100.0,cuttings
+NO 15/9-F-11 B,2930.0,2940.0,limestone,100.0,interpreted
+NO 15/9-F-11 B,2935.0,2945.0,limestone,100.0,cuttings
+NO 15/9-F-11 B,2940.0,2950.0,limestone,100.0,interpreted
+NO 15/9-F-11 B,2945.0,2955.0,limestone,100.0,cuttings
+NO 15/9-F-11 B,2950.0,2960.0,limestone,100.0,interpreted
+NO 15/9-F-11 B,2955.0,2965.0,limestone,100.0,cuttings
+NO 15/9-F-11 B,2960.0,2970.0,limestone,100.0,interpreted
+NO 15/9-F-11 B,2965.0,2975.0,limestone,100.0,cuttings
+NO 15/9-F-11 B,2970.0,2980.0,limestone,100.0,interpreted
+NO 15/9-F-11 B,2975.0,2985.0,limestone,100.0,cuttings
+NO 15/9-F-11 B,2980.0,2990.0,limestone,100.0,interpreted
+NO 15/9-F-11 B,2985.0,2995.0,limestone,100.0,cuttings
+NO 15/9-F-11 B,2990.0,3000.0,limestone,100.0,interpreted
+NO 15/9-F-11 B,2995.0,3005.0,limestone,100.0,cuttings
+NO 15/9-F-11 B,3000.0,3010.0,limestone,100.0,interpreted
+NO 15/9-F-11 B,3005.0,3015.0,limestone,100.0,cuttings
+NO 15/9-F-11 B,3010.0,3020.0,limestone,100.0,interpreted
+NO 15/9-F-11 B,3015.0,3025.0,limestone,100.0,cuttings
+NO 15/9-F-11 B,3020.0,3030.0,limestone,100.0,interpreted
+NO 15/9-F-11 B,3025.0,3035.0,limestone,100.0,cuttings
+NO 15/9-F-11 B,3030.0,3040.0,limestone,100.0,interpreted
+NO 15/9-F-11 B,3035.0,3045.0,limestone,100.0,cuttings
+NO 15/9-F-11 B,3040.0,3050.0,limestone,100.0,interpreted
+NO 15/9-F-11 B,3045.0,3055.0,limestone,100.0,cuttings
+NO 15/9-F-11 B,3050.0,3060.0,limestone,100.0,interpreted
+NO 15/9-F-11 B,3055.0,3065.0,limestone,100.0,cuttings
+NO 15/9-F-11 B,3060.0,3070.0,limestone,100.0,interpreted
+NO 15/9-F-11 B,3065.0,3075.0,limestone,100.0,cuttings
+NO 15/9-F-11 B,3070.0,3080.0,limestone,100.0,interpreted
+NO 15/9-F-11 B,3075.0,3085.0,limestone,100.0,cuttings
+NO 15/9-F-11 B,3080.0,3090.0,limestone,100.0,interpreted
+NO 15/9-F-11 B,3085.0,3095.0,limestone,100.0,cuttings
+NO 15/9-F-11 B,3090.0,3100.0,limestone,100.0,interpreted
+NO 15/9-F-11 B,3095.0,3105.0,limestone,100.0,cuttings
+NO 15/9-F-11 B,3100.0,3110.0,limestone,100.0,interpreted
+NO 15/9-F-11 B,3105.0,3115.0,limestone,100.0,cuttings
+NO 15/9-F-11 B,3110.0,3120.0,limestone,100.0,interpreted
+NO 15/9-F-11 B,3115.0,3125.0,limestone,100.0,cuttings
+NO 15/9-F-11 B,3120.0,3130.0,limestone,100.0,interpreted
+NO 15/9-F-11 B,3125.0,3135.0,limestone,100.0,cuttings
+NO 15/9-F-11 B,3130.0,3140.0,limestone,100.0,interpreted
+NO 15/9-F-11 B,3135.0,3145.0,limestone,100.0,cuttings
+NO 15/9-F-11 B,3140.0,3150.0,limestone,100.0,interpreted
+NO 15/9-F-11 B,3145.0,3155.0,limestone,100.0,cuttings
+NO 15/9-F-11 B,3150.0,3160.0,limestone,100.0,interpreted
+NO 15/9-F-11 B,3155.0,3165.0,limestone,100.0,cuttings
+NO 15/9-F-11 B,3160.0,3170.0,limestone,100.0,interpreted
+NO 15/9-F-11 B,3165.0,3175.0,limestone,100.0,cuttings
+NO 15/9-F-11 B,3170.0,3180.0,limestone,100.0,interpreted
+NO 15/9-F-11 B,3175.0,3185.0,limestone,100.0,cuttings
+NO 15/9-F-11 B,3180.0,3190.0,limestone,100.0,interpreted
+NO 15/9-F-11 B,3185.0,3197.0,limestone,100.0,cuttings
+NO 15/9-F-11 B,3190.0,3200.0,limestone,100.0,interpreted
+NO 15/9-F-11 B,3197.0,3200.0,limestone,100.0,cuttings
+NO 15/9-F-11 B,3200.0,3210.0,limestone,100.0,interpreted
+NO 15/9-F-11 B,3200.0,3210.0,limestone,100.0,cuttings
+NO 15/9-F-11 B,3210.0,3220.0,limestone,100.0,interpreted
+NO 15/9-F-11 B,3210.0,3220.0,limestone,100.0,cuttings
+NO 15/9-F-11 B,3220.0,3230.0,limestone,100.0,interpreted
+NO 15/9-F-11 B,3220.0,3230.0,limestone,100.0,cuttings
+NO 15/9-F-11 B,3230.0,3260.0,limestone,100.0,interpreted
+NO 15/9-F-11 B,3230.0,3260.0,limestone,100.0,cuttings
+NO 15/9-F-11 B,3260.0,3290.0,limestone,100.0,cuttings
+NO 15/9-F-11 B,3260.0,3275.0,limestone,100.0,interpreted
+NO 15/9-F-11 B,3275.0,3290.0,limestone,100.0,interpreted
+NO 15/9-F-11 B,3290.0,3299.0,limestone,100.0,interpreted
+NO 15/9-F-11 B,3290.0,3300.0,marl,10.0,cuttings
+NO 15/9-F-11 B,3290.0,3300.0,limestone,90.0,cuttings
+NO 15/9-F-11 B,3299.0,3306.0,marl,100.0,interpreted
+NO 15/9-F-11 B,3300.0,3330.0,limestone,60.0,cuttings
+NO 15/9-F-11 B,3300.0,3330.0,marl,40.0,cuttings
+NO 15/9-F-11 B,3306.0,3310.0,limestone,100.0,interpreted
+NO 15/9-F-11 B,3310.0,3331.0,marl,100.0,interpreted
+NO 15/9-F-11 B,3330.0,3340.0,limestone,40.0,cuttings
+NO 15/9-F-11 B,3330.0,3340.0,marl,60.0,cuttings
+NO 15/9-F-11 B,3331.0,3336.0,limestone,100.0,interpreted
+NO 15/9-F-11 B,3336.0,3350.0,marl,100.0,interpreted
+NO 15/9-F-11 B,3340.0,3350.0,limestone,60.0,cuttings
+NO 15/9-F-11 B,3340.0,3350.0,marl,40.0,cuttings
+NO 15/9-F-11 B,3350.0,3364.0,claystone,100.0,interpreted
+NO 15/9-F-11 B,3350.0,3360.0,marl,100.0,cuttings
+NO 15/9-F-11 B,3350.0,3360.0,claystone,0.0,cuttings
+NO 15/9-F-11 B,3360.0,3370.0,claystone,100.0,cuttings
+NO 15/9-F-11 B,3360.0,3370.0,claystone,90.0,cuttings
+NO 15/9-F-11 B,3364.0,3380.0,claystone,100.0,interpreted
+NO 15/9-F-11 B,3370.0,3380.0,claystone,100.0,cuttings
+NO 15/9-F-11 B,3370.0,3380.0,claystone,90.0,cuttings
+NO 15/9-F-11 B,3380.0,3393.0,claystone,100.0,interpreted
+NO 15/9-F-11 B,3380.0,3390.0,claystone,100.0,cuttings
+NO 15/9-F-11 B,3380.0,3390.0,claystone,90.0,cuttings
+NO 15/9-F-11 B,3390.0,3400.0,limestone,10.0,cuttings
+NO 15/9-F-11 B,3390.0,3400.0,claystone,90.0,cuttings
+NO 15/9-F-11 B,3393.0,3402.0,marl,100.0,interpreted
+NO 15/9-F-11 B,3400.0,3410.0,limestone,10.0,cuttings
+NO 15/9-F-11 B,3400.0,3410.0,claystone,90.0,cuttings
+NO 15/9-F-11 B,3402.0,3416.0,marl,100.0,interpreted
+NO 15/9-F-11 B,3410.0,3420.0,claystone,90.0,cuttings
+NO 15/9-F-11 B,3410.0,3420.0,limestone,10.0,cuttings
+NO 15/9-F-11 B,3416.0,3425.0,claystone,100.0,interpreted
+NO 15/9-F-11 B,3420.0,3430.0,claystone,90.0,cuttings
+NO 15/9-F-11 B,3420.0,3430.0,limestone,10.0,cuttings
+NO 15/9-F-11 B,3425.0,3433.0,claystone,100.0,interpreted
+NO 15/9-F-11 B,3430.0,3440.0,limestone,10.0,cuttings
+NO 15/9-F-11 B,3430.0,3440.0,claystone,90.0,cuttings
+NO 15/9-F-11 B,3433.0,3442.0,claystone,100.0,interpreted
+NO 15/9-F-11 B,3440.0,3450.0,claystone,90.0,cuttings
+NO 15/9-F-11 B,3440.0,3450.0,limestone,10.0,cuttings
+NO 15/9-F-11 B,3442.0,3452.0,claystone,100.0,interpreted
+NO 15/9-F-11 B,3450.0,3460.0,claystone,90.0,cuttings
+NO 15/9-F-11 B,3450.0,3460.0,limestone,10.0,cuttings
+NO 15/9-F-11 B,3452.0,3455.0,limestone,100.0,interpreted
+NO 15/9-F-11 B,3455.0,3458.0,claystone,100.0,interpreted
+NO 15/9-F-11 B,3458.0,3460.0,limestone,100.0,interpreted
+NO 15/9-F-11 B,3460.0,3468.0,claystone,100.0,interpreted
+NO 15/9-F-11 B,3460.0,3470.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,3468.0,3480.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,3470.0,3480.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,3480.0,3490.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,3480.0,3490.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,3490.0,3500.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,3490.0,3500.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,3500.0,3510.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,3500.0,3510.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,3510.0,3520.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,3510.0,3520.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,3520.0,3530.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,3520.0,3530.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,3530.0,3540.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,3530.0,3540.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,3540.0,3550.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,3540.0,3550.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,3550.0,3560.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,3550.0,3560.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,3560.0,3570.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,3560.0,3570.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,3570.0,3580.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,3570.0,3580.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,3580.0,3590.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,3580.0,3590.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,3590.0,3600.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,3590.0,3600.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,3600.0,3610.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,3600.0,3610.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,3610.0,3620.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,3610.0,3620.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,3620.0,3630.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,3620.0,3630.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,3630.0,3640.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,3630.0,3640.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,3640.0,3650.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,3640.0,3650.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,3650.0,3660.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,3650.0,3660.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,3660.0,3670.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,3660.0,3670.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,3670.0,3680.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,3670.0,3680.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,3680.0,3690.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,3680.0,3690.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,3690.0,3700.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,3690.0,3700.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,3700.0,3710.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,3700.0,3710.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,3710.0,3720.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,3710.0,3720.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,3720.0,3730.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,3720.0,3730.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,3730.0,3740.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,3730.0,3740.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,3740.0,3750.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,3740.0,3750.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,3750.0,3760.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,3750.0,3760.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,3760.0,3770.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,3760.0,3770.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,3770.0,3780.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,3770.0,3780.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,3780.0,3790.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,3780.0,3790.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,3790.0,3800.0,sandstone,90.0,cuttings
+NO 15/9-F-11 B,3790.0,3800.0,siltstone,10.0,cuttings
+NO 15/9-F-11 B,3790.0,3800.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,3800.0,3810.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,3800.0,3810.0,sandstone,80.0,cuttings
+NO 15/9-F-11 B,3800.0,3810.0,siltstone,20.0,cuttings
+NO 15/9-F-11 B,3810.0,3820.0,siltstone,30.0,cuttings
+NO 15/9-F-11 B,3810.0,3820.0,sandstone,70.0,cuttings
+NO 15/9-F-11 B,3810.0,3820.0,siltstone,100.0,interpreted
+NO 15/9-F-11 B,3820.0,3830.0,siltstone,100.0,interpreted
+NO 15/9-F-11 B,3820.0,3830.0,siltstone,30.0,cuttings
+NO 15/9-F-11 B,3820.0,3830.0,sandstone,70.0,cuttings
+NO 15/9-F-11 B,3830.0,3840.0,siltstone,100.0,interpreted
+NO 15/9-F-11 B,3830.0,3840.0,siltstone,30.0,cuttings
+NO 15/9-F-11 B,3830.0,3840.0,sandstone,70.0,cuttings
+NO 15/9-F-11 B,3840.0,3850.0,sandstone,60.0,cuttings
+NO 15/9-F-11 B,3840.0,3850.0,siltstone,40.0,cuttings
+NO 15/9-F-11 B,3840.0,3850.0,siltstone,100.0,interpreted
+NO 15/9-F-11 B,3850.0,3860.0,siltstone,100.0,interpreted
+NO 15/9-F-11 B,3850.0,3860.0,siltstone,30.0,cuttings
+NO 15/9-F-11 B,3850.0,3860.0,sandstone,70.0,cuttings
+NO 15/9-F-11 B,3860.0,3870.0,siltstone,40.0,cuttings
+NO 15/9-F-11 B,3860.0,3870.0,sandstone,60.0,cuttings
+NO 15/9-F-11 B,3860.0,3870.0,siltstone,100.0,interpreted
+NO 15/9-F-11 B,3870.0,3880.0,siltstone,70.0,cuttings
+NO 15/9-F-11 B,3870.0,3880.0,sandstone,30.0,cuttings
+NO 15/9-F-11 B,3870.0,3880.0,siltstone,100.0,interpreted
+NO 15/9-F-11 B,3880.0,3893.0,siltstone,100.0,interpreted
+NO 15/9-F-11 B,3880.0,3890.0,sandstone,30.0,cuttings
+NO 15/9-F-11 B,3880.0,3890.0,siltstone,70.0,cuttings
+NO 15/9-F-11 B,3890.0,3900.0,sandstone,80.0,cuttings
+NO 15/9-F-11 B,3890.0,3900.0,siltstone,20.0,cuttings
+NO 15/9-F-11 B,3893.0,3900.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,3900.0,3910.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,3900.0,3920.0,siltstone,20.0,cuttings
+NO 15/9-F-11 B,3900.0,3920.0,sandstone,80.0,cuttings
+NO 15/9-F-11 B,3910.0,3920.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,3920.0,3930.0,sandstone,70.0,cuttings
+NO 15/9-F-11 B,3920.0,3930.0,siltstone,30.0,cuttings
+NO 15/9-F-11 B,3920.0,3934.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,3930.0,3940.0,sandstone,40.0,cuttings
+NO 15/9-F-11 B,3930.0,3940.0,siltstone,60.0,cuttings
+NO 15/9-F-11 B,3934.0,3951.0,siltstone,100.0,interpreted
+NO 15/9-F-11 B,3940.0,3950.0,sandstone,30.0,cuttings
+NO 15/9-F-11 B,3940.0,3950.0,siltstone,70.0,cuttings
+NO 15/9-F-11 B,3950.0,3960.0,sandstone,70.0,cuttings
+NO 15/9-F-11 B,3950.0,3960.0,siltstone,30.0,cuttings
+NO 15/9-F-11 B,3951.0,3960.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,3960.0,3970.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,3960.0,3970.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,3970.0,3980.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,3970.0,3980.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,3980.0,3990.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,3980.0,3990.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,3990.0,4000.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,3990.0,4000.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,4000.0,4010.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4000.0,4010.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,4010.0,4020.0,siltstone,10.0,cuttings
+NO 15/9-F-11 B,4010.0,4020.0,sandstone,90.0,cuttings
+NO 15/9-F-11 B,4010.0,4020.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4020.0,4030.0,siltstone,10.0,cuttings
+NO 15/9-F-11 B,4020.0,4030.0,sandstone,90.0,cuttings
+NO 15/9-F-11 B,4020.0,4030.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4030.0,4040.0,siltstone,10.0,cuttings
+NO 15/9-F-11 B,4030.0,4040.0,sandstone,90.0,cuttings
+NO 15/9-F-11 B,4030.0,4040.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4040.0,4050.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4040.0,4050.0,sandstone,80.0,cuttings
+NO 15/9-F-11 B,4040.0,4050.0,siltstone,20.0,cuttings
+NO 15/9-F-11 B,4050.0,4060.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4050.0,4060.0,siltstone,20.0,cuttings
+NO 15/9-F-11 B,4050.0,4060.0,sandstone,80.0,cuttings
+NO 15/9-F-11 B,4060.0,4070.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4060.0,4070.0,sandstone,90.0,cuttings
+NO 15/9-F-11 B,4060.0,4070.0,siltstone,10.0,cuttings
+NO 15/9-F-11 B,4070.0,4080.0,siltstone,10.0,cuttings
+NO 15/9-F-11 B,4070.0,4080.0,sandstone,90.0,cuttings
+NO 15/9-F-11 B,4070.0,4077.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4077.0,4088.0,siltstone,100.0,interpreted
+NO 15/9-F-11 B,4080.0,4090.0,siltstone,20.0,cuttings
+NO 15/9-F-11 B,4080.0,4090.0,sandstone,80.0,cuttings
+NO 15/9-F-11 B,4088.0,4094.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4090.0,4100.0,sandstone,80.0,cuttings
+NO 15/9-F-11 B,4090.0,4100.0,siltstone,20.0,cuttings
+NO 15/9-F-11 B,4094.0,4110.0,siltstone,100.0,interpreted
+NO 15/9-F-11 B,4100.0,4110.0,siltstone,20.0,cuttings
+NO 15/9-F-11 B,4100.0,4110.0,sandstone,80.0,cuttings
+NO 15/9-F-11 B,4110.0,4120.0,siltstone,10.0,cuttings
+NO 15/9-F-11 B,4110.0,4120.0,sandstone,90.0,cuttings
+NO 15/9-F-11 B,4110.0,4120.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4120.0,4130.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,4120.0,4130.0,sandstone,90.0,cuttings
+NO 15/9-F-11 B,4120.0,4130.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4130.0,4140.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,4130.0,4140.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4140.0,4150.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4140.0,4150.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,4150.0,4160.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4150.0,4160.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,4160.0,4170.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4160.0,4170.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,4170.0,4180.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,4170.0,4180.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4180.0,4190.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,4180.0,4190.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4190.0,4200.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,4190.0,4200.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4200.0,4210.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4200.0,4210.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,4210.0,4220.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,4210.0,4220.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4220.0,4230.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,4220.0,4230.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4230.0,4240.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,4230.0,4240.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4240.0,4250.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4240.0,4250.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,4250.0,4260.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4250.0,4260.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,4260.0,4270.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4260.0,4270.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,4270.0,4281.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4270.0,4280.0,sandstone,100.0,cuttings
+NO 15/9-F-11 B,4280.0,4290.0,sandstone,80.0,cuttings
+NO 15/9-F-11 B,4280.0,4290.0,siltstone,20.0,cuttings
+NO 15/9-F-11 B,4281.0,4287.0,siltstone,100.0,interpreted
+NO 15/9-F-11 B,4287.0,4295.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4290.0,4300.0,sandstone,80.0,cuttings
+NO 15/9-F-11 B,4290.0,4300.0,siltstone,20.0,cuttings
+NO 15/9-F-11 B,4295.0,4300.0,siltstone,100.0,interpreted
+NO 15/9-F-11 B,4300.0,4310.0,siltstone,10.0,cuttings
+NO 15/9-F-11 B,4300.0,4310.0,sandstone,90.0,cuttings
+NO 15/9-F-11 B,4300.0,4310.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4310.0,4320.0,siltstone,10.0,cuttings
+NO 15/9-F-11 B,4310.0,4320.0,sandstone,90.0,cuttings
+NO 15/9-F-11 B,4310.0,4318.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4318.0,4333.0,siltstone,100.0,interpreted
+NO 15/9-F-11 B,4320.0,4330.0,sandstone,50.0,cuttings
+NO 15/9-F-11 B,4320.0,4330.0,siltstone,50.0,cuttings
+NO 15/9-F-11 B,4330.0,4340.0,sandstone,50.0,cuttings
+NO 15/9-F-11 B,4330.0,4340.0,siltstone,50.0,cuttings
+NO 15/9-F-11 B,4333.0,4342.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4340.0,4350.0,sandstone,50.0,cuttings
+NO 15/9-F-11 B,4340.0,4350.0,siltstone,50.0,cuttings
+NO 15/9-F-11 B,4342.0,4344.0,siltstone,100.0,interpreted
+NO 15/9-F-11 B,4344.0,4352.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4350.0,4360.0,sandstone,80.0,cuttings
+NO 15/9-F-11 B,4350.0,4360.0,siltstone,20.0,cuttings
+NO 15/9-F-11 B,4352.0,4360.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4360.0,4374.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4360.0,4370.0,sandstone,80.0,cuttings
+NO 15/9-F-11 B,4360.0,4370.0,siltstone,20.0,cuttings
+NO 15/9-F-11 B,4370.0,4380.0,siltstone,50.0,cuttings
+NO 15/9-F-11 B,4370.0,4380.0,sandstone,50.0,cuttings
+NO 15/9-F-11 B,4374.0,4384.0,siltstone,100.0,interpreted
+NO 15/9-F-11 B,4380.0,4390.0,siltstone,50.0,cuttings
+NO 15/9-F-11 B,4380.0,4390.0,sandstone,50.0,cuttings
+NO 15/9-F-11 B,4384.0,4390.0,siltstone,100.0,interpreted
+NO 15/9-F-11 B,4390.0,4400.0,siltstone,100.0,interpreted
+NO 15/9-F-11 B,4390.0,4400.0,siltstone,90.0,cuttings
+NO 15/9-F-11 B,4390.0,4400.0,sandstone,10.0,cuttings
+NO 15/9-F-11 B,4400.0,4410.0,siltstone,100.0,interpreted
+NO 15/9-F-11 B,4400.0,4410.0,sandstone,10.0,cuttings
+NO 15/9-F-11 B,4400.0,4410.0,siltstone,90.0,cuttings
+NO 15/9-F-11 B,4410.0,4420.0,siltstone,100.0,interpreted
+NO 15/9-F-11 B,4410.0,4420.0,sandstone,20.0,cuttings
+NO 15/9-F-11 B,4410.0,4420.0,siltstone,80.0,cuttings
+NO 15/9-F-11 B,4420.0,4430.0,siltstone,100.0,interpreted
+NO 15/9-F-11 B,4420.0,4430.0,siltstone,70.0,cuttings
+NO 15/9-F-11 B,4420.0,4430.0,sandstone,30.0,cuttings
+NO 15/9-F-11 B,4430.0,4440.0,siltstone,100.0,interpreted
+NO 15/9-F-11 B,4430.0,4440.0,siltstone,90.0,cuttings
+NO 15/9-F-11 B,4430.0,4440.0,sandstone,10.0,cuttings
+NO 15/9-F-11 B,4440.0,4450.0,siltstone,60.0,cuttings
+NO 15/9-F-11 B,4440.0,4450.0,sandstone,40.0,cuttings
+NO 15/9-F-11 B,4440.0,4450.0,siltstone,100.0,interpreted
+NO 15/9-F-11 B,4450.0,4460.0,siltstone,60.0,cuttings
+NO 15/9-F-11 B,4450.0,4460.0,sandstone,40.0,cuttings
+NO 15/9-F-11 B,4450.0,4468.0,siltstone,100.0,interpreted
+NO 15/9-F-11 B,4460.0,4470.0,sandstone,40.0,cuttings
+NO 15/9-F-11 B,4460.0,4470.0,siltstone,60.0,cuttings
+NO 15/9-F-11 B,4468.0,4476.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4470.0,4480.0,siltstone,50.0,cuttings
+NO 15/9-F-11 B,4470.0,4480.0,sandstone,50.0,cuttings
+NO 15/9-F-11 B,4476.0,4484.0,siltstone,100.0,interpreted
+NO 15/9-F-11 B,4480.0,4490.0,sandstone,50.0,cuttings
+NO 15/9-F-11 B,4480.0,4490.0,siltstone,50.0,cuttings
+NO 15/9-F-11 B,4484.0,4490.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4490.0,4500.0,siltstone,40.0,cuttings
+NO 15/9-F-11 B,4490.0,4500.0,sandstone,60.0,cuttings
+NO 15/9-F-11 B,4490.0,4500.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4500.0,4510.0,siltstone,40.0,cuttings
+NO 15/9-F-11 B,4500.0,4510.0,sandstone,60.0,cuttings
+NO 15/9-F-11 B,4500.0,4510.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4510.0,4520.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4510.0,4520.0,sandstone,60.0,cuttings
+NO 15/9-F-11 B,4510.0,4520.0,siltstone,40.0,cuttings
+NO 15/9-F-11 B,4520.0,4530.0,siltstone,40.0,cuttings
+NO 15/9-F-11 B,4520.0,4530.0,sandstone,60.0,cuttings
+NO 15/9-F-11 B,4520.0,4533.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4530.0,4540.0,siltstone,50.0,cuttings
+NO 15/9-F-11 B,4530.0,4540.0,sandstone,50.0,cuttings
+NO 15/9-F-11 B,4533.0,4535.0,siltstone,100.0,interpreted
+NO 15/9-F-11 B,4535.0,4546.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4540.0,4550.0,siltstone,40.0,cuttings
+NO 15/9-F-11 B,4540.0,4550.0,sandstone,60.0,cuttings
+NO 15/9-F-11 B,4546.0,4554.0,siltstone,100.0,interpreted
+NO 15/9-F-11 B,4550.0,4560.0,siltstone,40.0,cuttings
+NO 15/9-F-11 B,4550.0,4560.0,sandstone,60.0,cuttings
+NO 15/9-F-11 B,4554.0,4564.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4560.0,4570.0,siltstone,50.0,cuttings
+NO 15/9-F-11 B,4560.0,4570.0,sandstone,50.0,cuttings
+NO 15/9-F-11 B,4564.0,4574.0,siltstone,100.0,interpreted
+NO 15/9-F-11 B,4570.0,4580.0,sandstone,60.0,cuttings
+NO 15/9-F-11 B,4570.0,4580.0,siltstone,40.0,cuttings
+NO 15/9-F-11 B,4574.0,4600.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4580.0,4590.0,siltstone,30.0,cuttings
+NO 15/9-F-11 B,4580.0,4590.0,sandstone,70.0,cuttings
+NO 15/9-F-11 B,4590.0,4600.0,sandstone,80.0,cuttings
+NO 15/9-F-11 B,4590.0,4600.0,siltstone,20.0,cuttings
+NO 15/9-F-11 B,4600.0,4610.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4600.0,4610.0,siltstone,30.0,cuttings
+NO 15/9-F-11 B,4600.0,4610.0,sandstone,70.0,cuttings
+NO 15/9-F-11 B,4610.0,4620.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4610.0,4620.0,sandstone,70.0,cuttings
+NO 15/9-F-11 B,4610.0,4620.0,siltstone,30.0,cuttings
+NO 15/9-F-11 B,4620.0,4630.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4620.0,4630.0,sandstone,70.0,cuttings
+NO 15/9-F-11 B,4620.0,4630.0,siltstone,30.0,cuttings
+NO 15/9-F-11 B,4630.0,4640.0,siltstone,30.0,cuttings
+NO 15/9-F-11 B,4630.0,4640.0,sandstone,70.0,cuttings
+NO 15/9-F-11 B,4630.0,4640.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4640.0,4650.0,sandstone,70.0,cuttings
+NO 15/9-F-11 B,4640.0,4650.0,siltstone,30.0,cuttings
+NO 15/9-F-11 B,4640.0,4650.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4650.0,4660.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4650.0,4660.0,siltstone,30.0,cuttings
+NO 15/9-F-11 B,4650.0,4660.0,sandstone,70.0,cuttings
+NO 15/9-F-11 B,4660.0,4670.0,siltstone,20.0,cuttings
+NO 15/9-F-11 B,4660.0,4670.0,sandstone,80.0,cuttings
+NO 15/9-F-11 B,4660.0,4670.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4670.0,4683.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4670.0,4680.0,sandstone,60.0,cuttings
+NO 15/9-F-11 B,4670.0,4680.0,siltstone,40.0,cuttings
+NO 15/9-F-11 B,4680.0,4690.0,sandstone,40.0,cuttings
+NO 15/9-F-11 B,4680.0,4690.0,siltstone,60.0,cuttings
+NO 15/9-F-11 B,4683.0,4685.0,siltstone,100.0,interpreted
+NO 15/9-F-11 B,4685.0,4688.0,siltstone,100.0,interpreted
+NO 15/9-F-11 B,4688.0,4700.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4690.0,4700.0,sandstone,30.0,cuttings
+NO 15/9-F-11 B,4690.0,4700.0,siltstone,70.0,cuttings
+NO 15/9-F-11 B,4700.0,4710.0,siltstone,50.0,cuttings
+NO 15/9-F-11 B,4700.0,4710.0,sandstone,50.0,cuttings
+NO 15/9-F-11 B,4700.0,4715.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4710.0,4720.0,siltstone,20.0,cuttings
+NO 15/9-F-11 B,4710.0,4720.0,sandstone,80.0,cuttings
+NO 15/9-F-11 B,4715.0,4716.0,coal,100.0,interpreted
+NO 15/9-F-11 B,4716.0,4720.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4720.0,4730.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4720.0,4730.0,siltstone,80.0,cuttings
+NO 15/9-F-11 B,4720.0,4730.0,sandstone,20.0,cuttings
+NO 15/9-F-11 B,4730.0,4740.0,siltstone,10.0,cuttings
+NO 15/9-F-11 B,4730.0,4740.0,sandstone,90.0,cuttings
+NO 15/9-F-11 B,4730.0,4740.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4740.0,4750.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4740.0,4750.0,sandstone,90.0,cuttings
+NO 15/9-F-11 B,4740.0,4750.0,siltstone,10.0,cuttings
+NO 15/9-F-11 B,4750.0,4760.0,sandstone,80.0,cuttings
+NO 15/9-F-11 B,4750.0,4760.0,siltstone,20.0,cuttings
+NO 15/9-F-11 B,4750.0,4753.0,sandstone,100.0,interpreted
+NO 15/9-F-11 B,4753.0,4771.0,siltstone,100.0,interpreted
+NO 15/9-F-11 B,4760.0,4771.0,siltstone,60.0,cuttings
+NO 15/9-F-11 B,4760.0,4771.0,sandstone,40.0,cuttings
+NO 15/9-F-11 T2,1365.0,1369.9,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1368.0,1370.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,1369.9,1380.2,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1370.0,1380.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,1380.0,1390.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,1380.2,1390.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1390.0,1400.1,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1390.0,1400.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,1400.0,1410.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,1400.1,1410.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1410.0,1420.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,1410.0,1420.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1420.0,1430.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,1420.0,1430.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1430.0,1440.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,1430.0,1440.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1440.0,1450.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1440.0,1450.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,1450.0,1460.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1450.0,1460.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,1460.0,1470.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,1460.0,1470.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1470.0,1500.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1470.0,1480.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,1480.0,1490.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,1480.0,1490.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1490.0,1500.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1490.0,1500.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,1500.0,1510.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1500.0,1510.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,1510.0,1520.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1510.0,1520.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,1520.0,1530.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,1520.0,1530.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1530.0,1540.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,1530.0,1540.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1540.0,1550.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,1540.0,1550.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1550.0,1560.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1550.0,1560.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,1560.0,1570.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,1560.0,1570.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1570.0,1580.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,1570.0,1580.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1580.0,1590.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1580.0,1590.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,1590.0,1600.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1590.0,1600.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,1600.0,1610.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,1600.0,1610.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1610.0,1620.0,claystone,80.0,cuttings
+NO 15/9-F-11 T2,1610.0,1620.0,dolomite,20.0,cuttings
+NO 15/9-F-11 T2,1610.0,1619.4,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1619.4,1620.8,dolomite,100.0,interpreted
+NO 15/9-F-11 T2,1620.0,1630.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,1620.8,1640.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1630.0,1640.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,1640.0,1661.8,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1640.0,1660.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,1660.0,1670.0,limestone,15.0,cuttings
+NO 15/9-F-11 T2,1660.0,1670.0,claystone,85.0,cuttings
+NO 15/9-F-11 T2,1661.8,1663.1,limestone,100.0,interpreted
+NO 15/9-F-11 T2,1663.1,1670.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1670.0,1679.9,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1670.0,1680.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,1670.0,1680.0,claystone,85.0,cuttings
+NO 15/9-F-11 T2,1679.9,1690.2,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1680.0,1690.0,claystone,95.0,cuttings
+NO 15/9-F-11 T2,1680.0,1690.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,1690.0,1700.0,claystone,95.0,cuttings
+NO 15/9-F-11 T2,1690.0,1700.0,limestone,5.0,cuttings
+NO 15/9-F-11 T2,1690.2,1698.1,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1698.1,1699.6,limestone,100.0,interpreted
+NO 15/9-F-11 T2,1699.6,1709.9,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1700.0,1710.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,1750.0,1760.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1750.0,1760.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,1760.0,1770.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,1760.0,1770.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1770.0,1780.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1770.0,1780.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,1780.0,1790.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,1780.0,1790.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1790.0,1800.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1790.0,1800.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,1800.0,1810.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,1800.0,1810.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1810.0,1811.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,1810.0,1820.0,claystone,80.0,cuttings
+NO 15/9-F-11 T2,1810.0,1820.0,limestone,20.0,cuttings
+NO 15/9-F-11 T2,1811.0,1820.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1820.0,1830.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1820.0,1830.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,1830.0,1840.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,1830.0,1840.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1840.0,1850.0,claystone,80.0,cuttings
+NO 15/9-F-11 T2,1840.0,1850.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,1840.0,1850.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1850.0,1860.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1850.0,1860.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,1860.0,1870.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1860.0,1870.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,1870.0,1880.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,1870.0,1880.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1880.0,1890.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,1880.0,1890.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1890.0,1900.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,1890.0,1900.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1900.0,1910.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1900.0,1910.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,1910.0,1920.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,1910.0,1920.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1920.0,1930.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,1920.0,1925.9,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1925.9,1927.1,limestone,100.0,interpreted
+NO 15/9-F-11 T2,1927.1,1930.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1930.0,1930.8,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1930.0,1940.0,limestone,20.0,cuttings
+NO 15/9-F-11 T2,1930.0,1940.0,claystone,80.0,cuttings
+NO 15/9-F-11 T2,1930.8,1932.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,1932.0,1937.9,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1937.9,1939.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,1939.0,1941.7,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1940.0,1950.0,claystone,95.0,cuttings
+NO 15/9-F-11 T2,1940.0,1950.0,limestone,5.0,cuttings
+NO 15/9-F-11 T2,1941.7,1942.2,limestone,100.0,interpreted
+NO 15/9-F-11 T2,1942.2,1953.3,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1950.0,1960.0,limestone,5.0,cuttings
+NO 15/9-F-11 T2,1950.0,1960.0,claystone,95.0,cuttings
+NO 15/9-F-11 T2,1953.3,1953.8,limestone,100.0,interpreted
+NO 15/9-F-11 T2,1953.8,1959.9,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1959.9,1960.3,limestone,100.0,interpreted
+NO 15/9-F-11 T2,1960.0,1970.0,claystone,90.0,cuttings
+NO 15/9-F-11 T2,1960.0,1970.0,limestone,10.0,cuttings
+NO 15/9-F-11 T2,1960.3,1970.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1970.0,1979.7,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1970.0,1980.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,1979.7,1980.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1980.0,1985.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,1980.0,1983.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1983.0,1986.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,1985.0,1987.0,claystone,95.0,cuttings
+NO 15/9-F-11 T2,1985.0,1987.0,limestone,5.0,cuttings
+NO 15/9-F-11 T2,1986.0,2000.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,1987.0,2000.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,2000.0,2010.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2000.0,2010.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,2010.0,2020.0,limestone,5.0,cuttings
+NO 15/9-F-11 T2,2010.0,2020.0,claystone,95.0,cuttings
+NO 15/9-F-11 T2,2010.0,2012.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,2012.0,2020.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2020.0,2030.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2020.0,2030.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,2030.0,2040.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2030.0,2040.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,2030.0,2040.0,claystone,95.0,cuttings
+NO 15/9-F-11 T2,2040.0,2050.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,2040.0,2050.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2050.0,2060.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2050.0,2060.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,2060.0,2070.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2060.0,2070.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,2070.0,2080.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2070.0,2080.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,2080.0,2090.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2080.0,2090.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,2090.0,2098.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,2090.0,2098.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2098.0,2100.0,claystone,95.0,cuttings
+NO 15/9-F-11 T2,2098.0,2100.0,limestone,5.0,cuttings
+NO 15/9-F-11 T2,2098.0,2100.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,2100.0,2110.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2100.0,2110.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,2110.0,2120.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2110.0,2120.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,2120.0,2130.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2120.0,2130.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,2130.0,2140.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,2130.0,2140.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2140.0,2150.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2140.0,2150.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,2150.0,2160.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2150.0,2160.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,2160.0,2161.9,limestone,100.0,interpreted
+NO 15/9-F-11 T2,2160.0,2170.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,2161.9,2170.1,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2170.0,2180.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,2170.1,2180.3,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2180.0,2190.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,2180.3,2190.4,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2190.0,2200.0,claystone,70.0,cuttings
+NO 15/9-F-11 T2,2190.0,2200.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,2190.4,2200.1,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2200.0,2210.0,limestone,30.0,cuttings
+NO 15/9-F-11 T2,2200.0,2210.0,claystone,70.0,cuttings
+NO 15/9-F-11 T2,2200.1,2207.8,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2207.8,2209.7,limestone,100.0,interpreted
+NO 15/9-F-11 T2,2209.7,2212.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2210.0,2220.0,claystone,95.0,cuttings
+NO 15/9-F-11 T2,2210.0,2220.0,limestone,5.0,cuttings
+NO 15/9-F-11 T2,2212.0,2213.2,limestone,100.0,interpreted
+NO 15/9-F-11 T2,2213.2,2215.2,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2215.2,2216.4,limestone,100.0,interpreted
+NO 15/9-F-11 T2,2216.4,2220.9,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2220.0,2230.0,sandstone,100.0,cuttings
+NO 15/9-F-11 T2,2220.9,2230.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,2230.0,2240.0,sandstone,100.0,cuttings
+NO 15/9-F-11 T2,2230.0,2240.1,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,2240.0,2250.0,sandstone,100.0,cuttings
+NO 15/9-F-11 T2,2240.1,2249.7,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,2249.7,2259.8,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,2250.0,2260.0,sandstone,100.0,cuttings
+NO 15/9-F-11 T2,2259.8,2269.9,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,2260.0,2270.0,sandstone,100.0,cuttings
+NO 15/9-F-11 T2,2269.9,2282.1,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,2270.0,2280.0,sandstone,100.0,cuttings
+NO 15/9-F-11 T2,2270.0,2280.0,sandstone,50.0,cuttings
+NO 15/9-F-11 T2,2280.0,2290.0,sandstone,50.0,cuttings
+NO 15/9-F-11 T2,2280.0,2290.0,claystone,50.0,cuttings
+NO 15/9-F-11 T2,2282.1,2290.2,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2290.0,2300.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,2290.2,2299.9,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2299.9,2310.3,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2300.0,2310.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,2310.0,2320.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,2310.3,2319.9,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2319.9,2328.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2320.0,2330.0,claystone,90.0,cuttings
+NO 15/9-F-11 T2,2320.0,2330.0,limestone,10.0,cuttings
+NO 15/9-F-11 T2,2328.0,2328.5,limestone,100.0,interpreted
+NO 15/9-F-11 T2,2328.5,2340.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2330.0,2340.0,limestone,10.0,cuttings
+NO 15/9-F-11 T2,2330.0,2340.0,claystone,90.0,cuttings
+NO 15/9-F-11 T2,2340.0,2350.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,2340.0,2350.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2350.0,2360.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2350.0,2360.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,2360.0,2370.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2360.0,2370.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,2370.0,2380.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,2370.0,2380.0,claystone,90.0,cuttings
+NO 15/9-F-11 T2,2370.0,2380.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2380.0,2390.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,2380.0,2390.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2390.0,2400.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,2390.0,2400.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2400.0,2410.0,claystone,70.0,cuttings
+NO 15/9-F-11 T2,2400.0,2410.0,tuff,30.0,cuttings
+NO 15/9-F-11 T2,2400.0,2408.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2408.0,2409.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2409.0,2418.4,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2410.0,2420.0,tuff,30.0,cuttings
+NO 15/9-F-11 T2,2410.0,2420.0,claystone,70.0,cuttings
+NO 15/9-F-11 T2,2418.4,2419.5,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2419.5,2420.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2420.0,2430.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2420.0,2430.0,limestone,20.0,cuttings
+NO 15/9-F-11 T2,2420.0,2430.0,tuff,10.0,cuttings
+NO 15/9-F-11 T2,2420.0,2430.0,claystone,70.0,cuttings
+NO 15/9-F-11 T2,2430.0,2430.7,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2430.0,2440.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,2430.7,2432.1,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2432.1,2440.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2440.0,2450.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,2440.0,2450.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2450.0,2460.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2450.0,2460.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,2460.0,2470.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,2460.0,2470.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2470.0,2480.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2470.0,2480.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,2480.0,2490.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,2480.0,2490.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2490.0,2500.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,2490.0,2500.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2500.0,2510.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,2500.0,2510.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2510.0,2520.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,2510.0,2520.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2520.0,2530.0,claystone,90.0,cuttings
+NO 15/9-F-11 T2,2520.0,2530.0,limestone,10.0,cuttings
+NO 15/9-F-11 T2,2520.0,2529.8,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2529.5,2530.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,2529.8,2530.3,limestone,100.0,interpreted
+NO 15/9-F-11 T2,2530.0,2540.0,claystone,90.0,cuttings
+NO 15/9-F-11 T2,2530.0,2540.0,limestone,10.0,cuttings
+NO 15/9-F-11 T2,2530.0,2540.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2530.3,2530.3,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2530.3,2538.1,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2530.3,2530.8,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2538.1,2538.6,limestone,100.0,interpreted
+NO 15/9-F-11 T2,2538.6,2540.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2538.8,2539.3,limestone,100.0,interpreted
+NO 15/9-F-11 T2,2539.5,2540.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,2540.0,2540.5,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2540.0,2550.0,claystone,80.0,cuttings
+NO 15/9-F-11 T2,2540.0,2550.0,limestone,20.0,cuttings
+NO 15/9-F-11 T2,2540.0,2540.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2540.5,2548.4,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2548.4,2549.5,limestone,100.0,interpreted
+NO 15/9-F-11 T2,2549.5,2550.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2550.0,2560.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2550.0,2560.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,2560.0,2569.9,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2560.0,2570.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,2569.9,2580.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2570.0,2580.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,2580.0,2590.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2580.0,2590.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,2590.0,2600.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2590.0,2600.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,2600.0,2610.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,2600.0,2610.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2610.0,2620.0,sandstone,30.0,cuttings
+NO 15/9-F-11 T2,2610.0,2620.0,claystone,70.0,cuttings
+NO 15/9-F-11 T2,2610.0,2610.6,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2610.6,2611.8,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,2611.8,2620.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2620.0,2621.9,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2620.0,2630.0,claystone,80.0,cuttings
+NO 15/9-F-11 T2,2620.0,2630.0,sandstone,20.0,cuttings
+NO 15/9-F-11 T2,2621.9,2622.4,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,2622.4,2630.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2630.0,2633.1,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2630.0,2640.0,claystone,80.0,cuttings
+NO 15/9-F-11 T2,2630.0,2640.0,sandstone,20.0,cuttings
+NO 15/9-F-11 T2,2633.1,2633.6,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,2633.6,2640.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2640.0,2650.0,sandstone,20.0,cuttings
+NO 15/9-F-11 T2,2640.0,2650.0,claystone,80.0,cuttings
+NO 15/9-F-11 T2,2640.0,2646.5,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2646.5,2647.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,2647.0,2650.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2650.0,2660.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2650.0,2660.0,sandstone,20.0,cuttings
+NO 15/9-F-11 T2,2650.0,2660.0,claystone,80.0,cuttings
+NO 15/9-F-11 T2,2660.0,2670.0,sandstone,20.0,cuttings
+NO 15/9-F-11 T2,2660.0,2670.0,claystone,80.0,cuttings
+NO 15/9-F-11 T2,2660.0,2663.9,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2663.9,2664.4,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,2663.9,2663.9,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2664.4,2670.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2670.0,2680.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2670.0,2680.0,sandstone,40.0,cuttings
+NO 15/9-F-11 T2,2670.0,2680.0,claystone,60.0,cuttings
+NO 15/9-F-11 T2,2680.0,2690.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,2680.0,2690.0,sandstone,80.0,cuttings
+NO 15/9-F-11 T2,2680.0,2690.0,claystone,20.0,cuttings
+NO 15/9-F-11 T2,2690.0,2700.0,claystone,10.0,cuttings
+NO 15/9-F-11 T2,2690.0,2700.0,sandstone,90.0,cuttings
+NO 15/9-F-11 T2,2690.0,2700.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,2700.0,2710.0,sandstone,90.0,cuttings
+NO 15/9-F-11 T2,2700.0,2710.0,claystone,10.0,cuttings
+NO 15/9-F-11 T2,2700.0,2710.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,2710.0,2720.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,2710.0,2720.0,sandstone,90.0,cuttings
+NO 15/9-F-11 T2,2710.0,2720.0,claystone,10.0,cuttings
+NO 15/9-F-11 T2,2720.0,2730.0,sandstone,90.0,cuttings
+NO 15/9-F-11 T2,2720.0,2730.0,claystone,10.0,cuttings
+NO 15/9-F-11 T2,2720.0,2730.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,2730.0,2740.0,claystone,10.0,cuttings
+NO 15/9-F-11 T2,2730.0,2740.0,sandstone,90.0,cuttings
+NO 15/9-F-11 T2,2730.0,2740.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,2740.0,2750.0,claystone,10.0,cuttings
+NO 15/9-F-11 T2,2740.0,2750.0,sandstone,90.0,cuttings
+NO 15/9-F-11 T2,2740.0,2750.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,2750.0,2760.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2750.0,2760.0,sandstone,30.0,cuttings
+NO 15/9-F-11 T2,2750.0,2760.0,claystone,70.0,cuttings
+NO 15/9-F-11 T2,2760.0,2770.0,sandstone,30.0,cuttings
+NO 15/9-F-11 T2,2760.0,2770.0,claystone,70.0,cuttings
+NO 15/9-F-11 T2,2760.0,2770.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2770.0,2780.0,sandstone,20.0,cuttings
+NO 15/9-F-11 T2,2770.0,2780.0,claystone,80.0,cuttings
+NO 15/9-F-11 T2,2770.0,2780.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2780.0,2790.0,claystone,80.0,cuttings
+NO 15/9-F-11 T2,2780.0,2790.0,sandstone,20.0,cuttings
+NO 15/9-F-11 T2,2780.0,2790.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2790.0,2800.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2790.0,2800.0,claystone,80.0,cuttings
+NO 15/9-F-11 T2,2790.0,2800.0,sandstone,20.0,cuttings
+NO 15/9-F-11 T2,2800.0,2810.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2800.0,2810.0,claystone,80.0,cuttings
+NO 15/9-F-11 T2,2800.0,2810.0,sandstone,20.0,cuttings
+NO 15/9-F-11 T2,2810.0,2820.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2810.0,2820.0,limestone,10.0,cuttings
+NO 15/9-F-11 T2,2810.0,2820.0,claystone,70.0,cuttings
+NO 15/9-F-11 T2,2810.0,2820.0,sandstone,20.0,cuttings
+NO 15/9-F-11 T2,2820.0,2830.0,claystone,50.0,cuttings
+NO 15/9-F-11 T2,2820.0,2830.0,sandstone,20.0,cuttings
+NO 15/9-F-11 T2,2820.0,2830.0,limestone,30.0,cuttings
+NO 15/9-F-11 T2,2820.0,2830.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,2830.0,2840.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,2830.0,2840.0,limestone,90.0,cuttings
+NO 15/9-F-11 T2,2830.0,2840.0,claystone,10.0,cuttings
+NO 15/9-F-11 T2,2840.0,2850.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,2840.0,2850.0,claystone,10.0,cuttings
+NO 15/9-F-11 T2,2840.0,2850.0,limestone,90.0,cuttings
+NO 15/9-F-11 T2,2850.0,2860.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,2850.0,2860.0,claystone,20.0,cuttings
+NO 15/9-F-11 T2,2850.0,2860.0,limestone,80.0,cuttings
+NO 15/9-F-11 T2,2860.0,2870.0,limestone,90.0,cuttings
+NO 15/9-F-11 T2,2860.0,2870.0,claystone,10.0,cuttings
+NO 15/9-F-11 T2,2860.0,2870.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,2870.0,2880.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,2870.0,2880.0,limestone,90.0,cuttings
+NO 15/9-F-11 T2,2870.0,2880.0,claystone,10.0,cuttings
+NO 15/9-F-11 T2,2880.0,2890.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,2880.0,2890.0,claystone,10.0,cuttings
+NO 15/9-F-11 T2,2880.0,2890.0,limestone,90.0,cuttings
+NO 15/9-F-11 T2,2890.0,2900.0,limestone,90.0,cuttings
+NO 15/9-F-11 T2,2890.0,2900.0,claystone,10.0,cuttings
+NO 15/9-F-11 T2,2890.0,2900.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,2900.0,2910.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,2900.0,2910.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,2910.0,2920.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,2910.0,2920.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,2920.0,2930.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,2920.0,2930.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,2930.0,2940.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,2930.0,2940.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,2940.0,2950.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,2940.0,2950.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,2950.0,2960.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,2950.0,2960.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,2960.0,2970.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,2960.0,2970.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,2970.0,2980.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,2970.0,2980.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,2980.0,2990.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,2980.0,2990.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,2990.0,3000.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,2990.0,3000.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3000.0,3010.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3000.0,3010.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3010.0,3020.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3010.0,3020.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3020.0,3030.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3020.0,3030.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3030.0,3040.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3030.0,3040.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3040.0,3050.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3040.0,3050.0,claystone,10.0,cuttings
+NO 15/9-F-11 T2,3040.0,3050.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3050.0,3060.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3050.0,3060.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3060.0,3070.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3060.0,3070.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3070.0,3080.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3070.0,3080.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3080.0,3090.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3080.0,3090.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3090.0,3100.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3090.0,3100.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3100.0,3110.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3100.0,3110.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3110.0,3120.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3110.0,3120.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3120.0,3130.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3120.0,3130.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3130.0,3140.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3130.0,3140.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3140.0,3150.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3140.0,3150.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3150.0,3160.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3150.0,3160.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3160.0,3170.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3160.0,3170.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3170.0,3180.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3170.0,3180.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3180.0,3190.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3180.0,3190.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3190.0,3200.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3190.0,3200.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3200.0,3210.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3200.0,3210.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3210.0,3220.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3210.0,3220.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3220.0,3230.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3220.0,3230.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3230.0,3240.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3230.0,3240.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3240.0,3250.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3240.0,3250.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3250.0,3260.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3250.0,3260.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3260.0,3270.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3260.0,3270.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3270.0,3280.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3270.0,3280.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3280.0,3290.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3280.0,3290.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3290.0,3300.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3290.0,3300.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3300.0,3310.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3300.0,3310.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3310.0,3320.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3310.0,3320.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3320.0,3330.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3320.0,3330.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3330.0,3340.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3330.0,3340.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3340.0,3350.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3340.0,3350.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3350.0,3360.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3350.0,3360.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3360.0,3370.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3360.0,3370.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3370.0,3380.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3370.0,3380.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3380.0,3390.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3380.0,3390.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3390.0,3400.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3390.0,3400.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3400.0,3410.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3400.0,3410.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3410.0,3420.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3410.0,3420.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3420.0,3430.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3420.0,3430.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3430.0,3440.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3430.0,3440.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3440.0,3450.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3440.0,3450.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3450.0,3460.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3450.0,3460.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3460.0,3470.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3460.0,3470.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3470.0,3480.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3470.0,3480.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3480.0,3490.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3480.0,3490.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3490.0,3500.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3490.0,3500.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3500.0,3510.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3500.0,3510.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3510.0,3520.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3510.0,3520.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3520.0,3530.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3520.0,3530.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3530.0,3540.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3530.0,3540.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3540.0,3550.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3540.0,3550.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3550.0,3560.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3550.0,3560.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3560.0,3570.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3560.0,3570.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3570.0,3580.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3570.0,3580.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3580.0,3590.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3580.0,3590.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3590.0,3600.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3590.0,3600.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3600.0,3610.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3600.0,3610.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3610.0,3620.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3610.0,3620.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3620.0,3630.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3620.0,3630.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3630.0,3640.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3630.0,3640.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3640.0,3650.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3640.0,3650.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3650.0,3660.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3650.0,3660.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3660.0,3670.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3660.0,3670.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3670.0,3680.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3670.0,3680.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3680.0,3690.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3680.0,3690.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3690.0,3700.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3690.0,3700.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3700.0,3710.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3700.0,3710.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3710.0,3720.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3710.0,3720.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3720.0,3730.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3720.0,3730.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3730.0,3740.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3730.0,3740.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3740.0,3750.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3740.0,3750.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3750.0,3760.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3750.0,3760.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3760.0,3770.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3760.0,3770.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3770.0,3780.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3770.0,3780.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3780.0,3790.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3780.0,3790.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3790.0,3800.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3790.0,3800.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3800.0,3810.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3800.0,3810.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3810.0,3820.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3810.0,3820.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3820.0,3830.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3820.0,3830.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3830.0,3840.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3830.0,3840.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3840.0,3850.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3840.0,3850.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3850.0,3860.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3850.0,3860.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3860.0,3870.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3860.0,3870.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3870.0,3880.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3870.0,3880.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3880.0,3890.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3880.0,3890.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3890.0,3900.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3890.0,3900.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3900.0,3910.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3900.0,3910.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3910.0,3920.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3910.0,3920.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3920.0,3930.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3920.0,3930.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3930.0,3940.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3930.0,3940.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3940.0,3950.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3940.0,3950.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3950.0,3960.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3950.0,3960.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3960.0,3970.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3960.0,3970.0,limestone,100.0,cuttings
+NO 15/9-F-11 T2,3970.0,3980.0,limestone,90.0,cuttings
+NO 15/9-F-11 T2,3970.0,3980.0,siltstone,10.0,cuttings
+NO 15/9-F-11 T2,3970.0,3985.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,3980.0,3990.0,siltstone,20.0,cuttings
+NO 15/9-F-11 T2,3980.0,3990.0,limestone,80.0,cuttings
+NO 15/9-F-11 T2,3985.0,3990.0,siltstone,100.0,interpreted
+NO 15/9-F-11 T2,3990.0,3995.0,siltstone,100.0,interpreted
+NO 15/9-F-11 T2,3990.0,4000.0,marl,100.0,cuttings
+NO 15/9-F-11 T2,3995.0,4000.0,marl,100.0,interpreted
+NO 15/9-F-11 T2,4000.0,4010.0,marl,100.0,interpreted
+NO 15/9-F-11 T2,4000.0,4010.0,marl,100.0,cuttings
+NO 15/9-F-11 T2,4010.0,4020.0,marl,100.0,cuttings
+NO 15/9-F-11 T2,4010.0,4020.0,marl,100.0,interpreted
+NO 15/9-F-11 T2,4020.0,4030.0,marl,100.0,interpreted
+NO 15/9-F-11 T2,4020.0,4030.0,marl,100.0,cuttings
+NO 15/9-F-11 T2,4030.0,4040.0,marl,100.0,interpreted
+NO 15/9-F-11 T2,4030.0,4040.0,marl,100.0,cuttings
+NO 15/9-F-11 T2,4040.0,4050.0,marl,100.0,cuttings
+NO 15/9-F-11 T2,4040.0,4050.0,marl,100.0,interpreted
+NO 15/9-F-11 T2,4050.0,4060.0,marl,100.0,cuttings
+NO 15/9-F-11 T2,4050.0,4060.0,marl,100.0,interpreted
+NO 15/9-F-11 T2,4060.0,4070.0,marl,100.0,cuttings
+NO 15/9-F-11 T2,4060.0,4070.0,marl,100.0,interpreted
+NO 15/9-F-11 T2,4070.0,4080.0,marl,100.0,interpreted
+NO 15/9-F-11 T2,4070.0,4080.0,marl,50.0,cuttings
+NO 15/9-F-11 T2,4070.0,4080.0,claystone,50.0,cuttings
+NO 15/9-F-11 T2,4080.0,4090.0,claystone,20.0,cuttings
+NO 15/9-F-11 T2,4080.0,4090.0,marl,80.0,cuttings
+NO 15/9-F-11 T2,4080.0,4085.0,marl,100.0,interpreted
+NO 15/9-F-11 T2,4085.0,4090.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4090.0,4100.0,claystone,20.0,cuttings
+NO 15/9-F-11 T2,4090.0,4100.0,marl,80.0,cuttings
+NO 15/9-F-11 T2,4090.0,4093.0,marl,100.0,interpreted
+NO 15/9-F-11 T2,4093.0,4100.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4100.0,4110.0,claystone,30.0,cuttings
+NO 15/9-F-11 T2,4100.0,4110.0,limestone,30.0,cuttings
+NO 15/9-F-11 T2,4100.0,4110.0,marl,40.0,cuttings
+NO 15/9-F-11 T2,4100.0,4102.0,marl,100.0,interpreted
+NO 15/9-F-11 T2,4102.0,4106.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,4106.0,4108.0,marl,100.0,interpreted
+NO 15/9-F-11 T2,4108.0,4110.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4110.0,4118.0,marl,100.0,interpreted
+NO 15/9-F-11 T2,4110.0,4120.0,siltstone,10.0,cuttings
+NO 15/9-F-11 T2,4110.0,4120.0,claystone,50.0,cuttings
+NO 15/9-F-11 T2,4110.0,4120.0,limestone,20.0,cuttings
+NO 15/9-F-11 T2,4110.0,4120.0,marl,20.0,cuttings
+NO 15/9-F-11 T2,4118.0,4120.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4120.0,4123.0,marl,30.0,cuttings
+NO 15/9-F-11 T2,4120.0,4123.0,claystone,40.0,cuttings
+NO 15/9-F-11 T2,4120.0,4123.0,siltstone,30.0,cuttings
+NO 15/9-F-11 T2,4120.0,4122.0,marl,100.0,interpreted
+NO 15/9-F-11 T2,4122.0,4124.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4123.0,4126.0,limestone,10.0,cuttings
+NO 15/9-F-11 T2,4123.0,4126.0,claystone,20.0,cuttings
+NO 15/9-F-11 T2,4123.0,4126.0,marl,40.0,cuttings
+NO 15/9-F-11 T2,4123.0,4126.0,siltstone,30.0,cuttings
+NO 15/9-F-11 T2,4124.0,4126.0,marl,100.0,interpreted
+NO 15/9-F-11 T2,4126.0,4128.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4126.0,4129.0,siltstone,30.0,cuttings
+NO 15/9-F-11 T2,4126.0,4129.0,claystone,30.0,cuttings
+NO 15/9-F-11 T2,4126.0,4129.0,marl,40.0,cuttings
+NO 15/9-F-11 T2,4128.0,4130.0,marl,100.0,interpreted
+NO 15/9-F-11 T2,4129.0,4132.0,claystone,20.0,cuttings
+NO 15/9-F-11 T2,4129.0,4132.0,limestone,60.0,cuttings
+NO 15/9-F-11 T2,4129.0,4132.0,siltstone,20.0,cuttings
+NO 15/9-F-11 T2,4130.0,4132.0,marl,100.0,interpreted
+NO 15/9-F-11 T2,4132.0,4135.0,marl,100.0,interpreted
+NO 15/9-F-11 T2,4132.0,4135.0,siltstone,20.0,cuttings
+NO 15/9-F-11 T2,4132.0,4135.0,limestone,80.0,cuttings
+NO 15/9-F-11 T2,4135.0,4138.0,limestone,80.0,cuttings
+NO 15/9-F-11 T2,4135.0,4138.0,siltstone,20.0,cuttings
+NO 15/9-F-11 T2,4135.0,4138.0,marl,100.0,interpreted
+NO 15/9-F-11 T2,4138.0,4141.0,marl,100.0,interpreted
+NO 15/9-F-11 T2,4138.0,4141.0,siltstone,20.0,cuttings
+NO 15/9-F-11 T2,4138.0,4141.0,limestone,80.0,cuttings
+NO 15/9-F-11 T2,4141.0,4144.0,siltstone,20.0,cuttings
+NO 15/9-F-11 T2,4141.0,4144.0,limestone,80.0,cuttings
+NO 15/9-F-11 T2,4141.0,4144.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4144.0,4147.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4144.0,4147.0,claystone,30.0,cuttings
+NO 15/9-F-11 T2,4144.0,4147.0,limestone,70.0,cuttings
+NO 15/9-F-11 T2,4147.0,4150.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,4147.0,4150.0,claystone,50.0,cuttings
+NO 15/9-F-11 T2,4147.0,4150.0,limestone,50.0,cuttings
+NO 15/9-F-11 T2,4150.0,4153.0,claystone,50.0,cuttings
+NO 15/9-F-11 T2,4150.0,4153.0,limestone,50.0,cuttings
+NO 15/9-F-11 T2,4150.0,4153.0,limestone,100.0,interpreted
+NO 15/9-F-11 T2,4153.0,4156.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4153.0,4156.0,claystone,80.0,cuttings
+NO 15/9-F-11 T2,4153.0,4156.0,marl,20.0,cuttings
+NO 15/9-F-11 T2,4156.0,4159.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4156.0,4159.0,claystone,90.0,cuttings
+NO 15/9-F-11 T2,4156.0,4159.0,marl,10.0,cuttings
+NO 15/9-F-11 T2,4159.0,4162.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4159.0,4162.0,claystone,90.0,cuttings
+NO 15/9-F-11 T2,4159.0,4162.0,marl,10.0,cuttings
+NO 15/9-F-11 T2,4162.0,4165.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4162.0,4165.0,claystone,70.0,cuttings
+NO 15/9-F-11 T2,4162.0,4165.0,marl,30.0,cuttings
+NO 15/9-F-11 T2,4165.0,4168.0,claystone,90.0,cuttings
+NO 15/9-F-11 T2,4165.0,4168.0,marl,10.0,cuttings
+NO 15/9-F-11 T2,4165.0,4168.0,marl,100.0,interpreted
+NO 15/9-F-11 T2,4168.0,4171.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4168.0,4171.0,marl,10.0,cuttings
+NO 15/9-F-11 T2,4168.0,4171.0,claystone,90.0,cuttings
+NO 15/9-F-11 T2,4171.0,4174.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4171.0,4174.0,marl,10.0,cuttings
+NO 15/9-F-11 T2,4171.0,4174.0,claystone,90.0,cuttings
+NO 15/9-F-11 T2,4174.0,4177.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4174.0,4177.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4177.0,4180.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4177.0,4180.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4180.0,4183.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4180.0,4183.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4183.0,4186.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4183.0,4186.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4186.0,4189.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4186.0,4189.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4189.0,4192.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4189.0,4192.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4192.0,4195.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4192.0,4195.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4195.0,4198.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4195.0,4198.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4198.0,4201.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4198.0,4201.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4201.0,4204.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4201.0,4204.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4204.0,4207.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4204.0,4207.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4207.0,4210.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4207.0,4210.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4210.0,4213.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4210.0,4213.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4213.0,4216.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4213.0,4216.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4216.0,4219.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4216.0,4219.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4219.0,4222.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4219.0,4222.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4222.0,4225.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4222.0,4225.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4225.0,4228.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4225.0,4228.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4228.0,4231.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4228.0,4231.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4231.0,4234.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4231.0,4234.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4234.0,4237.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4234.0,4237.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4237.0,4240.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4237.0,4240.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4240.0,4243.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4240.0,4243.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4243.0,4246.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4243.0,4246.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4246.0,4249.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4246.0,4249.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4249.0,4252.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4249.0,4252.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4252.0,4255.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4252.0,4255.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4255.0,4258.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4255.0,4258.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4258.0,4261.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4258.0,4261.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4261.0,4264.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4261.0,4264.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4264.0,4267.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4264.0,4267.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4267.0,4270.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4267.0,4270.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4270.0,4273.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4270.0,4273.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4273.0,4276.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4273.0,4276.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4276.0,4279.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4276.0,4279.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4279.0,4282.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4279.0,4282.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4282.0,4285.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4282.0,4285.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4285.0,4288.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4285.0,4288.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4288.0,4291.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4288.0,4291.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4291.0,4294.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4291.0,4294.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4294.0,4297.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4294.0,4297.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4297.0,4300.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4297.0,4300.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4300.0,4303.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4300.0,4303.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4303.0,4306.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4303.0,4306.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4306.0,4309.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4306.0,4309.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4309.0,4312.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4309.0,4312.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4312.0,4315.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4312.0,4315.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4315.0,4318.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4315.0,4318.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4318.0,4321.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4318.0,4321.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4321.0,4324.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4321.0,4324.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4324.0,4327.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4324.0,4327.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4327.0,4330.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4327.0,4330.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4330.0,4333.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4330.0,4333.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4333.0,4336.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4333.0,4336.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4336.0,4339.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4336.0,4339.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4339.0,4342.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4339.0,4342.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4342.0,4345.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4342.0,4345.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4345.0,4348.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4345.0,4348.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4348.0,4351.0,claystone,100.0,interpreted
+NO 15/9-F-11 T2,4348.0,4351.0,claystone,100.0,cuttings
+NO 15/9-F-11 T2,4351.0,4354.0,siltstone,100.0,interpreted
+NO 15/9-F-11 T2,4351.0,4354.0,siltstone,100.0,cuttings
+NO 15/9-F-11 T2,4354.0,4357.0,siltstone,100.0,cuttings
+NO 15/9-F-11 T2,4354.0,4357.0,siltstone,100.0,interpreted
+NO 15/9-F-11 T2,4357.0,4360.0,siltstone,100.0,interpreted
+NO 15/9-F-11 T2,4357.0,4360.0,siltstone,100.0,cuttings
+NO 15/9-F-11 T2,4360.0,4363.0,siltstone,100.0,cuttings
+NO 15/9-F-11 T2,4360.0,4363.0,siltstone,100.0,interpreted
+NO 15/9-F-11 T2,4363.0,4366.0,siltstone,100.0,cuttings
+NO 15/9-F-11 T2,4363.0,4366.0,siltstone,100.0,interpreted
+NO 15/9-F-11 T2,4366.0,4369.0,siltstone,100.0,cuttings
+NO 15/9-F-11 T2,4366.0,4369.0,siltstone,100.0,interpreted
+NO 15/9-F-11 T2,4369.0,4372.0,siltstone,100.0,interpreted
+NO 15/9-F-11 T2,4369.0,4372.0,siltstone,100.0,cuttings
+NO 15/9-F-11 T2,4372.0,4375.0,siltstone,100.0,cuttings
+NO 15/9-F-11 T2,4372.0,4375.0,siltstone,100.0,interpreted
+NO 15/9-F-11 T2,4375.0,4378.0,siltstone,100.0,interpreted
+NO 15/9-F-11 T2,4375.0,4378.0,siltstone,100.0,cuttings
+NO 15/9-F-11 T2,4378.0,4381.0,siltstone,100.0,interpreted
+NO 15/9-F-11 T2,4378.0,4381.0,siltstone,100.0,cuttings
+NO 15/9-F-11 T2,4381.0,4384.0,siltstone,100.0,cuttings
+NO 15/9-F-11 T2,4381.0,4384.0,siltstone,100.0,interpreted
+NO 15/9-F-11 T2,4384.0,4387.0,siltstone,100.0,interpreted
+NO 15/9-F-11 T2,4384.0,4387.0,siltstone,100.0,cuttings
+NO 15/9-F-11 T2,4387.0,4390.0,siltstone,100.0,cuttings
+NO 15/9-F-11 T2,4387.0,4390.0,siltstone,100.0,interpreted
+NO 15/9-F-11 T2,4390.0,4393.0,siltstone,100.0,interpreted
+NO 15/9-F-11 T2,4390.0,4393.0,sandstone,30.0,cuttings
+NO 15/9-F-11 T2,4390.0,4393.0,siltstone,70.0,cuttings
+NO 15/9-F-11 T2,4393.0,4396.0,sandstone,40.0,cuttings
+NO 15/9-F-11 T2,4393.0,4396.0,siltstone,60.0,cuttings
+NO 15/9-F-11 T2,4393.0,4396.0,siltstone,100.0,interpreted
+NO 15/9-F-11 T2,4396.0,4399.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,4396.0,4399.0,siltstone,50.0,cuttings
+NO 15/9-F-11 T2,4396.0,4399.0,sandstone,50.0,cuttings
+NO 15/9-F-11 T2,4399.0,4402.0,siltstone,30.0,cuttings
+NO 15/9-F-11 T2,4399.0,4402.0,sandstone,70.0,cuttings
+NO 15/9-F-11 T2,4399.0,4402.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,4402.0,4405.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,4402.0,4405.0,sandstone,70.0,cuttings
+NO 15/9-F-11 T2,4402.0,4405.0,siltstone,30.0,cuttings
+NO 15/9-F-11 T2,4405.0,4408.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,4405.0,4408.0,sandstone,70.0,cuttings
+NO 15/9-F-11 T2,4405.0,4408.0,siltstone,30.0,cuttings
+NO 15/9-F-11 T2,4408.0,4411.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,4408.0,4411.0,siltstone,30.0,cuttings
+NO 15/9-F-11 T2,4408.0,4411.0,sandstone,70.0,cuttings
+NO 15/9-F-11 T2,4411.0,4414.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,4411.0,4414.0,siltstone,30.0,cuttings
+NO 15/9-F-11 T2,4411.0,4414.0,sandstone,70.0,cuttings
+NO 15/9-F-11 T2,4414.0,4417.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,4414.0,4417.0,sandstone,70.0,cuttings
+NO 15/9-F-11 T2,4414.0,4417.0,siltstone,30.0,cuttings
+NO 15/9-F-11 T2,4417.0,4420.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,4417.0,4420.0,siltstone,50.0,cuttings
+NO 15/9-F-11 T2,4417.0,4420.0,sandstone,50.0,cuttings
+NO 15/9-F-11 T2,4420.0,4423.0,sandstone,50.0,cuttings
+NO 15/9-F-11 T2,4420.0,4423.0,siltstone,50.0,cuttings
+NO 15/9-F-11 T2,4420.0,4423.0,siltstone,100.0,interpreted
+NO 15/9-F-11 T2,4423.0,4426.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,4423.0,4426.0,sandstone,60.0,cuttings
+NO 15/9-F-11 T2,4423.0,4426.0,siltstone,40.0,cuttings
+NO 15/9-F-11 T2,4426.0,4429.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,4426.0,4429.0,siltstone,40.0,cuttings
+NO 15/9-F-11 T2,4426.0,4429.0,sandstone,60.0,cuttings
+NO 15/9-F-11 T2,4429.0,4432.0,siltstone,100.0,interpreted
+NO 15/9-F-11 T2,4429.0,4432.0,sandstone,60.0,cuttings
+NO 15/9-F-11 T2,4429.0,4432.0,siltstone,40.0,cuttings
+NO 15/9-F-11 T2,4432.0,4435.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,4432.0,4435.0,sandstone,60.0,cuttings
+NO 15/9-F-11 T2,4432.0,4435.0,siltstone,40.0,cuttings
+NO 15/9-F-11 T2,4435.0,4438.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,4435.0,4438.0,siltstone,30.0,cuttings
+NO 15/9-F-11 T2,4435.0,4438.0,sandstone,70.0,cuttings
+NO 15/9-F-11 T2,4438.0,4441.0,siltstone,20.0,cuttings
+NO 15/9-F-11 T2,4438.0,4441.0,sandstone,80.0,cuttings
+NO 15/9-F-11 T2,4438.0,4441.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,4441.0,4444.0,siltstone,50.0,cuttings
+NO 15/9-F-11 T2,4441.0,4444.0,sandstone,50.0,cuttings
+NO 15/9-F-11 T2,4441.0,4444.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,4444.0,4447.0,sandstone,60.0,cuttings
+NO 15/9-F-11 T2,4444.0,4447.0,siltstone,40.0,cuttings
+NO 15/9-F-11 T2,4444.0,4447.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,4447.0,4450.0,siltstone,50.0,cuttings
+NO 15/9-F-11 T2,4447.0,4450.0,sandstone,50.0,cuttings
+NO 15/9-F-11 T2,4447.0,4450.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,4450.0,4453.0,siltstone,40.0,cuttings
+NO 15/9-F-11 T2,4450.0,4453.0,sandstone,60.0,cuttings
+NO 15/9-F-11 T2,4450.0,4453.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,4453.0,4456.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,4453.0,4456.0,siltstone,30.0,cuttings
+NO 15/9-F-11 T2,4453.0,4456.0,sandstone,70.0,cuttings
+NO 15/9-F-11 T2,4456.0,4459.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,4456.0,4459.0,siltstone,20.0,cuttings
+NO 15/9-F-11 T2,4456.0,4459.0,sandstone,80.0,cuttings
+NO 15/9-F-11 T2,4459.0,4462.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,4459.0,4462.0,sandstone,90.0,cuttings
+NO 15/9-F-11 T2,4459.0,4462.0,siltstone,10.0,cuttings
+NO 15/9-F-11 T2,4462.0,4465.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,4462.0,4465.0,siltstone,10.0,cuttings
+NO 15/9-F-11 T2,4462.0,4465.0,sandstone,90.0,cuttings
+NO 15/9-F-11 T2,4465.0,4468.0,sandstone,90.0,cuttings
+NO 15/9-F-11 T2,4465.0,4468.0,siltstone,10.0,cuttings
+NO 15/9-F-11 T2,4465.0,4468.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,4468.0,4471.0,siltstone,10.0,cuttings
+NO 15/9-F-11 T2,4468.0,4471.0,sandstone,90.0,cuttings
+NO 15/9-F-11 T2,4468.0,4471.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,4471.0,4474.0,siltstone,10.0,cuttings
+NO 15/9-F-11 T2,4471.0,4474.0,sandstone,90.0,cuttings
+NO 15/9-F-11 T2,4471.0,4474.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,4474.0,4477.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,4474.0,4477.0,sandstone,90.0,cuttings
+NO 15/9-F-11 T2,4474.0,4477.0,siltstone,10.0,cuttings
+NO 15/9-F-11 T2,4477.0,4480.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,4477.0,4480.0,sandstone,90.0,cuttings
+NO 15/9-F-11 T2,4477.0,4480.0,siltstone,10.0,cuttings
+NO 15/9-F-11 T2,4480.0,4483.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,4480.0,4483.0,siltstone,10.0,cuttings
+NO 15/9-F-11 T2,4480.0,4483.0,sandstone,90.0,cuttings
+NO 15/9-F-11 T2,4483.0,4486.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,4483.0,4486.0,siltstone,10.0,cuttings
+NO 15/9-F-11 T2,4483.0,4486.0,sandstone,90.0,cuttings
+NO 15/9-F-11 T2,4486.0,4489.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,4486.0,4489.0,siltstone,10.0,cuttings
+NO 15/9-F-11 T2,4486.0,4489.0,sandstone,90.0,cuttings
+NO 15/9-F-11 T2,4489.0,4492.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,4489.0,4492.0,sandstone,90.0,cuttings
+NO 15/9-F-11 T2,4489.0,4492.0,siltstone,10.0,cuttings
+NO 15/9-F-11 T2,4492.0,4495.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,4492.0,4495.0,sandstone,90.0,cuttings
+NO 15/9-F-11 T2,4492.0,4495.0,siltstone,10.0,cuttings
+NO 15/9-F-11 T2,4495.0,4498.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,4495.0,4498.0,coal,40.0,cuttings
+NO 15/9-F-11 T2,4495.0,4498.0,sandstone,60.0,cuttings
+NO 15/9-F-11 T2,4498.0,4501.0,coal,20.0,cuttings
+NO 15/9-F-11 T2,4498.0,4501.0,sandstone,80.0,cuttings
+NO 15/9-F-11 T2,4498.0,4501.0,coal,100.0,interpreted
+NO 15/9-F-11 T2,4501.0,4504.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,4501.0,4504.0,sandstone,90.0,cuttings
+NO 15/9-F-11 T2,4501.0,4504.0,siltstone,10.0,cuttings
+NO 15/9-F-11 T2,4504.0,4507.0,siltstone,10.0,cuttings
+NO 15/9-F-11 T2,4504.0,4507.0,sandstone,90.0,cuttings
+NO 15/9-F-11 T2,4504.0,4507.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,4507.0,4510.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,4507.0,4510.0,sandstone,90.0,cuttings
+NO 15/9-F-11 T2,4507.0,4510.0,siltstone,10.0,cuttings
+NO 15/9-F-11 T2,4510.0,4513.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,4510.0,4513.0,siltstone,10.0,cuttings
+NO 15/9-F-11 T2,4510.0,4513.0,sandstone,90.0,cuttings
+NO 15/9-F-11 T2,4513.0,4516.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,4513.0,4516.0,siltstone,20.0,cuttings
+NO 15/9-F-11 T2,4513.0,4516.0,sandstone,80.0,cuttings
+NO 15/9-F-11 T2,4516.0,4519.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,4516.0,4519.0,siltstone,30.0,cuttings
+NO 15/9-F-11 T2,4516.0,4519.0,sandstone,70.0,cuttings
+NO 15/9-F-11 T2,4519.0,4522.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,4519.0,4522.0,sandstone,70.0,cuttings
+NO 15/9-F-11 T2,4519.0,4522.0,siltstone,30.0,cuttings
+NO 15/9-F-11 T2,4522.0,4525.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,4522.0,4525.0,siltstone,30.0,cuttings
+NO 15/9-F-11 T2,4522.0,4525.0,sandstone,70.0,cuttings
+NO 15/9-F-11 T2,4525.0,4528.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,4525.0,4528.0,siltstone,30.0,cuttings
+NO 15/9-F-11 T2,4525.0,4528.0,sandstone,70.0,cuttings
+NO 15/9-F-11 T2,4528.0,4531.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,4528.0,4531.0,siltstone,30.0,cuttings
+NO 15/9-F-11 T2,4528.0,4531.0,sandstone,70.0,cuttings
+NO 15/9-F-11 T2,4531.0,4534.0,sandstone,70.0,cuttings
+NO 15/9-F-11 T2,4531.0,4534.0,siltstone,30.0,cuttings
+NO 15/9-F-11 T2,4531.0,4534.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,4534.0,4537.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,4534.0,4537.0,siltstone,30.0,cuttings
+NO 15/9-F-11 T2,4534.0,4537.0,sandstone,70.0,cuttings
+NO 15/9-F-11 T2,4537.0,4540.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,4537.0,4540.0,siltstone,30.0,cuttings
+NO 15/9-F-11 T2,4537.0,4540.0,sandstone,70.0,cuttings
+NO 15/9-F-11 T2,4540.0,4543.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,4540.0,4543.0,siltstone,30.0,cuttings
+NO 15/9-F-11 T2,4540.0,4543.0,sandstone,70.0,cuttings
+NO 15/9-F-11 T2,4543.0,4546.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,4543.0,4546.0,siltstone,30.0,cuttings
+NO 15/9-F-11 T2,4543.0,4546.0,sandstone,70.0,cuttings
+NO 15/9-F-11 T2,4546.0,4549.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,4546.0,4549.0,sandstone,70.0,cuttings
+NO 15/9-F-11 T2,4546.0,4549.0,siltstone,30.0,cuttings
+NO 15/9-F-11 T2,4549.0,4552.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,4549.0,4552.0,siltstone,30.0,cuttings
+NO 15/9-F-11 T2,4549.0,4552.0,sandstone,70.0,cuttings
+NO 15/9-F-11 T2,4552.0,4555.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,4552.0,4555.0,siltstone,30.0,cuttings
+NO 15/9-F-11 T2,4552.0,4555.0,sandstone,70.0,cuttings
+NO 15/9-F-11 T2,4555.0,4558.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,4555.0,4558.0,sandstone,70.0,cuttings
+NO 15/9-F-11 T2,4555.0,4558.0,siltstone,30.0,cuttings
+NO 15/9-F-11 T2,4558.0,4561.0,sandstone,70.0,cuttings
+NO 15/9-F-11 T2,4558.0,4561.0,siltstone,30.0,cuttings
+NO 15/9-F-11 T2,4558.0,4561.0,sandstone,100.0,interpreted
+NO 15/9-F-11 T2,4561.0,4562.0,sandstone,70.0,cuttings
+NO 15/9-F-11 T2,4561.0,4562.0,siltstone,30.0,cuttings
+NO 15/9-F-11 T2,4561.0,4562.0,sandstone,100.0,interpreted
+NO 15/9-F-15 D,1380.1,1410.0,claystone,100.0,interpreted
+NO 15/9-F-15 D,1410.0,1440.0,claystone,100.0,cuttings
+NO 15/9-F-15 D,1410.0,1410.0,claystone,100.0,cuttings
+NO 15/9-F-15 D,1410.0,1440.0,claystone,100.0,interpreted
+NO 15/9-F-15 D,1440.0,1460.0,claystone,100.0,interpreted
+NO 15/9-F-15 D,1440.0,1470.0,claystone,100.0,cuttings
+NO 15/9-F-15 D,1460.0,1500.0,claystone,100.0,interpreted
+NO 15/9-F-15 D,1470.0,1500.0,claystone,100.0,cuttings
+NO 15/9-F-15 D,1500.0,1530.0,claystone,100.0,interpreted
+NO 15/9-F-15 D,1500.0,1530.0,claystone,100.0,cuttings
+NO 15/9-F-15 D,1530.0,1560.0,claystone,100.0,cuttings
+NO 15/9-F-15 D,1530.0,1560.0,claystone,100.0,interpreted
+NO 15/9-F-15 D,1560.0,1590.0,claystone,100.0,cuttings
+NO 15/9-F-15 D,1560.0,1590.0,claystone,100.0,interpreted
+NO 15/9-F-15 D,1590.0,1609.9,claystone,100.0,interpreted
+NO 15/9-F-15 D,1590.0,1620.0,claystone,100.0,cuttings
+NO 15/9-F-15 D,1609.9,1629.9,claystone,100.0,interpreted
+NO 15/9-F-15 D,1620.0,1650.0,claystone,100.0,cuttings
+NO 15/9-F-15 D,1629.9,1650.1,claystone,100.0,interpreted
+NO 15/9-F-15 D,1650.0,1680.0,claystone,100.0,cuttings
+NO 15/9-F-15 D,1650.1,1680.0,claystone,100.0,interpreted
+NO 15/9-F-15 D,1680.0,1710.0,claystone,100.0,cuttings
+NO 15/9-F-15 D,1680.0,1709.9,claystone,100.0,interpreted
+NO 15/9-F-15 D,1709.9,1739.8,claystone,100.0,interpreted
+NO 15/9-F-15 D,1710.0,1740.0,claystone,100.0,cuttings
+NO 15/9-F-15 D,1739.8,1770.0,claystone,100.0,interpreted
+NO 15/9-F-15 D,1740.0,1770.0,claystone,100.0,cuttings
+NO 15/9-F-15 D,1770.0,1800.0,claystone,100.0,interpreted
+NO 15/9-F-15 D,1770.0,1800.0,claystone,100.0,cuttings
+NO 15/9-F-15 D,1800.0,1811.1,claystone,100.0,interpreted
+NO 15/9-F-15 D,1800.0,1830.0,claystone,95.0,cuttings
+NO 15/9-F-15 D,1800.0,1830.0,dolomite,5.0,cuttings
+NO 15/9-F-15 D,1811.1,1811.6,dolomite,100.0,interpreted
+NO 15/9-F-15 D,1811.6,1821.9,claystone,100.0,interpreted
+NO 15/9-F-15 D,1821.9,1823.0,dolomite,100.0,interpreted
+NO 15/9-F-15 D,1823.0,1830.0,claystone,100.0,interpreted
+NO 15/9-F-15 D,1830.0,1843.4,claystone,100.0,interpreted
+NO 15/9-F-15 D,1830.0,1860.0,dolomite,5.0,cuttings
+NO 15/9-F-15 D,1830.0,1860.0,claystone,95.0,cuttings
+NO 15/9-F-15 D,1843.4,1844.5,dolomite,100.0,interpreted
+NO 15/9-F-15 D,1844.5,1854.9,claystone,100.0,interpreted
+NO 15/9-F-15 D,1854.9,1855.9,dolomite,100.0,interpreted
+NO 15/9-F-15 D,1855.9,1859.1,claystone,100.0,interpreted
+NO 15/9-F-15 D,1859.1,1860.4,dolomite,100.0,interpreted
+NO 15/9-F-15 D,1860.0,1890.0,claystone,80.0,cuttings
+NO 15/9-F-15 D,1860.0,1890.0,dolomite,20.0,cuttings
+NO 15/9-F-15 D,1860.4,1881.1,claystone,100.0,interpreted
+NO 15/9-F-15 D,1881.1,1882.2,dolomite,100.0,interpreted
+NO 15/9-F-15 D,1882.2,1885.9,claystone,100.0,interpreted
+NO 15/9-F-15 D,1885.9,1888.0,dolomite,100.0,interpreted
+NO 15/9-F-15 D,1888.0,1909.8,claystone,100.0,interpreted
+NO 15/9-F-15 D,1890.0,1920.0,claystone,100.0,cuttings
+NO 15/9-F-15 D,1909.8,1930.2,claystone,100.0,interpreted
+NO 15/9-F-15 D,1920.0,1950.0,claystone,100.0,cuttings
+NO 15/9-F-15 D,1930.2,1950.2,claystone,100.0,interpreted
+NO 15/9-F-15 D,1950.0,1980.0,claystone,100.0,cuttings
+NO 15/9-F-15 D,1950.2,1970.4,claystone,100.0,interpreted
+NO 15/9-F-15 D,1970.4,1990.2,claystone,100.0,interpreted
+NO 15/9-F-15 D,1980.0,2010.0,claystone,100.0,cuttings
+NO 15/9-F-15 D,1990.2,2003.0,claystone,100.0,interpreted
+NO 15/9-F-15 D,2003.0,2020.0,claystone,100.0,interpreted
+NO 15/9-F-15 D,2010.0,2040.0,claystone,100.0,cuttings
+NO 15/9-F-15 D,2020.0,2030.0,claystone,100.0,interpreted
+NO 15/9-F-15 D,2030.0,2040.0,claystone,100.0,interpreted
+NO 15/9-F-15 D,2040.0,2070.0,claystone,100.0,cuttings
+NO 15/9-F-15 D,2040.0,2050.0,claystone,100.0,interpreted
+NO 15/9-F-15 D,2050.0,2060.0,claystone,100.0,interpreted
+NO 15/9-F-15 D,2060.0,2070.0,claystone,100.0,interpreted
+NO 15/9-F-15 D,2070.0,2100.0,claystone,100.0,cuttings
+NO 15/9-F-15 D,2070.0,2080.0,claystone,100.0,interpreted
+NO 15/9-F-15 D,2080.0,2090.0,claystone,100.0,interpreted
+NO 15/9-F-15 D,2090.0,2100.0,claystone,100.0,interpreted
+NO 15/9-F-15 D,2100.0,2110.0,claystone,100.0,interpreted
+NO 15/9-F-15 D,2100.0,2130.0,claystone,100.0,cuttings
+NO 15/9-F-15 D,2110.0,2120.0,claystone,100.0,interpreted
+NO 15/9-F-15 D,2120.0,2130.0,claystone,100.0,interpreted
+NO 15/9-F-15 D,2130.0,2140.0,claystone,100.0,interpreted
+NO 15/9-F-15 D,2130.0,2160.0,claystone,100.0,cuttings
+NO 15/9-F-15 D,2140.0,2150.0,claystone,100.0,interpreted
+NO 15/9-F-15 D,2150.0,2160.0,claystone,100.0,interpreted
+NO 15/9-F-15 D,2160.0,2177.4,claystone,100.0,interpreted
+NO 15/9-F-15 D,2160.0,2190.0,claystone,100.0,cuttings
+NO 15/9-F-15 D,2160.0,2190.0,sandstone,10.0,cuttings
+NO 15/9-F-15 D,2177.4,2178.7,claystone,100.0,interpreted
+NO 15/9-F-15 D,2178.7,2190.0,claystone,100.0,interpreted
+NO 15/9-F-15 D,2190.0,2220.0,dolomite,15.0,cuttings
+NO 15/9-F-15 D,2190.0,2220.0,claystone,85.0,cuttings
+NO 15/9-F-15 D,2190.0,2190.2,claystone,100.0,interpreted
+NO 15/9-F-15 D,2190.2,2190.7,dolomite,100.0,interpreted
+NO 15/9-F-15 D,2190.7,2200.0,claystone,100.0,interpreted
+NO 15/9-F-15 D,2200.0,2202.3,claystone,100.0,interpreted
+NO 15/9-F-15 D,2202.3,2202.8,dolomite,100.0,interpreted
+NO 15/9-F-15 D,2202.8,2205.2,claystone,100.0,interpreted
+NO 15/9-F-15 D,2205.2,2205.7,dolomite,100.0,interpreted
+NO 15/9-F-15 D,2205.7,2207.0,claystone,100.0,interpreted
+NO 15/9-F-15 D,2207.0,2207.5,dolomite,100.0,interpreted
+NO 15/9-F-15 D,2207.5,2214.9,claystone,100.0,interpreted
+NO 15/9-F-15 D,2214.9,2216.9,dolomite,100.0,interpreted
+NO 15/9-F-15 D,2216.9,2234.1,claystone,100.0,interpreted
+NO 15/9-F-15 D,2220.0,2234.0,sandstone,90.0,cuttings
+NO 15/9-F-15 D,2220.0,2234.0,claystone,100.0,cuttings
+NO 15/9-F-15 D,2234.0,2250.0,sandstone,100.0,cuttings
+NO 15/9-F-15 D,2234.0,2250.0,sandstone,90.0,cuttings
+NO 15/9-F-15 D,2234.1,2237.0,sandstone,100.0,interpreted
+NO 15/9-F-15 D,2237.0,2238.2,sandstone,100.0,interpreted
+NO 15/9-F-15 D,2238.2,2250.1,sandstone,100.0,interpreted
+NO 15/9-F-15 D,2250.0,2265.0,sandstone,100.0,cuttings
+NO 15/9-F-15 D,2250.0,2265.0,sandstone,90.0,cuttings
+NO 15/9-F-15 D,2250.1,2260.0,sandstone,100.0,interpreted
+NO 15/9-F-15 D,2260.0,2269.9,sandstone,100.0,interpreted
+NO 15/9-F-15 D,2265.0,2280.0,sandstone,90.0,cuttings
+NO 15/9-F-15 D,2265.0,2280.0,claystone,10.0,cuttings
+NO 15/9-F-15 D,2269.9,2279.8,sandstone,100.0,interpreted
+NO 15/9-F-15 D,2279.8,2289.7,sandstone,100.0,interpreted
+NO 15/9-F-15 D,2280.0,2315.0,sandstone,90.0,cuttings
+NO 15/9-F-15 D,2280.0,2315.0,claystone,10.0,cuttings
+NO 15/9-F-15 D,2289.7,2299.6,sandstone,100.0,interpreted
+NO 15/9-F-15 D,2299.6,2314.9,sandstone,100.0,interpreted
+NO 15/9-F-15 D,2314.9,2319.4,claystone,100.0,interpreted
+NO 15/9-F-15 D,2315.0,2340.0,claystone,100.0,cuttings
+NO 15/9-F-15 D,2319.4,2329.3,claystone,100.0,interpreted
+NO 15/9-F-15 D,2329.3,2339.2,claystone,100.0,interpreted
+NO 15/9-F-15 D,2339.2,2349.1,claystone,100.0,interpreted
+NO 15/9-F-15 D,2340.0,2370.0,claystone,0.0,cuttings
+NO 15/9-F-15 D,2340.0,2370.0,claystone,100.0,cuttings
+NO 15/9-F-15 D,2349.1,2359.0,claystone,100.0,interpreted
+NO 15/9-F-15 D,2359.0,2368.9,claystone,100.0,interpreted
+NO 15/9-F-15 D,2368.9,2378.8,claystone,100.0,interpreted
+NO 15/9-F-15 D,2370.0,2400.0,claystone,80.0,cuttings
+NO 15/9-F-15 D,2370.0,2400.0,claystone,100.0,cuttings
+NO 15/9-F-15 D,2378.8,2387.0,claystone,100.0,interpreted
+NO 15/9-F-15 D,2387.0,2388.3,claystone,100.0,interpreted
+NO 15/9-F-15 D,2388.3,2391.2,claystone,100.0,interpreted
+NO 15/9-F-15 D,2391.2,2405.9,claystone,100.0,interpreted
+NO 15/9-F-15 D,2400.0,2430.0,limestone,5.0,cuttings
+NO 15/9-F-15 D,2400.0,2430.0,claystone,95.0,cuttings
+NO 15/9-F-15 D,2405.9,2407.1,limestone,100.0,interpreted
+NO 15/9-F-15 D,2407.1,2419.6,claystone,100.0,interpreted
+NO 15/9-F-15 D,2419.6,2420.2,claystone,100.0,interpreted
+NO 15/9-F-15 D,2420.2,2421.3,limestone,100.0,interpreted
+NO 15/9-F-15 D,2421.3,2430.8,claystone,100.0,interpreted
+NO 15/9-F-15 D,2430.0,2460.0,claystone,100.0,cuttings
+NO 15/9-F-15 D,2430.8,2432.1,limestone,100.0,interpreted
+NO 15/9-F-15 D,2432.1,2446.8,claystone,100.0,interpreted
+NO 15/9-F-15 D,2446.8,2448.0,limestone,100.0,interpreted
+NO 15/9-F-15 D,2448.0,2460.6,claystone,100.0,interpreted
+NO 15/9-F-15 D,2460.0,2490.0,claystone,100.0,cuttings
+NO 15/9-F-15 D,2460.6,2475.1,claystone,100.0,interpreted
+NO 15/9-F-15 D,2475.1,2489.9,claystone,100.0,interpreted
+NO 15/9-F-15 D,2489.9,2500.0,claystone,100.0,interpreted
+NO 15/9-F-15 D,2490.0,2520.0,claystone,100.0,cuttings
+NO 15/9-F-15 D,2500.0,2510.1,claystone,100.0,interpreted
+NO 15/9-F-15 D,2510.1,2520.2,claystone,100.0,interpreted
+NO 15/9-F-15 D,2520.0,2550.0,claystone,100.0,cuttings
+NO 15/9-F-15 D,2520.2,2530.3,claystone,100.0,interpreted
+NO 15/9-F-15 D,2530.3,2540.4,claystone,100.0,interpreted
+NO 15/9-F-15 D,2540.4,2550.5,claystone,100.0,interpreted
+NO 15/9-F-15 D,2550.0,2580.0,claystone,100.0,cuttings
+NO 15/9-F-15 D,2550.5,2560.0,claystone,100.0,interpreted
+NO 15/9-F-15 D,2560.0,2569.5,claystone,100.0,interpreted
+NO 15/9-F-15 D,2569.5,2591.4,claystone,100.0,interpreted
+NO 15/9-F-15 D,2579.0,2590.8,claystone,100.0,interpreted
+NO 15/9-F-15 D,2580.0,2610.0,sandstone,10.0,cuttings
+NO 15/9-F-15 D,2580.0,2610.0,claystone,85.0,cuttings
+NO 15/9-F-15 D,2580.0,2610.0,limestone,5.0,cuttings
+NO 15/9-F-15 D,2591.4,2591.9,limestone,100.0,interpreted
+NO 15/9-F-15 D,2591.9,2594.5,claystone,100.0,interpreted
+NO 15/9-F-15 D,2594.3,2595.4,limestone,100.0,interpreted
+NO 15/9-F-15 D,2594.5,2595.0,limestone,100.0,interpreted
+NO 15/9-F-15 D,2595.0,2598.6,claystone,100.0,interpreted
+NO 15/9-F-15 D,2595.4,2601.3,claystone,100.0,interpreted
+NO 15/9-F-15 D,2598.6,2599.1,sandstone,100.0,interpreted
+NO 15/9-F-15 D,2599.1,2601.3,claystone,100.0,interpreted
+NO 15/9-F-15 D,2601.3,2606.8,claystone,100.0,interpreted
+NO 15/9-F-15 D,2602.5,2605.3,claystone,100.0,interpreted
+NO 15/9-F-15 D,2605.3,2606.6,sandstone,100.0,interpreted
+NO 15/9-F-15 D,2606.6,2617.9,claystone,100.0,interpreted
+NO 15/9-F-15 D,2606.8,2607.7,claystone,100.0,interpreted
+NO 15/9-F-15 D,2607.7,2608.2,sandstone,100.0,interpreted
+NO 15/9-F-15 D,2609.3,2609.8,sandstone,100.0,interpreted
+NO 15/9-F-15 D,2609.8,3290.0,claystone,100.0,interpreted
+NO 15/9-F-15 D,2610.0,2618.0,sandstone,5.0,cuttings
+NO 15/9-F-15 D,2610.0,2618.0,limestone,10.0,cuttings
+NO 15/9-F-15 D,2610.0,2618.0,claystone,85.0,cuttings
+NO 15/9-F-15 D,2618.0,3290.0,claystone,100.0,cuttings
+NO 15/9-F-15 D,2618.0,3290.0,claystone,70.0,cuttings
+NO 15/9-F-15 D,3290.0,3300.0,claystone,100.0,interpreted
+NO 15/9-F-15 D,3290.0,3300.0,claystone,100.0,cuttings
+NO 15/9-F-15 D,3300.0,3330.0,claystone,10.0,cuttings
+NO 15/9-F-15 D,3300.0,3330.0,marl,90.0,cuttings
+NO 15/9-F-15 D,3300.0,3303.4,marl,100.0,interpreted
+NO 15/9-F-15 D,3303.4,3304.7,marl,100.0,interpreted
+NO 15/9-F-15 D,3304.7,3311.2,marl,100.0,interpreted
+NO 15/9-F-15 D,3311.2,3312.3,marl,100.0,interpreted
+NO 15/9-F-15 D,3312.3,3330.0,marl,100.0,interpreted
+NO 15/9-F-15 D,3330.0,3360.0,marl,100.0,interpreted
+NO 15/9-F-15 D,3330.0,3360.0,marl,10.0,cuttings
+NO 15/9-F-15 D,3330.0,3360.0,marl,80.0,cuttings
+NO 15/9-F-15 D,3330.0,3360.0,claystone,10.0,cuttings
+NO 15/9-F-15 D,3360.0,3370.0,marl,100.0,interpreted
+NO 15/9-F-15 D,3360.0,3390.0,marl,70.0,cuttings
+NO 15/9-F-15 D,3360.0,3390.0,marl,10.0,cuttings
+NO 15/9-F-15 D,3360.0,3390.0,claystone,20.0,cuttings
+NO 15/9-F-15 D,3370.0,3371.9,claystone,100.0,interpreted
+NO 15/9-F-15 D,3371.9,3385.0,marl,100.0,interpreted
+NO 15/9-F-15 D,3385.0,3386.2,claystone,100.0,interpreted
+NO 15/9-F-15 D,3386.2,3390.0,marl,100.0,interpreted
+NO 15/9-F-15 D,3390.0,3420.0,marl,100.0,interpreted
+NO 15/9-F-15 D,3390.0,3420.0,marl,50.0,cuttings
+NO 15/9-F-15 D,3390.0,3420.0,marl,30.0,cuttings
+NO 15/9-F-15 D,3390.0,3420.0,claystone,20.0,cuttings
+NO 15/9-F-15 D,3420.0,3450.0,claystone,100.0,interpreted
+NO 15/9-F-15 D,3420.0,3450.0,claystone,95.0,cuttings
+NO 15/9-F-15 D,3420.0,3450.0,marl,5.0,cuttings
+NO 15/9-F-15 D,3450.0,3476.6,claystone,100.0,interpreted
+NO 15/9-F-15 D,3450.0,3480.0,dolomite,30.0,cuttings
+NO 15/9-F-15 D,3450.0,3480.0,claystone,70.0,cuttings
+NO 15/9-F-15 D,3476.6,3479.5,dolomite,100.0,interpreted
+NO 15/9-F-15 D,3479.5,3480.0,claystone,100.0,interpreted
+NO 15/9-F-15 D,3480.0,3510.0,sandstone,100.0,interpreted
+NO 15/9-F-15 D,3480.0,3510.0,sandstone,80.0,cuttings
+NO 15/9-F-15 D,3480.0,3510.0,sandstone,100.0,cuttings
+NO 15/9-F-15 D,3480.0,3510.0,claystone,100.0,interpreted
+NO 15/9-F-15 D,3510.0,3531.9,sandstone,100.0,interpreted
+NO 15/9-F-15 D,3510.0,3540.0,sandstone,100.0,cuttings
+NO 15/9-F-15 D,3531.9,3533.4,sandstone,100.0,interpreted
+NO 15/9-F-15 D,3533.4,3540.0,sandstone,100.0,interpreted
+NO 15/9-F-15 D,3540.0,3570.0,sandstone,40.0,cuttings
+NO 15/9-F-15 D,3540.0,3570.0,claystone,60.0,cuttings
+NO 15/9-F-15 D,3540.0,3570.0,sandstone,80.0,cuttings
+NO 15/9-F-15 D,3540.0,3570.0,claystone,20.0,cuttings
+NO 15/9-F-15 D,3540.0,3556.9,sandstone,100.0,interpreted
+NO 15/9-F-15 D,3556.9,3560.3,claystone,100.0,interpreted
+NO 15/9-F-15 D,3560.3,3570.0,sandstone,100.0,interpreted
+NO 15/9-F-15 D,3570.0,3600.0,claystone,20.0,cuttings
+NO 15/9-F-15 D,3570.0,3600.0,sandstone,80.0,cuttings
+NO 15/9-F-15 D,3570.0,3600.0,sandstone,20.0,cuttings
+NO 15/9-F-15 D,3570.0,3600.0,claystone,80.0,cuttings
+NO 15/9-F-15 D,3570.0,3600.0,claystone,100.0,interpreted
+NO 15/9-F-15 D,3570.0,3588.8,sandstone,100.0,interpreted
+NO 15/9-F-15 D,3588.8,3593.6,claystone,100.0,interpreted
+NO 15/9-F-15 D,3593.6,3600.2,sandstone,100.0,interpreted
+NO 15/9-F-15 D,3600.0,3630.0,sandstone,100.0,cuttings
+NO 15/9-F-15 D,3600.2,3600.8,sandstone,100.0,interpreted
+NO 15/9-F-15 D,3600.8,3602.3,claystone,100.0,interpreted
+NO 15/9-F-15 D,3602.3,3630.2,sandstone,100.0,interpreted
+NO 15/9-F-15 D,3630.0,3660.0,sandstone,100.0,cuttings
+NO 15/9-F-15 D,3630.2,3660.3,sandstone,100.0,interpreted
+NO 15/9-F-15 D,3660.0,3690.0,sandstone,100.0,cuttings
+NO 15/9-F-15 D,3660.3,3690.2,sandstone,100.0,interpreted
+NO 15/9-F-15 D,3690.0,3720.0,sandstone,100.0,cuttings
+NO 15/9-F-15 D,3690.2,3720.0,sandstone,100.0,interpreted
+NO 15/9-F-15 D,3720.0,3750.0,claystone,5.0,cuttings
+NO 15/9-F-15 D,3720.0,3750.0,sandstone,95.0,cuttings
+NO 15/9-F-15 D,3720.0,3750.0,sandstone,100.0,interpreted
+NO 15/9-F-15 D,3750.0,3780.0,sandstone,100.0,interpreted
+NO 15/9-F-15 D,3750.0,3780.0,claystone,20.0,cuttings
+NO 15/9-F-15 D,3750.0,3780.0,sandstone,80.0,cuttings
+NO 15/9-F-15 D,3780.0,3810.0,sandstone,100.0,interpreted
+NO 15/9-F-15 D,3780.0,3810.0,sandstone,95.0,cuttings
+NO 15/9-F-15 D,3780.0,3810.0,claystone,5.0,cuttings
+NO 15/9-F-15 D,3810.0,3840.0,sandstone,100.0,cuttings
+NO 15/9-F-15 D,3810.0,3840.0,sandstone,100.0,interpreted
+NO 15/9-F-15 D,3840.0,3870.0,sandstone,100.0,cuttings
+NO 15/9-F-15 D,3840.0,3870.0,sandstone,100.0,interpreted
+NO 15/9-F-15 D,3870.0,3900.0,sandstone,100.0,cuttings
+NO 15/9-F-15 D,3870.0,3900.0,sandstone,100.0,interpreted
+NO 15/9-F-15 D,3900.0,3930.0,sandstone,100.0,interpreted
+NO 15/9-F-15 D,3900.0,3930.0,sandstone,100.0,cuttings
+NO 15/9-F-15 D,3930.0,3960.0,claystone,100.0,interpreted
+NO 15/9-F-15 D,3930.0,3960.0,claystone,100.0,cuttings
+NO 15/9-F-15 D,3960.0,3990.0,claystone,100.0,interpreted
+NO 15/9-F-15 D,3960.0,3990.0,claystone,100.0,cuttings
+NO 15/9-F-15 D,3990.0,4020.0,claystone,40.0,cuttings
+NO 15/9-F-15 D,3990.0,4020.0,sandstone,60.0,cuttings
+NO 15/9-F-15 D,3990.0,4020.0,sandstone,100.0,interpreted
+NO 15/9-F-15 D,4020.0,4050.0,sandstone,100.0,interpreted
+NO 15/9-F-15 D,4020.0,4050.0,sandstone,70.0,cuttings
+NO 15/9-F-15 D,4020.0,4050.0,claystone,30.0,cuttings
+NO 15/9-F-15 D,4050.0,4080.0,sandstone,30.0,cuttings
+NO 15/9-F-15 D,4050.0,4080.0,claystone,70.0,cuttings
+NO 15/9-F-15 D,4050.0,4080.0,claystone,100.0,interpreted
+NO 15/9-F-15 D,4080.0,4110.0,claystone,40.0,cuttings
+NO 15/9-F-15 D,4080.0,4110.0,sandstone,60.0,cuttings
+NO 15/9-F-15 D,4080.0,4110.0,sandstone,100.0,interpreted
+NO 15/9-F-15 D,4110.0,4140.0,sandstone,100.0,interpreted
+NO 15/9-F-15 D,4110.0,4140.0,claystone,30.0,cuttings
+NO 15/9-F-15 D,4110.0,4140.0,sandstone,40.0,cuttings
+NO 15/9-F-15 D,4110.0,4140.0,limestone,30.0,cuttings
+NO 15/9-F-15 D,4110.0,4110.5,sandstone,100.0,interpreted
+NO 15/9-F-15 D,4110.5,4114.2,sandstone,100.0,interpreted
+NO 15/9-F-15 D,4114.2,4114.7,limestone,100.0,interpreted
+NO 15/9-F-15 D,4114.7,4116.7,sandstone,100.0,interpreted
+NO 15/9-F-15 D,4116.7,4135.1,sandstone,100.0,interpreted
+NO 15/9-F-15 D,4135.1,4135.6,limestone,100.0,interpreted
+NO 15/9-F-15 D,4135.6,4140.0,sandstone,100.0,interpreted
+NO 15/9-F-15 D,4140.0,4170.0,sandstone,100.0,interpreted
+NO 15/9-F-15 D,4140.0,4170.0,sandstone,100.0,cuttings
+NO 15/9-F-15 D,4170.0,4200.0,sandstone,100.0,cuttings
+NO 15/9-F-15 D,4170.0,4200.0,sandstone,100.0,interpreted
+NO 15/9-F-15 D,4200.0,4230.0,no sample,0.0,cuttings
+NO 15/9-F-15 D,4200.0,4230.0,sandstone,100.0,cuttings
+NO 15/9-F-15 D,4200.0,4230.0,sandstone,100.0,interpreted
+NO 15/9-F-15 D,4230.0,4260.0,sandstone,100.0,cuttings
+NO 15/9-F-15 D,4230.0,4260.0,sandstone,100.0,interpreted
+NO 15/9-F-15 D,4260.0,4290.0,sandstone,100.0,interpreted
+NO 15/9-F-15 D,4260.0,4290.0,sandstone,100.0,cuttings
+NO 15/9-F-15 D,4290.0,4320.0,sandstone,100.0,cuttings
+NO 15/9-F-15 D,4290.0,4320.0,sandstone,100.0,interpreted
+NO 15/9-F-15 D,4320.0,4350.0,sandstone,100.0,cuttings
+NO 15/9-F-15 D,4320.0,4350.0,sandstone,100.0,interpreted
+NO 15/9-F-15 D,4350.0,4380.0,sandstone,100.0,interpreted
+NO 15/9-F-15 D,4350.0,4380.0,sandstone,100.0,cuttings
+NO 15/9-F-15 D,4380.0,4410.0,sandstone,100.0,interpreted
+NO 15/9-F-15 D,4380.0,4410.0,sandstone,100.0,cuttings
+NO 15/9-F-15 D,4410.0,4440.0,sandstone,100.0,interpreted
+NO 15/9-F-15 D,4410.0,4440.0,sandstone,100.0,cuttings
+NO 15/9-F-15 D,4440.0,4470.0,sandstone,100.0,interpreted
+NO 15/9-F-15 D,4440.0,4470.0,sandstone,100.0,cuttings
+NO 15/9-F-15 D,4470.0,4500.0,sandstone,100.0,interpreted
+NO 15/9-F-15 D,4470.0,4500.0,sandstone,100.0,cuttings
+NO 15/9-F-15 D,4500.0,4530.0,sandstone,100.0,interpreted
+NO 15/9-F-15 D,4500.0,4530.0,sandstone,100.0,cuttings
+NO 15/9-F-15 D,4530.0,4560.0,sandstone,100.0,interpreted
+NO 15/9-F-15 D,4530.0,4560.0,sandstone,100.0,cuttings
+NO 15/9-F-15 D,4540.0,4650.0,sandstone,100.0,cuttings
+NO 15/9-F-15 D,4560.0,4590.0,sandstone,100.0,interpreted
+NO 15/9-F-15 D,4560.0,4590.0,sandstone,100.0,cuttings
+NO 15/9-F-15 D,4590.0,4620.0,sandstone,100.0,cuttings
+NO 15/9-F-15 D,4590.0,4620.0,sandstone,100.0,interpreted
+NO 15/9-F-15 D,4620.0,4640.0,sandstone,100.0,interpreted
+NO 15/9-F-15 D,4620.0,4640.0,sandstone,100.0,cuttings
+NO 15/9-F-15 D,4640.0,4650.0,sandstone,100.0,interpreted
+NO 15/9-F-15 D,4650.0,4660.0,sandstone,100.0,interpreted
+NO 15/9-F-15 D,4650.0,4660.0,sandstone,100.0,cuttings
+NO 15/9-F-15 D,4660.0,4670.0,claystone,100.0,interpreted
+NO 15/9-F-15 D,4660.0,4670.0,claystone,100.0,cuttings
+NO 15/9-F-15 D,4670.0,4680.0,claystone,100.0,interpreted
+NO 15/9-F-15 D,4670.0,4680.0,claystone,100.0,cuttings
+NO 15/9-F-15 D,4680.0,4685.0,claystone,100.0,cuttings
+NO 15/9-F-15 D,4680.0,4685.0,claystone,100.0,interpreted

@@ -1,0 +1,22 @@
+modelo,ajuste,semente,slot_monitor,epoca,mae_monitor
+LSTM,treino inteiro,0,F-10,7,15.2
+LSTM,treino inteiro,1,F-10,3,14.49
+LSTM,treino inteiro,2,F-10,6,14.72
+LSTM,sem F-10,0,F-12,5,16.85
+LSTM,sem F-10,1,F-12,4,14.37
+LSTM,sem F-10,2,F-12,15,19.15
+LSTM,sem F-12,0,F-10,5,15.64
+LSTM,sem F-12,1,F-10,4,15.92
+LSTM,sem F-12,2,F-10,5,17.75
+LSTM,sem F-4,0,F-10,4,13.84
+LSTM,sem F-4,1,F-10,3,14.11
+LSTM,sem F-4,2,F-10,3,13.71
+LSTM,sem F-5,0,F-10,4,14.61
+LSTM,sem F-5,1,F-10,3,16.06
+LSTM,sem F-5,2,F-10,3,13.81
+LSTM,sem F-7,0,F-10,4,14.95
+LSTM,sem F-7,1,F-10,3,14.43
+LSTM,sem F-7,2,F-10,4,13.8
+LSTM,sem F-9,0,F-10,3,13.97
+LSTM,sem F-9,1,F-10,4,14.69
+LSTM,sem F-9,2,F-10,5,14.14

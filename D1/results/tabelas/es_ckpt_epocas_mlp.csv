@@ -1,0 +1,22 @@
+modelo,ajuste,semente,slot_monitor,epoca,mae_monitor
+MLP,treino inteiro,0,F-10,1,20.55
+MLP,treino inteiro,1,F-10,1,19.43
+MLP,treino inteiro,2,F-10,1,19.31
+MLP,sem F-10,0,F-12,2,22.33
+MLP,sem F-10,1,F-12,2,22.4
+MLP,sem F-10,2,F-12,2,22.42
+MLP,sem F-12,0,F-10,2,18.88
+MLP,sem F-12,1,F-10,2,16.91
+MLP,sem F-12,2,F-10,2,18.4
+MLP,sem F-4,0,F-10,1,22.89
+MLP,sem F-4,1,F-10,1,22.31
+MLP,sem F-4,2,F-10,1,20.85
+MLP,sem F-5,0,F-10,1,22.15
+MLP,sem F-5,1,F-10,1,21.68
+MLP,sem F-5,2,F-10,1,20.38
+MLP,sem F-7,0,F-10,1,22.29
+MLP,sem F-7,1,F-10,1,21.4
+MLP,sem F-7,2,F-10,1,20.43
+MLP,sem F-9,0,F-10,1,23.65
+MLP,sem F-9,1,F-10,1,23.12
+MLP,sem F-9,2,F-10,1,22.02

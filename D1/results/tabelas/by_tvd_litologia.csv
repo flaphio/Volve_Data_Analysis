@@ -1,0 +1,10 @@
+modelo,conjunto,MAE,n
+BY_fase_MD,novo_regime,8.39105782979747,22980
+BY_fase_MD,teste_comum,10.440350375009977,8085
+BY_fase_MD,treino,16.584705029294422,13842
+BY_fase_TVD,novo_regime,8.939024730235719,22980
+BY_fase_TVD,teste_comum,10.002867742376624,8085
+BY_fase_TVD,treino,16.098851635867913,13842
+BY_fase_TVD_formacao,novo_regime,10.573127490247847,22980
+BY_fase_TVD_formacao,teste_comum,9.722886276620839,8085
+BY_fase_TVD_formacao,treino,18.71174107693605,13842

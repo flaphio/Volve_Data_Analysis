@@ -1,0 +1,22 @@
+modelo,ajuste,semente,slot_monitor,epoca,mae_monitor
+CNN,treino inteiro,0,F-10,1,24.07
+CNN,treino inteiro,1,F-10,1,35.08
+CNN,treino inteiro,2,F-10,1,23.87
+CNN,sem F-10,0,F-12,11,19.5
+CNN,sem F-10,1,F-12,8,20.33
+CNN,sem F-10,2,F-12,12,20.25
+CNN,sem F-12,0,F-10,2,25.6
+CNN,sem F-12,1,F-10,1,25.22
+CNN,sem F-12,2,F-10,2,22.65
+CNN,sem F-4,0,F-10,1,22.52
+CNN,sem F-4,1,F-10,1,19.0
+CNN,sem F-4,2,F-10,1,25.38
+CNN,sem F-5,0,F-10,1,22.61
+CNN,sem F-5,1,F-10,1,19.52
+CNN,sem F-5,2,F-10,1,25.18
+CNN,sem F-7,0,F-10,1,21.06
+CNN,sem F-7,1,F-10,1,17.12
+CNN,sem F-7,2,F-10,1,25.05
+CNN,sem F-9,0,F-10,1,23.93
+CNN,sem F-9,1,F-10,1,21.32
+CNN,sem F-9,2,F-10,1,25.67

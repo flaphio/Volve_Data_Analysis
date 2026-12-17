@@ -26,7 +26,10 @@ Aba `Daily Production Data` de `Volve production data.xlsx` (Equinor): 15.634 re
 
 | Arquivo | O que faz |
 |---|---|
-| `notebooks/01_conectividade_crm_xai.ipynb` | notebook único do D3, etapas 1 a 7, com as saídas da última execução |
+| `notebooks/01_conectividade_crm_xai.ipynb` | primeira versão do notebook do D3, etapas 1 a 7 |
+| `notebooks/02_d17_execucao_completa.ipynb` | execução completa mais recente (d17): etapas 1 a 12, com LOPO, SHAP e LIME, robustez multi-horizonte e walk-forward |
+| `docs/relatorio/relatorio_D3_colab.ipynb` | relatório executável do D3 no Colab, etapa por etapa |
+| `docs/relatorio/relatorio_D3_v1.pdf` | relatório do D3, versão 1 (dezembro de 2026) |
 
 A versão de 04/11 (script de inspeção `notebooks/01_inspecao_dados_producao.py`, CRM mensal `notebooks/02_crm_yousef2006.ipynb` e seus resultados em `results/`) foi substituída por este notebook em 30/11 e continua no histórico do Git (commit `2c9bf90`).
 
