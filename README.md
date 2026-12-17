@@ -8,7 +8,7 @@ Pergunta do bloco: **o ML ganha do modelo físico, e o XAI recupera a física?**
 
 | Trabalho | Aluno | Modelo físico | ML | Híbrido | Pasta |
 |---|---|---|---|---|---|
-| D1 Taxa de penetração (ROP) | Francisco Flavio Borges de Carvalho | Bourgoyne-Young e MSE de Teale | Random Forest, XGBoost, MLP, LSTM | ML sobre o resíduo de B-Y | [`D1/`](D1/) |
+| D1 Taxa de penetração (ROP) | Francisco Flavio Borges de Carvalho | Bourgoyne-Young | Ridge, KNN, Random Forest, XGBoost, MLP, LSTM, CNN 1D | ML sobre o resíduo de B-Y | [`D1/`](D1/) |
 | D2 Previsão de produção | Gleidson Henrique Brito de Souza | Declínio de Arps | Ridge, XGBoost, LSTM, TCN | ML sobre o resíduo de Arps | [`D2/`](D2/) |
 | D3 Conectividade injetor-produtor | José Pedro da Rocha dos Santos | CRM (capacitância e resistência) | Ridge, XGBoost, LSTM | Ridge e gradient boosting ponderados | [`D3/`](D3/) |
 
@@ -30,7 +30,7 @@ Fonte: Volve Data Village, https://equinor.com/energy/volve-data-sharing (descri
 
 ## Recorte comum e partições
 
-A unidade de separação nos três trabalhos é o **poço físico (slot)**: sidetracks do mesmo slot ficam sempre do mesmo lado (treino ou teste). A tabela [`compartilhado/splits/pocos_bloco_d.csv`](compartilhado/splits/pocos_bloco_d.csv) lista o papel de cada poço em cada trabalho.
+No D1, treino e teste são separados por **slot de perfuração**. Os dois conjuntos de teste contêm trajetórias do slot F-15, que fica fora do treino. D2 e D3 usam divisão temporal nas análises preditivas. A tabela [`compartilhado/splits/pocos_bloco_d.csv`](compartilhado/splits/pocos_bloco_d.csv) lista o papel de cada poço em cada trabalho.
 
 **Proposta em discussão:** F-14 e F-15 D como poços de teste comuns do bloco, porque aparecem nos dados de perfuração e nos de produção. Assim a figura do artigo mostra o mesmo poço em D1, D2 e D3.
 
@@ -39,7 +39,7 @@ Dentro dessa regra, cada trabalho segue a validação que o documento da discipl
 ## Métricas e figuras comuns
 
 - Regressão: RMSE e MAPE em todos os trabalhos (pedidos pelo documento da disciplina), mais MAE e R², por poço e no total. D1 decide pelo MAE; D2 acrescenta o erro na produção acumulada. A divisão aleatória também é reportada, para medir o otimismo que ela produz.
-- Incerteza: intervalo P10 a P90.
+- Incerteza: D1 usa P05–P95 (90% nominal). D2 e D3 usam P10–P90 (80% nominal).
 - Figuras: matplotlib, largura de 1 coluna (8,5 cm) ou 2 colunas (17,5 cm), fonte de 8 pt, PNG a 300 dpi, mesmas cores para modelo físico, ML e híbrido nos três trabalhos.
 
 ## Estrutura
@@ -56,7 +56,7 @@ dados/                    dados de produção do Volve (D2, D3), dados derivados
 docs/                     auditoria e galeria de resultados de 04/11
 docs/apresentacoes/       apresentação final do bloco e apresentações de D1, D2 e D3
 docs/artigo/              artigo do bloco, texto conjunto de D1, D2 e D3 (Computers & Geosciences, cas-sc): LaTeX, PDF, Word, figuras, cover letter e highlights
-D1/                       taxa de penetração (ROP)
+D1/                       taxa de penetração (ROP), relatório individual e Colab
 D2/                       previsão de produção
 D3/                       conectividade injetor-produtor
 ```

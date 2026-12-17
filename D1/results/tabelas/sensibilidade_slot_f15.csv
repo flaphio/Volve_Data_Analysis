@@ -1,0 +1,5 @@
+conjunto,escopo,n,BY_fase,XGB,H_XGB,H_Ridge
+teste_comum,todos,8085,10.4404,11.9158,11.0116,10.2458
+teste_comum,sem_F15,2793,13.1199,17.5746,13.8193,13.4694
+novo_regime,todos,22980,8.3911,10.7056,11.2067,8.5007
+novo_regime,sem_F15,20832,8.3512,10.9867,11.4628,8.4955

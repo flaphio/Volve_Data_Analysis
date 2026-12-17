@@ -39,18 +39,24 @@ Os números de cada etapa, as decisões e as limitações estão em `docs/diario
 
 Os dados do Volve pertencem a Equinor (operadora), ExxonMobil e Bayerngas (parceiras) e à Norwegian Petroleum Directorate (hoje Sodir), e são publicados pela Equinor ASA. Desde setembro de 2020 valem os termos da Equinor Open Data Licence, que substituiu a CC BY-NC-SA 4.0 original: uso livre para fins acadêmicos e de pesquisa, proibida a revenda e obrigatória a atribuição aos donos dos dados quando compartilhados. Os termos completos estão na página da Equinor acima e o texto que acompanha os arquivos está em `../dados/license.txt`. Os dados são fornecidos "como estão" e podem conter erros (este trabalho documenta alguns, no diário de bordo). Os arquivos em `dados/` são derivados do Volve e seguem a mesma licença; este repositório não tem fim comercial.
 
-Partição, sempre pelo slot inteiro: treino F-4, F-5, F-7, F-9 (com F-9 A), F-10, F-12; teste comum F-14 e F-15 (com F-15 A e F-15 S); novo regime F-1 (com A, B e C), F-11 (A, B e T2) e F-15 D. Em 27,5% da base a ROP foi fixada pelo sondador (coluna `rop_controlada`); esses trechos ficam fora do treino e a métrica principal é calculada sem eles.
+Partição por slot entre treino e teste: treino F-4, F-5, F-7, F-9 (com F-9 A), F-10, F-12; teste comum F-14 e F-15 (com F-15 A e F-15 S); novo regime F-1 (com A, B e C), F-11 (A, B e T2) e F-15 D. O slot F-15 está nos dois testes e fora do treino. Sem as trajetórias desse slot, o MAE de B-Y e XGBoost é de 13,12 e 17,57 m/h no teste comum e 8,35 e 10,99 m/h na campanha. O [CSV](results/tabelas/sensibilidade_slot_f15.csv) inclui os híbridos. Em 27,5% da base a ROP foi fixada pelo sondador (coluna `rop_controlada`); esses trechos ficam fora do treino e a métrica principal é calculada sem eles.
 
 ## Como rodar
 
 ```
-pip install -r requirements.txt
+cd D1
+python -m pip install -r requirements.txt
+python rodar_d1.py --conferir
 python rodar_d1.py
 ```
 
-`rodar_d1.py` executa os notebooks locais na ordem abaixo e confere os números principais. Tempo total de cerca de 40 minutos num notebook comum, a maior parte nos notebooks 09b, 10b, 11 e 13. Os notebooks 00 a 05a só rodam no Databricks e não precisam ser refeitos, porque o que eles exportam está em `dados/`.
+`--conferir` verifica as tabelas do repositório. A execução completa refaz os resultados, as análises de sensibilidade e as figuras e pode levar cerca de 40 min ou mais, dependendo da máquina. Requer Python 3.10 ou mais recente. Os notebooks de importação dos arquivos brutos do Volve usam Databricks. A execução local começa com as entradas derivadas versionadas em `dados/`.
 
-Ordem: 10, 05b, 06, 07, 08, 09, 09b, 10b, 11, 11b, 12, 12b, 12c, 13, 14, 15; no fim, `docs/figuras_d1.py` refaz as figuras em inglês. O 10 vem primeiro porque clona o USROP, cujo diâmetro de broca o 06 usa.
+O `requirements.txt` fixa XGBoost 2.1.4 e scikit-learn 1.7.2. Essas versões reproduzem os MAEs publicados do XGBoost. Versões mais novas podem mudar os resultados das árvores.
+
+O notebook 10 vem primeiro porque baixa o USROP, que também fornece diâmetros de referência para o notebook 06. Para rodar sem baixar de novo, coloque os sete arquivos `USROP_A*.csv` do [USROP](https://github.com/AndrzejTunkiel/USROP/tree/master/Code) em `dados_externos/USROP/` ou `dados_externos/USROP/Code/`. A [ordem completa](rodar_d1.py) inclui 08b, 08c, 11c e a sensibilidade do slot F-15.
+
+[Relatório em inglês (PDF)](docs/relatorio/relatorio_D1.pdf) · [Fonte LaTeX](docs/relatorio/latex/relatorio_D1.tex) · [Passo a passo no Colab](https://colab.research.google.com/github/flaphio/Volve_Data_Analysis/blob/main/D1/docs/relatorio/relatorio_D1_colab.ipynb)
 
 ## Conteúdo
 
@@ -68,20 +74,23 @@ Ordem: 10, 05b, 06, 07, 08, 09, 09b, 10b, 11, 11b, 12, 12b, 12c, 13, 14, 15; no 
 | `06_base_modelagem` | diâmetro por bin, ROP controlada, partição e base final | local | `base_d1.csv.gz`, `particao_d1.csv`, figura 02 |
 | `07_exploratoria_regimes` | descritiva, correlações, PCA, MSE, regimes | local | figuras 03 a 08 |
 | `08_bourgoyne_young` | B-Y reduzido em três versões | local | `by_*.csv`, `pred_by.csv.gz`, figura 10 |
+| `08b_tvd_litologia.py` / `08c_by_litologia_lis.py` | sensibilidade de B-Y a TVD, formação e litologia LIS | local | `by_tvd_litologia.csv`, `by_litologia_lis.csv` |
 | `09_ml_classico` | Ridge, KNN, RF, XGBoost; otimismo da divisão aleatória | local | `ml_*.csv`, `pred_ml.csv.gz`, figuras 11 e 12 |
 | `09b_busca_hiperparametros` | busca aninhada por slot para RF e XGBoost (cerca de 15 min) | local | `busca_hiperparametros_*.csv` |
 | `10_usrop_reproducao` | reprodução do cenário All for One de Tunkiel et al. (2021) | local ou Databricks | `usrop_all_for_one.csv`, figura 09 |
 | `10b_usrop_modelos` | B-Y, XGBoost e híbrido no USROP; vazamentos do benchmark (cerca de 4 min) | local | `usrop_*.csv`, figuras 14 e 15 |
 | `11_deep_learning` | MLP e LSTM, ensemble de 3 sementes (cerca de 7 min) | local | `dl_metricas.csv`, `pred_dl.csv.gz` |
 | `11b_cnn1d.py` | CNN 1D na mesma janela de 20 m da LSTM, ensemble de 3 sementes (cerca de 3 min) | local | `pred_cnn.csv.gz`, `cnn_metricas.csv` |
+| `11c_parada_antecipada.py` | sensibilidade de MLP, LSTM e CNN à parada antecipada | local | `es_ckpt_metricas_*.csv` |
 | `12_hibrido` | B-Y corrigido por ML no resíduo; comparação de todos os modelos | local | `comparacao_*.csv`, `pred_hibrido.csv.gz`, figura 13 |
 | `12c_hibridos_variantes.py` | outros híbridos sem vazamento (encolhimento, corretor só de operação) e versão em tempo real; escolha só na validação (cerca de 1 min) | local | `hibridos_variantes.csv` |
 | `12b_escolha_do_modelo.py` | escolha do modelo que segue, só pela validação com slot de fora; bootstrap por slot | local | `escolha_modelo_*.csv` |
+| `12d_sensibilidade_slot_f15.py` | compara o MAE dos testes com e sem as trajetórias do slot F-15 | local | `sensibilidade_slot_f15.csv` |
 | `13_transferencia` | curva de transferência por poço e por fase, bootstrap, peso (cerca de 5 min) | local | `transferencia_*.csv`, figura 16 |
 | `14_xai` | SHAP, permutação, dependência parcial, extrapolação, nível versus forma | local | `xai_*.csv`, figuras 17 e 18 |
 | `15_incerteza` | intervalos de 90% e cobertura | local | `incerteza_cobertura.csv`, `pred_intervalos.csv.gz`, figura 19 |
 
-Pastas: `notebooks/`, `results/figuras/` (numeradas na ordem da apresentação), `results/tabelas/`, `docs/diario_de_bordo.md` e `docs/relatorio/` (relatório em inglês, PDF, Word e fonte LaTeX). Todas as figuras do relatório, do artigo do bloco e dos slides estão em inglês e com fontes grandes, geradas por `docs/figuras_d1.py` em `results/figures_en/` (e, com `D1_SLIDES=1`, em `results/figures_en_slides/`, versões para os slides); o script copia as figuras para `docs/relatorio/figuras` e `../docs/artigo/figs`. Os dados intermediários ficam em `dados/`. O USROP é clonado pelo notebook 10 em `dados_externos/`, fora do Git.
+Pastas: `notebooks/`, `results/figuras/` (numeradas na ordem da apresentação), `results/tabelas/`, `docs/diario_de_bordo.md` e `docs/relatorio/` (relatório em inglês, PDF, Word e fonte LaTeX). Todas as figuras do relatório, do artigo do bloco e dos slides estão em inglês e com fontes grandes, geradas por `docs/figuras_d1_artigo.py` em `results/figures_artigo/` (ou, com `D1_SLIDES=1`, em `results/figures_en_slides/`); o script copia as figuras para `docs/relatorio/figuras` e `../docs/artigo/figs`. Os dados intermediários ficam em `dados/`. O USROP é clonado pelo notebook 10 em `dados_externos/`, fora do Git.
 
 ## Limitações
 

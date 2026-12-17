@@ -266,7 +266,8 @@ axs[0].legend(loc="upper center", bbox_to_anchor=(1.0, -0.17), ncol=2, frameon=F
 fig.tight_layout(); fig.subplots_adjust(wspace=0.08); save(fig, "fig_coverage.png")
 
 if SLIDES:
-    raise SystemExit("slide figures ok")
+    print("slide figures ok")
+    raise SystemExit(0)
 # copies ------------------------------------------------------------------------------------------
 REL.mkdir(parents=True, exist_ok=True)
 for src, dst in [("fig_rop_profiles", "fig1_rop_profiles"), ("fig_regimes", "fig2_regimes"),
