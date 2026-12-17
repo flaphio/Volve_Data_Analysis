@@ -1,6 +1,6 @@
 # D1 Taxa de penetração (ROP): Bourgoyne-Young versus ML versus híbrido
 
-Responsável: Francisco Flavio de Brito Borges. Bloco D (campo de Volve), PPGGF0123, UFPA, 2026.2.
+Responsável: Francisco Flavio Borges de Carvalho. Bloco D (campo de Volve), PPGGF0123, UFPA, 2026.2.
 
 ## Pergunta
 

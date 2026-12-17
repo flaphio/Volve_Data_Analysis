@@ -3,8 +3,9 @@ message: "If you use this code or its results, please cite it as below, and also
 title: "Block D: physics-based, data-driven and hybrid models on the open Volve field data (PPGGF0123, UFPA, 2026.2)"
 type: software
 authors:
-  - family-names: Borges
-    given-names: Francisco Flavio de Brito
+  - family-names: Carvalho
+    given-names: Francisco Flavio Borges de
+    orcid: "https://orcid.org/0009-0005-9633-5749"
     affiliation: "Programa de Pós-Graduação em Geofísica (CPGf), Universidade Federal do Pará"
   - family-names: Souza
     given-names: Gleidson Henrique Brito de

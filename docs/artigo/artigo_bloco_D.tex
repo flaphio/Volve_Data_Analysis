@@ -15,11 +15,11 @@
 \begin{document}
 \let\WriteBookmarks\relax
 \shorttitle{Physics-based, data-driven and hybrid models on the Volve field}
-\shortauthors{F.F.B. Borges et al.}
+\shortauthors{F.F.B. Carvalho et al.}
 
 \title[mode = title]{Physics-based, data-driven and hybrid models for drilling and reservoir problems on the Volve field}
 
-\author[1]{Francisco Flavio de Brito Borges}[orcid=0000-0000-0000-0000]
+\author[1]{Francisco Flavio Borges de Carvalho}[orcid=0009-0005-9633-5749]
 \cormark[1]
 \credit{Conceptualization, Methodology, Software, Formal analysis, Visualization, Writing of D1 and of the manuscript}
 
@@ -31,7 +31,7 @@
 
 \address[1]{Programa de P\'os-Gradua\c{c}\~ao em Geof\'isica (CPGf), Universidade Federal do Par\'a, Bel\'em, PA, Brazil}
 
-\cortext[1]{Corresponding author}
+\cortext[1]{Corresponding author. E-mail: fl4vioborges@gmail.com}
 
 \begin{abstract}
 Machine learning (ML) is often reported to outperform physical models in drilling and reservoir engineering, mostly when tested on random splits of samples. We compare physical, data-driven and hybrid models on three problems of the Volve field under a common protocol, with test data separated by well or by time. D1 predicts the rate of penetration (ROP) with the Bourgoyne-Young model, seven ML models and residual hybrids, leaving well slots out. D2 forecasts the oil rate of well F-1 C with Arps decline curves, Ridge, XGBoost, LSTM, TCN and hybrids up to 60 days ahead. D3 compares capacitance-resistance model (CRM) gains with the importance of injectors in Ridge and gradient boosting. In D1, Bourgoyne-Young per hole section had a mean absolute error of 10.44 m/h on the common test wells and 8.39 m/h on a later campaign, against 11.92 and 10.71 m/h for XGBoost, the model selected among thirteen candidates by slot-out validation. In D2, XGBoost had the lowest one-step RMSE (61.88 against 94.61 m$^3$/d for hyperbolic Arps) and, with the observed operational inputs of each future day, the lowest RMSE from 7 to 60 days. In D3, the dominant injector agreed with the CRM in 3 of 5 producers for Ridge and 2 of 4 for gradient boosting (permutation importance), and in none with SHAP. Random splits reduced the error of tree models by 68 to 74\% in D1 and by 59\% in D3. The comparison depended on the problem and on the validation scheme.
@@ -60,7 +60,7 @@ Volve field \sep Rate of penetration \sep Production forecasting \sep Capacitanc
 
 Data science and ML are now applied across exploration, drilling, production and reservoir management \citep{tariq2021}. In each of these areas a physical or empirical model already exists and serves as reference: the Bourgoyne-Young equation for the rate of penetration (ROP) \citep{bourgoyne1974}, decline curves for production \citep{arps1945}, and the capacitance-resistance model (CRM) for the connectivity between injectors and producers \citep{albertoni2003,yousef2006,sayarpour2009}. Hybrid approaches combine both, either by learning the residual of the physical model or by placing physical knowledge in the learning problem \citep{karpatne2017,willard2023}.
 
-For ROP, reviews describe a fast growth of ML models with high reported accuracy \citep{barbosa2019,ma2026}. Recent studies report test coefficients of determination between 0.88 and 0.99 with random or k-fold splits of samples \citep{huang2025,ma2025,elgaddafi2025,magzoub2026}, and hybrid models have been ranked by five-fold cross-validation \citep{ren2023} and by residual modelling over a modified Bourgoyne-Young model \citep{jiao2024}. Physics-informed networks and transfer learning have been used to adapt models to new blocks and wells \citep{he2026,pacis2023}, and quantile networks have been tested on well sections excluded from training \citep{ambrus2025}. A public benchmark of seven Volve wells was created so that ROP results could be compared \citep{tunkiel2021}. Mechanical specific energy (MSE) describes the efficiency of rock removal \citep{teale1965,dupriest2005}.
+For ROP, reviews describe a fast growth of ML models with high reported accuracy \citep{barbosa2019,ma2026}. Earlier comparisons between analytical ROP models and ML used data from nearby wells \citep{hegde2017} and retrained both kinds of model continuously while drilling \citep{soares2018}. Recent studies report test coefficients of determination between 0.88 and 0.99 with random or k-fold splits of samples \citep{huang2025,ma2025,elgaddafi2025,magzoub2026}, and hybrid models have been ranked by five-fold cross-validation \citep{ren2023} and by residual modelling over a modified Bourgoyne-Young model \citep{jiao2024}. Physics-informed networks and transfer learning have been used to adapt models to new blocks and wells \citep{he2026,pacis2023}, and quantile networks have been tested on well sections excluded from training \citep{ambrus2025}. A public benchmark of seven Volve wells was created so that ROP results could be compared \citep{tunkiel2021}. Mechanical specific energy (MSE) describes the efficiency of rock removal \citep{teale1965,dupriest2005}.
 
 For production, ML models have been applied to Volve wells with metaheuristic optimization \citep{ng2022} and with hybrid XGBoost and LSTM models \citep{abed2026}, and neural networks with time-series approaches \citep{li2022} and recurrent auto-encoders with uncertainty quantification \citep{xiao2023} have been used for reservoir forecasting. For connectivity, interwell connectivity has been inferred with a simplified model \citep{liang2010} and before water breakthrough \citep{izgec2010}, the practical use of the CRM in waterflood optimization has been discussed \citep{simha2021}, ML has been applied to injector-producer dynamics \citep{nashed2026}, and a physics-informed graph network has been used for spatial-temporal production forecasting \citep{liu2023}.
 
@@ -344,7 +344,7 @@ The authors thank Equinor and the former Volve licence partners for releasing th
 
 Name of the code/library: Volve\_Data\_Analysis
 
-Contact: Francisco Flavio de Brito Borges, CPGf/UFPA, [e-mail]
+Contact: Francisco Flavio Borges de Carvalho, CPGf/UFPA, fl4vioborges@gmail.com
 
 Hardware requirements: a desktop computer (CPU) for the local steps; the steps that read the raw WITSML logs and the production spreadsheet from the Volve volume run on Databricks.
 

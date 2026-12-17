@@ -8,7 +8,7 @@ Pergunta do bloco: **o ML ganha do modelo físico, e o XAI recupera a física?**
 
 | Trabalho | Aluno | Modelo físico | ML | Híbrido | Pasta |
 |---|---|---|---|---|---|
-| D1 Taxa de penetração (ROP) | Francisco Flavio de Brito Borges | Bourgoyne-Young e MSE de Teale | Random Forest, XGBoost, MLP, LSTM | ML sobre o resíduo de B-Y | [`D1/`](D1/) |
+| D1 Taxa de penetração (ROP) | Francisco Flavio Borges de Carvalho | Bourgoyne-Young e MSE de Teale | Random Forest, XGBoost, MLP, LSTM | ML sobre o resíduo de B-Y | [`D1/`](D1/) |
 | D2 Previsão de produção | Gleidson Henrique Brito de Souza | Declínio de Arps | Ridge, XGBoost, LSTM, TCN | ML sobre o resíduo de Arps | [`D2/`](D2/) |
 | D3 Conectividade injetor-produtor | José Pedro da Rocha dos Santos | CRM (capacitância e resistência) | Ridge, XGBoost, LSTM | Ridge e gradient boosting ponderados | [`D3/`](D3/) |
 
