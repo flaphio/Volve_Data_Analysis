@@ -6,7 +6,7 @@ Responsável: José Pedro da Rocha dos Santos
 
 A importância que o XAI atribui a cada injetor coincide com os ganhos de conectividade λ estimados pelo modelo de capacitância e resistência (CRM)?
 
-## Métodos
+## Métodos da análise original
 
 | Etapa | O que faz |
 |---|---|
@@ -26,8 +26,8 @@ Aba `Daily Production Data` de `Volve production data.xlsx` (Equinor): 15.634 re
 
 | Arquivo | O que faz |
 |---|---|
-| `notebooks/01_conectividade_crm_xai.ipynb` | primeira versão do notebook do D3, etapas 1 a 7 |
-| `notebooks/02_d17_execucao_completa.ipynb` | execução completa mais recente (d17): etapas 1 a 12, com LOPO, SHAP e LIME, robustez multi-horizonte e walk-forward |
+| [`d17.ipynb`](d17.ipynb) | notebook de exploração do D3 |
+| [`02_d17_execucao_completa.ipynb`](02_d17_execucao_completa.ipynb) | execução completa mais recente (d17): etapas 1 a 12, com LOPO, SHAP e LIME, robustez multi-horizonte e walk-forward |
 | `docs/relatorio/relatorio_D3_colab.ipynb` | relatório executável do D3 no Colab, etapa por etapa |
 | `docs/relatorio/relatorio_D3_v1.pdf` | relatório do D3, versão 1 (dezembro de 2026) |
 
@@ -37,18 +37,29 @@ A versão de 04/11 (script de inspeção `notebooks/01_inspecao_dados_producao.p
 
 No Databricks, com acesso ao catálogo `equinor_asa_volve_data_village`: importar o notebook e executar. As saídas de cada etapa (tabelas em CSV e XLSX, gráficos em PNG, relatórios em TXT e HTML) vão para pastas `etapa_01_...` a `etapa_07_...` dentro da pasta de resultados definida no início do notebook. XGBoost, PyTorch e SHAP são usados quando instalados; sem eles o notebook usa HistGradientBoosting e pula a LSTM e o SHAP.
 
-## Resultados (saídas do notebook, 30/11)
+## Resultados exploratórios do notebook de 30/11
 
 - Correlação com defasagem: as maiores são F-5 com F-14 (r = 0,60) e F-5 com F-12 (r = 0,58), ambas com defasagem zero; o F-11 tem r = 0,20 com o F-4 e 0,09 com o F-5.
 - CRM: maiores ganhos de F-5 para F-12 (λ = 0,359) e de F-4 para F-12 (0,282), seguidos de F-5 para F-14 (0,276) e F-4 para F-14 (0,189). Soma dos ganhos: 0,488 (F-4) e 0,663 (F-5), dentro da restrição. τ de 1 dia em quatro produtores e 6,48 dias no F-15 D; R² do ajuste de 0,375 (F-12), 0,378 (F-14) e abaixo de 0,031 nos demais. O F-5 ficou fora dos produtores por falta de observações completas.
 - Previsão do líquido (média dos produtores, 30% finais): RMSE de 1.021,8 m³/d na Ridge, 1.111,3 no gradient boosting e 1.175,5 na média do treino, todos com R² negativo. Na divisão aleatória o gradient boosting cai para 454,4 m³/d (59% abaixo da temporal).
 - XAI versus CRM: o injetor dominante da permutation importance coincide com o do CRM em 3 de 5 produtores na Ridge (F-12, F-14 e F-15 D) e em 2 de 4 no gradient boosting (F-1 C e F-12). Spearman agregado de 0,05 (Ridge) e −0,19 (gradient boosting).
 - Intervalos P10 a P90 (nominal de 80%): cobertura de 76% no F-1 C, 54% no F-14, 21% no F-12, 17% no F-15 D e 3% no F-11.
-- Apresentação: [`../docs/apresentacoes/D3_apresentacao.pptx`](../docs/apresentacoes/D3_apresentacao.pptx).
+- Apresentação individual histórica: [`../docs/apresentacoes/D3_apresentacao.pptx`](../docs/apresentacoes/D3_apresentacao.pptx).
+
+## Validação temporal da contribuição da injeção
+
+O CRM atualizado compara o efeito da injeção com dois controles, a persistência da vazão líquida e o mesmo CRM sem injeção. A análise usa a vazão líquida do dia anterior e os volumes injetados já observados. O XGBoost, com e sem injeção, é avaliado nas mesmas datas. Agrupam-se os valores SHAP de todas as defasagens de cada injetor. Os intervalos de MAE, ganho e atribuição usam blocos de 28 dias, com 200 reajustes do CRM por janela.
+
+Em duas janelas temporais disjuntas, sete recortes de poço e janela tinham amostra suficiente. Seis deram R² positivo para o CRM com injeção, mas nenhum teve redução de MAE validada frente aos dois controles. Os sete intervalos da diferença entre os ganhos de F-4 e F-5 incluem zero. A comparação CRM–SHAP ficou sem ordenação física validada com os dados disponíveis.
+
+- [Script](validar_conectividade.py), [métricas no teste](results/tabelas/validacao_crm_temporal.csv), [ganhos e SHAP](results/tabelas/validacao_crm_shap.csv) e [figura](results/figuras/validacao_crm_temporal.png).
+- Da raiz, após instalar as dependências, rode `python D3/validar_conectividade.py`.
+
+A [apresentação final do Bloco D](../docs/apresentacoes/apresentacao_final_bloco_D.pptx) apresenta a validação atualizada.
 
 ## Relatório
 
-Relatório individual em inglês, formato de artigo (Elsevier): [`docs/relatorio/relatorio_D3.pdf`](docs/relatorio/relatorio_D3.pdf), versão Word `relatorio_D3.docx` e fonte LaTeX em `docs/relatorio/latex/`. As figuras do relatório saem do próprio notebook: `docs/relatorio/scripts/rodar_notebook_local.py` executa o notebook fora do Databricks com a planilha de `../dados/` (sem XGBoost, como na execução original) e `gerar_figuras.py` grava as figuras em inglês em `docs/relatorio/figuras/`. Os modelos de árvore podem variar um pouco entre versões do scikit-learn; os números do relatório são os da execução de 30/11.
+Relatório individual em inglês, formato de artigo (Elsevier): [`docs/relatorio/relatorio_D3.pdf`](docs/relatorio/relatorio_D3.pdf), versão Word `relatorio_D3.docx` e fonte LaTeX em `docs/relatorio/latex/`. Os gráficos históricos usam a execução original do notebook e a figura de validação temporal vem do script acima.
 
 ## Origem
 

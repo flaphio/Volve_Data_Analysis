@@ -44,21 +44,24 @@ class TCNForecaster(nn.Module):
         out = self.net(x)
         return self.fc(out[:, :, -1])
 
-def treinar_redes(inputs, cut):
+def treinar_redes(inputs, cut, *, observado=None, epochs=80, batch_size=32, threads=2):
     """Fit the scaler and both architectures before the origin of the test window."""
-    torch.set_num_threads(2)
+    torch.set_num_threads(threads)
     scaler = MinMaxScaler().fit(inputs[:cut])
     scaled = scaler.transform(inputs).astype(np.float32)
     seq = np.stack([scaled[i-HISTORY:i] for i in range(HISTORY, cut)])
     labels = scaled[HISTORY:cut, :1]
+    if observado is not None:
+        keep = observado[HISTORY:cut]
+        seq, labels = seq[keep], labels[keep]
     models = {}
     for name, architecture in (("lstm_operacao_fixa", LSTMForecaster), ("tcn_operacao_fixa", TCNForecaster)):
         torch.manual_seed(42)
         model = architecture(inputs.shape[1])
         optimizer = torch.optim.Adam(model.parameters(), lr=1e-3)
         loss = nn.MSELoss()
-        batches = DataLoader(TensorDataset(torch.from_numpy(seq), torch.from_numpy(labels)), batch_size=32, shuffle=True)
-        for _ in range(80):
+        batches = DataLoader(TensorDataset(torch.from_numpy(seq), torch.from_numpy(labels)), batch_size=batch_size, shuffle=True)
+        for _ in range(epochs):
             for x, y in batches:
                 optimizer.zero_grad()
                 loss(model(x), y).backward()

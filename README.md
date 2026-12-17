@@ -34,7 +34,7 @@ No D1, treino e teste são separados por **slot de perfuração**. Os dois conju
 
 **Proposta em discussão:** F-14 e F-15 D como poços de teste comuns do bloco, porque aparecem nos dados de perfuração e nos de produção. Assim a figura do artigo mostra o mesmo poço em D1, D2 e D3.
 
-Dentro dessa regra, cada trabalho segue a validação que o documento da disciplina define: D1 deixa o slot inteiro de fora nos logs WITSML (treino F-4, F-5, F-7, F-9, F-10, F-12; teste comum F-14 e F-15 com F-15 A e F-15 S; novo regime F-1, F-11 e F-15 D, da campanha 2013-14) e repete a comparação no conjunto de referência USROP; D2 ajusta os modelos nos primeiros 80% da história e testa nos 20% finais, com previsão recursiva de 1 a 60 dias; D3 valida no tempo (30% finais na previsão de líquido e 90 dias finais na de óleo e água).
+Dentro dessa regra, cada trabalho segue a validação que o documento da disciplina define: D1 deixa o slot inteiro de fora nos logs WITSML (treino F-4, F-5, F-7, F-9, F-10, F-12; teste comum F-14 e F-15 com F-15 A e F-15 S; novo regime F-1, F-11 e F-15 D, da campanha 2013-14) e repete a comparação no conjunto de referência USROP; D2 usa três cortes temporais em cinco poços e previsão em dias de calendário; D3 compara CRM, persistência e XGBoost em duas janelas temporais disjuntas.
 
 ## Métricas e figuras comuns
 
@@ -80,18 +80,18 @@ pip install -r requirements.txt
 python rodar_tudo.py
 ```
 
-`rodar_tudo.py` executa o D1 pelo próprio [`D1/rodar_d1.py`](D1/rodar_d1.py) (cerca de 40 minutos), grava figuras e tabelas em `D1/results/` e confere os números citados nos READMEs. Para pular a execução do D1 e só conferir os números, use `python rodar_tudo.py --rapido`. Requer Python 3.10 ou mais recente. Os notebooks 00 a 05 do D1 leem os logs WITSML no Databricks e rodam lá. Os notebooks atuais do D2 e do D3 leem a planilha de produção do volume `equinor_asa_volve_data_village` e também rodam no Databricks; o README de cada pasta explica como. A galeria de figuras de 04/11 está em [`docs/resultados_04-11.md`](docs/resultados_04-11.md).
+`rodar_tudo.py` executa o [D1](D1/rodar_d1.py) e as análises locais de D2 e D3. Use `python rodar_tudo.py --d2-d3` para reproduzir D2 e D3 a partir da planilha versionada e acrescente `--rapido` para conferir as saídas salvas. Requer Python 3.10 ou mais recente. Os notebooks originais também estão documentados no README de cada trabalho.
 
 ## Situação
 
 A conferência dos itens pedidos para 04/11 está em [`docs/auditoria_04-11.md`](docs/auditoria_04-11.md).
 
 - **D1 (23/11):** os seis itens obrigatórios e a pergunta respondidos; resumo, tabela de resultados e limitações em [`D1/README.md`](D1/README.md), números e decisões em [`D1/docs/diario_de_bordo.md`](D1/docs/diario_de_bordo.md).
-- **D2 (24/11):** notebook único com Arps, Ridge, XGBoost, LSTM, TCN, híbridos, previsão recursiva, incerteza, SHAP e agrupamento por DTW; resumo em [`D2/README.md`](D2/README.md).
-- **D3 (30/11):** notebook único com as etapas 1 a 7 (inspeção, análise não supervisionada, CRM, ML, XAI e incerteza, comparação CRM e XAI, previsão de óleo e água); resumo em [`D3/README.md`](D3/README.md).
-- **Checkpoint de 02/12:** apresentações em [`docs/apresentacoes/`](docs/apresentacoes/): a final do bloco (`apresentacao_final_bloco_D.pptx`, que junta D1, D2 e D3 com abertura, síntese e créditos), e as apresentações individuais do D1, do D2 e do D3. A do D1 abre com o slide do campo de Volve.
+- **D2:** oito modelos em cinco poços, três cortes e seis horizontes de calendário. A persistência liderou a um dia nos 15 recortes. Resultados e metodologia no [README do D2](D2/README.md).
+- **D3:** CRM com histórico de líquido e validação em duas janelas, sem evidência temporal suficiente para ordenar os injetores. Resultados e metodologia no [README do D3](D3/README.md).
+- **Checkpoint de 02/12:** apresentações em [`docs/apresentacoes/`](docs/apresentacoes/): a final do bloco (`apresentacao_final_bloco_D.pptx`, que junta D1, D2 e D3 com abertura, síntese e créditos), e as apresentações individuais históricas do D1, do D2 e do D3. A do D1 abre com o slide do campo de Volve.
 - **Relatórios individuais (8 a 12 páginas, PPGGF0123):** PDF, Word e fonte LaTeX de cada trabalho em [`D1/docs/relatorio/`](D1/docs/relatorio/) (12 páginas), [`D2/docs/relatorio/`](D2/docs/relatorio/) (9) e [`D3/docs/relatorio/`](D3/docs/relatorio/) (8).
-- **Artigo do bloco D (texto conjunto, disciplina de Redação Científica):** LaTeX no modelo da Computers & Geosciences, PDF, Word e as doze figuras em [`docs/artigo/`](docs/artigo/), com cover letter e highlights em arquivos separados; `docs/artigo/scripts/` refaz as figuras de síntese. Para abrir no Overleaf, compacte a pasta e use New Project, Upload Project.
+- **Artigo do bloco D (texto conjunto, disciplina de Redação Científica):** LaTeX no modelo da Computers & Geosciences, PDF, Word e as figuras em [`docs/artigo/`](docs/artigo/), com cover letter e highlights em arquivos separados; `docs/artigo/scripts/` refaz as figuras de síntese. Para abrir no Overleaf, compacte a pasta e use New Project, Upload Project.
 
 ## Cronograma
 
