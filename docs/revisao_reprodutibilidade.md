@@ -11,6 +11,8 @@ O F-15 D tem como poço-mãe o F-15. Nenhuma trajetória desse slot está no tre
 
 ## D2 — Produção
 
+[Abrir o Colab do D2](https://colab.research.google.com/github/flaphio/Volve_Data_Analysis/blob/main/D2/docs/relatorio/relatorio_D2_colab.ipynb).
+
 A avaliação compara persistência, Arps exponencial e hiperbólico, Ridge, XGBoost, LSTM, TCN e Arps–XGBoost em cinco poços. Após o histórico inicial de 30 dias, três cortes de treino (60%, 70% e 80%) usam janelas de teste de 20% do calendário cada. As janelas adjacentes se sobrepõem. Os horizontes são 1, 7, 15, 30, 45 e 60 dias de calendário. As previsões usam informação disponível na origem e mantêm a última condição operacional. São 1.122 zeros de produção medidos e 175 datas ausentes. Os dias ausentes ficam fora dos alvos avaliados.
 
 A persistência teve o menor MAE de um dia nos 15 recortes. Na janela final do F-1 C, o MAE foi 13,67 m³/d para persistência, 22,11 para XGBoost, 38,05 para TCN e 46,34 para LSTM. A sete dias, cinco comparações exploratórias favoreceram redes frente à persistência e às duas curvas de Arps. Os intervalos pareados usam blocos de calendário e ficam em branco onde faltam blocos. A tabela permite verificar cada combinação e a diferença entre o erro no dia-alvo e o RMSE médio ao longo da trajetória.
@@ -20,6 +22,8 @@ A persistência teve o menor MAE de um dia nos 15 recortes. Na janela final do F
 - Da raiz, após instalar as dependências, rode `python D2/validar_calendario.py`.
 
 ## D3 — Conectividade
+
+[Abrir o Colab do D3](https://colab.research.google.com/github/flaphio/Volve_Data_Analysis/blob/main/D3/docs/relatorio/relatorio_D3_colab.ipynb).
 
 A [auditoria](../D3/results/tabelas/auditoria_injecao.csv) registrou 782 volumes ausentes (12,1% de 6.473 linhas de injeção) e 287 zeros medidos. A [sensibilidade por resolução](../D3/results/tabelas/sensibilidade_crm.csv) e a [comparação anterior de modelos](../D3/results/tabelas/comparacao_modelos_injecao.csv) usavam apenas injeção e servem de referência.
 
@@ -31,3 +35,5 @@ Em duas janelas temporais disjuntas, sete recortes de poço e janela tinham amos
 - Da raiz, após instalar as dependências, rode `python D3/validar_conectividade.py`.
 
 Os testes finais foram executados em Python 3.12, XGBoost 2.1.4, scikit-learn 1.7.2 e PyTorch 2.7.1 CPU. Da raiz, `python rodar_tudo.py --d2-d3 --rapido` confere as saídas versionadas.
+
+Nos três Colabs, a revisão `b8531fb` fornece os dados, os scripts de análise e as saídas para conferência. Com `RECALCULAR` desativado, os notebooks abrem as tabelas e figuras arquivadas.

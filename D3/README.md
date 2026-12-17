@@ -28,7 +28,7 @@ Aba `Daily Production Data` de `Volve production data.xlsx` (Equinor): 15.634 re
 |---|---|
 | [`d17.ipynb`](d17.ipynb) | notebook de exploração do D3 |
 | [`02_d17_execucao_completa.ipynb`](02_d17_execucao_completa.ipynb) | execução completa mais recente (d17): etapas 1 a 12, com LOPO, SHAP e LIME, robustez multi-horizonte e walk-forward |
-| `docs/relatorio/relatorio_D3_colab.ipynb` | relatório executável do D3 no Colab, etapa por etapa |
+| [Relatório D3 no Colab](https://colab.research.google.com/github/flaphio/Volve_Data_Analysis/blob/main/D3/docs/relatorio/relatorio_D3_colab.ipynb) | auditoria de injeção, comparação temporal e incerteza de CRM e SHAP |
 | `docs/relatorio/relatorio_D3_v1.pdf` | relatório do D3, versão 1 (dezembro de 2026) |
 
 A versão de 04/11 (script de inspeção `notebooks/01_inspecao_dados_producao.py`, CRM mensal `notebooks/02_crm_yousef2006.ipynb` e seus resultados em `results/`) foi substituída por este notebook em 30/11 e continua no histórico do Git (commit `2c9bf90`).
@@ -58,6 +58,8 @@ Em duas janelas temporais disjuntas, sete recortes de poço e janela tinham amos
 A [apresentação final do Bloco D](../docs/apresentacoes/apresentacao_final_bloco_D.pptx) apresenta a validação atualizada.
 
 ## Relatório
+
+[Abra o relatório executável no Colab](https://colab.research.google.com/github/flaphio/Volve_Data_Analysis/blob/main/D3/docs/relatorio/relatorio_D3_colab.ipynb) para consultar as tabelas da revisão `b8531fb` e recalcular os modelos.
 
 Relatório individual em inglês, formato de artigo (Elsevier): [`docs/relatorio/relatorio_D3.pdf`](docs/relatorio/relatorio_D3.pdf), versão Word `relatorio_D3.docx` e fonte LaTeX em `docs/relatorio/latex/`. Os gráficos históricos usam a execução original do notebook e a figura de validação temporal vem do script acima.
 

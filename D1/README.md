@@ -56,7 +56,7 @@ O `requirements.txt` fixa XGBoost 2.1.4 e scikit-learn 1.7.2. Essas versões rep
 
 O notebook 10 vem primeiro porque baixa o USROP, que também fornece diâmetros de referência para o notebook 06. Para rodar sem baixar de novo, coloque os sete arquivos `USROP_A*.csv` do [USROP](https://github.com/AndrzejTunkiel/USROP/tree/master/Code) em `dados_externos/USROP/` ou `dados_externos/USROP/Code/`. A [ordem completa](rodar_d1.py) inclui 08b, 08c, 11c e a sensibilidade do slot F-15.
 
-[Relatório em inglês (PDF)](docs/relatorio/relatorio_D1.pdf) · [Fonte LaTeX](docs/relatorio/latex/relatorio_D1.tex) · [Passo a passo no Colab](https://colab.research.google.com/github/flaphio/Volve_Data_Analysis/blob/main/D1/docs/relatorio/relatorio_D1_colab.ipynb)
+[Relatório em inglês (PDF)](docs/relatorio/relatorio_D1.pdf) · [Fonte LaTeX](docs/relatorio/latex/relatorio_D1.tex) · [Colab com a versão da análise fixada](https://colab.research.google.com/github/flaphio/Volve_Data_Analysis/blob/main/D1/docs/relatorio/relatorio_D1_colab.ipynb)
 
 ## Conteúdo
 

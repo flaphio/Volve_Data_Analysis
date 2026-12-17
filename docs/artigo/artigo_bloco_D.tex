@@ -10,8 +10,11 @@
 \usepackage{color}
 \usepackage{setspace}
 \usepackage{amsmath}
+\usepackage{txfonts}
 \graphicspath{{figs/}}
 
+\renewcommand{\ttdefault}{txtt}
+\renewcommand{\sfdefault}{txss}
 \begin{document}
 \let\WriteBookmarks\relax
 \shorttitle{Physics-based, data-driven and hybrid models on the Volve field}
@@ -72,7 +75,7 @@ This study asks one comparative question on three problems of the same field: do
 
 The Volve field, in the Norwegian North Sea, produced from 2008 to 2016. Its data were released in 2018 by Equinor and the former licence partners and are distributed under the Equinor Open Data Licence \citep{equinor2018}. Fig.~\ref{fig:map} shows its location, and two subsets were used (Table~\ref{tab:data}).
 
-\begin{figure}[htbp]
+\begin{figure}[pos=!htbp]
 \centering
 \includegraphics[width=0.8\textwidth]{fig01_volve_map.png}
 \caption{Location of the Volve field (green) in block 15/9 of the Norwegian North Sea, between the Sleipner Vest and Sleipner \O{}st fields. Field and block boundaries from FactMaps, Norwegian Offshore Directorate (Norwegian Licence for Open Government Data, NLOD).}
@@ -81,7 +84,7 @@ The Volve field, in the Norwegian North Sea, produced from 2008 to 2016. Its dat
 
 D1 used the real-time WITSML drilling logs and the daily drilling reports. The logs were resampled to a 0.5 m depth grid, with bit diameter, pore pressure and mud density reconstructed from the reports. The resulting set covers about 31 km drilled in 19 wellbores from 10 slots, where a slot groups a main bore and its sidetracks. Intervals in which ROP was held by the driller (27.5\% of the bins) were flagged and excluded from the error metrics. Fig.~\ref{fig:part} shows the drilled length of each wellbore and its role in the validation. D1 also used the USROP benchmark, seven Volve wellbores with 12 attributes in depth \citep{tunkiel2021}.
 
-\begin{figure}[htbp]
+\begin{figure}[pos=!htbp]
 \centering
 \includegraphics[width=0.8\textwidth]{fig02_d1_partition.png}
 \caption{D1 training and test sets. The two test sets share the parent slot F-15.}
@@ -90,7 +93,7 @@ D1 used the real-time WITSML drilling logs and the daily drilling reports. The l
 
 D2 and D3 used the daily production data: 15,634 daily records from September 2007 to December 2016, with oil, gas and water volumes, injected water, on-stream hours and downhole and wellhead measurements, for five producers (F-1 C, F-11, F-12, F-14 and F-15 D) and two water injectors (F-4 and F-5). Well F-5 changed from injector to producer and was not used as a producer in the D3 CRM. In the daily records, injected water volume is missing in 63.5\% of the rows, downhole pressure and temperature in 42.5\% and produced volumes in 41.4\%, the last coinciding with injection rows.
 
-\begin{table}[h]
+\begin{table}[pos=!htbp]
 \caption{Data, partitions and validation of the three works.}\label{tab:data}
 \centering\small
 \begin{tabular}{p{1.4cm}p{3.7cm}p{4.8cm}p{4.2cm}}
@@ -110,7 +113,7 @@ D3 & Liquid rate, two injectors and five producers & First 65\% and 82.5\% of fi
 
 Each work compares one physical model, a linear reference, tree ensembles, at least one deep learning model and a hybrid. Test data are separated by well slot in D1 and by time in D2 and D3, and the random split of the same data is reported only to measure its optimism, defined as one minus the ratio of the errors. Inputs must exist at the time of prediction. Each work includes an exploratory and unsupervised analysis, an explanation of the ML models and at least one prediction interval. Errors are given as mean absolute error (MAE) and root mean square error (RMSE). Ridge regression \citep{hoerl1970}, random forest \citep{breiman2001}, gradient boosting \citep{friedman2001} and its XGBoost implementation \citep{chen2016}, and LSTM networks \citep{hochreiter1997} are shared among the works; SHAP values \citep{lundberg2017} and permutation importance are the explanation tools. Fig.~\ref{fig:flow} summarizes the protocol.
 
-\begin{figure}[htbp]
+\begin{figure}[pos=!htbp]
 \centering
 \includegraphics[width=\textwidth]{fig03_workflow.png}
 \caption{Common protocol of the three works: data, split by well slot or by time, the three model families and the evaluation of error, explanation and uncertainty.}
@@ -140,21 +143,21 @@ In the exploratory injection-only analysis, the physical model is the CRM \citep
 
 Within the training slots, scored with one slot left out, XGBoost had the lowest MAE of the thirteen candidates, 15.88 m/h against 16.58 m/h for Bourgoyne-Young, and the XGBoost corrector ranked first among the hybrids, 17.12 m/h (Table~\ref{tab:d1}, Fig.~\ref{fig:d1sel}). Both were carried forward; the 1D CNN ranked last (32.66 m/h). With early stopping, the monitored error was lowest after one to five epochs in most fits, and the validation MAE was 24.50 m/h for the MLP, 38.82 m/h for the 1D CNN and 16.43 m/h for the LSTM, which did not change the selection; the LSTM had 12.47 and 8.66 m/h on the two test sets. With true vertical depth, Bourgoyne-Young had 16.10 m/h on validation, 10.00 m/h on the common test and 8.94 m/h on the 2013-2014 campaign; adding one intercept per formation gave 18.71, 9.72 and 10.57 m/h. In the bins with mud-log lithology (39\% of the training bins and 44\% of the common test), one intercept per lithology class lowered the validation MAE of Bourgoyne-Young from 13.09 to 12.74 m/h and raised it on the common test from 8.86 to 9.33 m/h, still below XGBoost on the same bins (10.11 m/h). None of these versions changed the ranking against ML. On the common test, Bourgoyne-Young per phase had an MAE of 10.44 m/h, XGBoost 11.92 m/h and the XGBoost hybrid 11.01 m/h; on the 2013-2014 campaign, 8.39, 10.71 and 11.21 m/h (Fig.~\ref{fig:main}a). Removing all F-15 trajectories preserved the comparison: MAEs for B-Y, XGBoost and the selected hybrid were 13.12, 17.57 and 13.82 m/h in the common test and 8.35, 10.99 and 11.46 m/h in the later campaign. Among all candidates, only the hybrid with a Ridge corrector, which ranked fifth on validation, came close to Bourgoyne-Young on the test sets (10.25 and 8.50 m/h); selecting it would have required looking at the test results. Further hybrids chosen on validation, with the correction shrunk towards Bourgoyne-Young or restricted to operating parameters, did not have a lower MAE than Bourgoyne-Young on both test sets.
 
-\begin{figure}[htbp]
+\begin{figure}[pos=!htbp]
 \centering
 \includegraphics[width=\textwidth]{fig04_main_comparison.png}
 \caption{Physical (blue), data-driven (orange) and hybrid (green) models in the three works. (a) D1, MAE of ROP on the two test sets for Bourgoyne-Young and for the XGBoost and XGBoost hybrid selected by validation. (b) D2, one-step RMSE of the oil rate of F-1 C. (c) D3, mean RMSE of the daily liquid rate with random (light grey) and temporal (dark grey and orange) splits.}
 \label{fig:main}
 \end{figure}
 
-\begin{figure}[h]
+\begin{figure}[pos=!htbp]
 \centering
 \includegraphics[width=0.95\textwidth]{fig04b_d1_selection.png}
 \caption{D1, model selection: (a) MAE of the thirteen candidates on the training slots with one slot left out, the only criterion used to choose (dashed line: Bourgoyne-Young), and (b) MAE of the same candidates on the two test sets, shown only as a check (green: below Bourgoyne-Young).}
 \label{fig:d1sel}
 \end{figure}
 
-\begin{table}[h]
+\begin{table}[pos=!htbp]
 \caption{D1: MAE (m/h) of ROP without driller-controlled intervals. XGBoost and the XGBoost hybrid were selected on the training slots.}\label{tab:d1}
 \centering\small
 \begin{tabular}{lccc}
@@ -178,7 +181,7 @@ With a random 5-fold split of the training bins, the MAE of k-nearest neighbours
 
 In the USROP leave-one-well-out scenario of \citet{tunkiel2021}, gradient boosting had 10.88 m/h against the published 10.73 m/h, and Bingham calibrated on the training wells had 14.61 m/h in both. With the models of D1 in the same scenario, XGBoost had 9.80 m/h and Bourgoyne-Young 11.93 m/h. The reproduction matched the publication, but the benchmark has one protocol choice and two data features that favour ML or change its inputs (Fig.~\ref{fig:d1val}b). First, as a choice of protocol, the scenario of \citet{tunkiel2021} treats F-15 and F-15 S, and F-9 and F-9 A, as distinct wells although they share a slot; leaving the slot out gave 10.56 m/h for XGBoost and 12.37 m/h for Bourgoyne-Young. Second, the USROP files labelled F-7 and F-9 are nearly identical: between 301 and 633 m the F-7 file follows the WITSML log of F-9 (ROP correlation 0.93, median difference 0.00 m/h) and not that of F-7 (correlation $-0.19$), and in the 6,147 rows with the same measured depth in both USROP files ROP and weight on bit are identical in 99.3\% of cases. Whatever its cause, this similarity means that, with F-7 in the test fold, practically the same data are in the training set, which favours ML: XGBoost had 2.95 m/h on that well and Bourgoyne-Young 22.9 m/h. Third, USROP gives a bit diameter of 17\textonehalf{} in for F-15 between 1,381 and 2,536 m, which differs from the daily drilling reports, which describe a 12\textonequarter{} in section from 1,416 m; the Bourgoyne-Young value of 11.93 m/h above uses the diameter of the reports (12.20 m/h with the USROP diameter). With the slot left out and F-7 treated together with F-9, Bourgoyne-Young had 12.81 m/h and XGBoost 13.20 m/h; without scoring F-7, 12.19 and 12.31 m/h.
 
-\begin{figure}[htbp]
+\begin{figure}[pos=!htbp]
 \centering
 \includegraphics[width=\textwidth]{fig05_d1_validation_usrop.png}
 \caption{D1, effect of the validation scheme: (a) MAE of Ridge, KNN, random forest and XGBoost with a random split and with whole slots left out, and (b) MAE on the USROP benchmark with the published well-left-out scheme and with the leaks removed, with the bit diameter of F-15 taken from the daily reports.}
@@ -187,21 +190,21 @@ In the USROP leave-one-well-out scenario of \citet{tunkiel2021}, gradient boosti
 
 In the transfer test, XGBoost trained with 400 m of each new hole section had 7.74 m/h against 8.04 m/h for Bourgoyne-Young fitted on training, a difference of $-0.31$ m/h with a 95\% bootstrap interval from $-2.03$ to $+0.91$ m/h (Fig.~\ref{fig:d1tr}). With 0 m, XGBoost had 2.49 m/h more than Bourgoyne-Young. In the partial dependence of XGBoost, the elasticity of ROP was 0.05 for weight on bit and 0.19 for rotary speed, against Bourgoyne-Young exponents of 0.004 and 0.55, and $-0.14$ for flow rate, which has no term in the reduced model (Fig.~\ref{fig:d1xai}). Depth had the largest mean absolute SHAP value. The 90\% intervals of XGBoost quantile regression covered 67.7\% of the common test and 57.6\% of the campaign; after conformal correction they covered 97.9 and 98.1\%, with a mean width of 59.8 m/h on the campaign, and the Bourgoyne-Young residual intervals covered 94.2 and 98.9\%, with 85.3 m/h (Fig.~\ref{fig:d1unc}).
 
-\begin{figure}[htbp]
+\begin{figure}[pos=!htbp]
 \centering
 \includegraphics[width=0.95\textwidth]{fig06_d1_transfer.png}
 \caption{D1, transfer to the 2013-2014 wells using the first metres of each hole section: MAE after the first 400 m and difference to Bourgoyne-Young with 95\% bootstrap intervals.}
 \label{fig:d1tr}
 \end{figure}
 
-\begin{figure}[htbp]
+\begin{figure}[pos=!htbp]
 \centering
 \includegraphics[width=\textwidth]{fig07_d1_xai.png}
 \caption{D1, partial dependence of the XGBoost ROP on weight on bit, rotary speed and flow rate, compared with the Bourgoyne-Young exponents.}
 \label{fig:d1xai}
 \end{figure}
 
-\begin{figure}[htbp]
+\begin{figure}[pos=!htbp]
 \centering
 \includegraphics[width=0.95\textwidth]{fig08_d1_coverage.png}
 \caption{D1, coverage and mean width of the 90\% prediction intervals on the common test and on the 2013-2014 campaign (new regime).}
@@ -212,7 +215,7 @@ In the transfer test, XGBoost trained with 400 m of each new hole section had 7.
 
 One step ahead on well F-1 C, XGBoost had the lowest RMSE, 61.88 m$^3$/d (MAE 43.78 m$^3$/d, $R^2=0.585$), followed by the additive hybrid (72.27 m$^3$/d), Ridge (73.71 m$^3$/d), the balanced and damped hybrid (74.17 m$^3$/d), the multiplicative hybrid (81.53 m$^3$/d), LSTM (85.26 m$^3$/d), the physics-aware XGBoost (85.81 m$^3$/d), exponential Arps (93.71 m$^3$/d), TCN (94.58 m$^3$/d) and hyperbolic Arps (94.61 m$^3$/d) (Table~\ref{tab:d2}, Fig.~\ref{fig:main}b). The hybrids with a static residual had 125.89 m$^3$/d (XGBoost) and 98.66 m$^3$/d (LSTM). XGBoost also had the lowest normalized RMSE (26.8\%), weighted absolute percentage error (19.0\%) and error of cumulative volume ($-1.29$\%), against 41.0\%, 33.2\% and 4.42\% for hyperbolic Arps and 32.2\%, 24.3\% and $-5.09$\% for the balanced and damped hybrid. On its different test sample, the random split of XGBoost had $R^2=0.636$ and an RMSE of 119.27 m$^3$/d.
 
-\begin{table}[h]
+\begin{table}[pos=!htbp]
 \caption{D2: one-step-ahead errors on the last 20\% of well F-1 C.}\label{tab:d2}
 \centering\small
 \begin{tabular}{lccc}
@@ -238,7 +241,7 @@ XGBoost, random split (reference) & 119.27 & 60.65 & 0.636 \\
 
 In the retrospective positive-record forecasts with observed future operational inputs for XGBoost, LSTM and XGBoost had the lowest RMSE at one retained record, 46.70 and 47.43 m$^3$/d, followed by the additive hybrid (48.15 m$^3$/d), against 68.82 m$^3$/d for hyperbolic Arps (Fig.~\ref{fig:d2}). From 7 to 60 retained records XGBoost had the lowest RMSE, from 77.35 to 99.41 m$^3$/d, against 84.05 to 102.44 m$^3$/d for Arps. LSTM rose to 114.14 m$^3$/d at 7 retained records and TCN to 155.19 m$^3$/d; at 60 retained records they had 116.83 and 112.76 m$^3$/d. The additive hybrid rose to 102.54 m$^3$/d at 60 retained records and the balanced and damped hybrid to 104.82 m$^3$/d. On the five producers, XGBoost had a lower RMSE than hyperbolic Arps in four wells (133.66 against 595.96 m$^3$/d on F-11, 73.62 against 182.80 on F-12 and 153.56 against 189.73 on F-14); on F-15 D Arps had 34.14 m$^3$/d and XGBoost 48.20 m$^3$/d. The leave-one-well-out test had an RMSE of 425.86 m$^3$/d ($R^2=0.901$) and the random multi-well split 323.52 m$^3$/d ($R^2=0.944$). The one-record lag of the oil rate had the largest SHAP values, followed by elapsed production time, the lagged wellhead and downhole pressures and the seven-record rolling standard deviation. The P10 to P90 interval covered 80.0\% of the test of F-1 C, with a mean width of 230.31 m$^3$/d. The DTW clustering separated F-11, F-12 and F-14 from F-1 C and F-15 D, with a silhouette of 0.198, and the first two principal components kept 71.3\% of the variance.
 
-\begin{figure}[htbp]
+\begin{figure}[pos=!htbp]
 \centering
 \includegraphics[width=0.6\textwidth]{fig10_d2_horizon.png}
 \caption{D2, retrospective recursive forecasts of F-1 C at 1 to 60 retained positive records, reporting mean RMSE over origins for hyperbolic Arps, XGBoost, LSTM, TCN and the additive and the balanced and damped hybrids.}
@@ -249,7 +252,7 @@ In the retrospective positive-record forecasts with observed future operational 
 
 The highest lagged correlations were between F-5 and F-14 ($r=0.60$) and between F-5 and F-12 ($r=0.58$), both at lag 0 (Fig.~\ref{fig:d3}a), and F-11 had $r=0.20$ with F-4 and 0.09 with F-5. The CRM gave the largest gains from F-5 to F-12 (0.359) and from F-4 to F-12 (0.282), followed by F-5 to F-14 (0.276) and F-4 to F-14 (0.189); the gains to F-1 C, F-11 and F-15 D were below 0.025 (Fig.~\ref{fig:d3}b). The sums of gains were 0.488 for F-4 and 0.663 for F-5. The fitted $\tau$ was 1 day for four producers and 6.48 days for F-15 D, and the CRM $R^2$ was 0.375 for F-12, 0.378 for F-14 and below 0.031 for the others.
 
-\begin{table}[h]
+\begin{table}[pos=!htbp]
 \caption{D3: RMSE (m$^3$/d) of the daily liquid rate, mean of the producers.}\label{tab:d3}
 \centering\small
 \begin{tabular}{lccc}
@@ -265,14 +268,14 @@ Gradient boosting & 454.4 & 1111.3 & 59.1 \\
 
 With the temporal split, Ridge had the lowest mean RMSE of the liquid rate (1021.8 m$^3$/d), followed by gradient boosting (1111.3 m$^3$/d) and the training mean (1175.5 m$^3$/d); all had negative $R^2$ (Table~\ref{tab:d3}, Fig.~\ref{fig:main}c). With the random split, gradient boosting had 454.4 m$^3$/d, 59\% less than with the temporal split. The dominant injector given by permutation importance agreed with the CRM for Ridge in 3 of 5 producers (F-12, F-14 and F-15 D) and for gradient boosting in 2 of 4 (F-1 C and F-12) (Fig.~\ref{fig:d3b}a). The pooled Spearman correlation between importances and gains was 0.05 for Ridge and $-0.19$ for gradient boosting. Gradient boosting gave negative importances to F-4 in F-12 and in F-15 D. With SHAP in the LOPO analysis, the dominant injector differed from the CRM in all five producers: the normalized CRM gains favoured F-5 in F-1 C (0.92), F-12 (0.56), F-14 (0.59) and F-15 D (1.00) and F-4 in F-11 (1.00), while grouped SHAP favoured F-4 in the first four (0.52 to 0.69) and F-5 in F-11 (0.57) (Fig.~\ref{fig:d3b}a). The quantile regression intervals covered 1 to 55\% of the test values for a nominal 80\%; with the conformal adjustment, coverage was 85\% on F-1 C, 66\% on F-15 D, 58\% on F-14, 29\% on F-12 and 7\% on F-11 (Fig.~\ref{fig:d3b}b).
 
-\begin{figure}[htbp]
+\begin{figure}[pos=!htbp]
 \centering
 \includegraphics[width=\textwidth]{fig11_d3_correlation_crm.png}
 \caption{D3, (a) highest lagged Pearson correlation between injection and liquid rate and (b) CRM gains between injectors and producers.}
 \label{fig:d3}
 \end{figure}
 
-\begin{figure}[htbp]
+\begin{figure}[pos=!htbp]
 \centering
 \includegraphics[width=\textwidth]{fig12_d3_agreement_coverage.png}
 \caption{D3, (a) agreement of the dominant injector with the CRM for permutation importance (Ridge and gradient boosting) and for grouped SHAP with each producer left out (LOPO) and (b) coverage of the P10 to P90 intervals on the test period, without and with the conformal adjustment.}
@@ -283,7 +286,7 @@ With the temporal split, Ridge had the lowest mean RMSE of the liquid rate (1021
 
 Persistence had the lowest one-day target MAE in all 15 well--window combinations. In the last F-1 C window (29 origins), the one-day target MAE was 13.67 m$^3$/d for persistence, 22.11 for XGBoost, 38.05 for TCN and 46.34 for LSTM. Across horizons, in 57 of 180 LSTM or TCN model--well--window--horizon comparisons the paired intervals favoured the neural model over both Arps curves. Five of those intervals also favoured the neural model over persistence, all at seven days: both networks in the first two F-1 C windows and LSTM in the first F-15 D window. The F-1 C windows overlap. These results support gains in specific tests and leave the horizon of improvement dependent on the well and window.
 
-\begin{figure}[htbp]
+\begin{figure}[pos=!htbp]
 \centering
 \includegraphics[width=0.88\textwidth]{fig13_d2_calendario.png}
 \caption{D2 target-day MAE by calendar horizon, for each well in the final window, using shared target dates across models.}\label{fig:d2_calendar}
@@ -291,7 +294,7 @@ Persistence had the lowest one-day target MAE in all 15 well--window combination
 
 Of 6,473 injection records in D3, 782 (12.1\%) lack volume and 287 report measured zero. The daily, weekly and monthly injection-only sensitivity runs had negative test $R^2$ in all eligible fits. Seven producer--window combinations met the sample requirement, with three additional combinations too short for the test. The CRM with injection gave positive test $R^2$ in six of the seven eligible combinations. None showed a statistically supported improvement in MAE over both persistence and the CRM without injection, and the bootstrap interval for the F-4 minus F-5 gain included zero in every eligible combination. Thus these data give no validated dominant-injector ranking for the CRM--SHAP comparison. The result concerns the incremental predictive evidence available from the recorded rates.
 
-\begin{figure}[htbp]
+\begin{figure}[pos=!htbp]
 \centering
 \includegraphics[width=0.88\textwidth]{fig14_d3_temporal.png}
 \caption{D3 paired MAE change relative to persistence for the state-aware CRM with injection. Positive values favour persistence. Bars show paired 95\% calendar-block intervals.}\label{fig:d3_temporal}
@@ -328,7 +331,7 @@ All results come from a single field. The D1 test sets share the parent slot F-1
 With testing by well slot or time, Bourgoyne-Young had the lowest validated drilling error on unseen wells. Persistence had the lowest one-day oil-rate MAE in all 15 calendar-day comparisons, and neural-network gains at seven days depended on the well and window. The D3 tests did not substantiate a dominant injector from the available production and injection rates. The historical random splits reduced tree-model errors by 59 to 74\% in two of the works, while the well-slot and duplicate-file checks on the public ROP benchmark \citep{tunkiel2021} changed the order of XGBoost and Bourgoyne-Young. Time separation, explicitly available forecast inputs and simple baselines are therefore needed to interpret comparisons with physical models.
 
 \section*{Nomenclature}
-\begin{table}[h]
+\begin{table}[pos=!htbp]
 \centering\small
 \begin{tabular}{p{2.2cm}p{11.5cm}}
 \toprule
@@ -362,7 +365,7 @@ MAE, RMSE & Mean absolute error and root mean square error \\
 
 The authors thank Equinor and the former Volve licence partners for releasing the Volve data, the authors of USROP for the public benchmark, and Prof. Jos\'e Jadsom Sampaio de Figueiredo for proposing and supervising this work.
 
-\newpage
+\clearpage
 
 \textbf{Code availability section}
 
@@ -370,7 +373,7 @@ Name of the code/library: Volve\_Data\_Analysis
 
 Contact: Francisco Flavio Borges de Carvalho, CPGf/UFPA, fl4vioborges@gmail.com
 
-Hardware requirements: a desktop computer (CPU) for the local steps; the steps that read the raw WITSML logs and the production spreadsheet from the Volve volume run on Databricks.
+Hardware requirements: CPU for the reproducible analyses. Raw WITSML extraction in D1 uses Databricks. The reported D2 and D3 validations use the production workbook in the repository.
 
 Program language: Python 3.10 or later (Jupyter notebooks and scripts)
 
@@ -378,8 +381,9 @@ Software required: pandas, NumPy, SciPy, scikit-learn, XGBoost, PyTorch, SHAP, t
 
 Program size: about 90 MB including the derived data of D1
 
-The source codes are available for downloading at the link:
-\url{https://github.com/flaphio/Volve_Data_Analysis}
+Reproducibility: the \href{https://github.com/flaphio/Volve_Data_Analysis/blob/main/docs/revisao_reprodutibilidade.md}{reproduction guide} links to the guided Colab notebooks for D1, D2 and D3. The notebooks use the data, analysis scripts and reference results from Git revision \texttt{b8531fb}. They let readers inspect the saved tables and recalculate the models on CPU.
+
+Source code and tables: \url{https://github.com/flaphio/Volve_Data_Analysis}
 
 \bibliographystyle{cas-model2-names}
 \bibliography{bibliography}

@@ -64,6 +64,8 @@ A [apresentação final do Bloco D](../docs/apresentacoes/apresentacao_final_blo
 
 ## Relatório
 
+[Abra o relatório executável no Colab](https://colab.research.google.com/github/flaphio/Volve_Data_Analysis/blob/main/D2/docs/relatorio/relatorio_D2_colab.ipynb) para consultar as tabelas da revisão `b8531fb` e recalcular os modelos.
+
 Relatório individual em inglês, formato de artigo (Elsevier): [`docs/relatorio/relatorio_D2.pdf`](docs/relatorio/relatorio_D2.pdf), versão Word `relatorio_D2.docx` e fonte LaTeX em `docs/relatorio/latex/`. O notebook e os scripts em `docs/relatorio/scripts/` geram as figuras históricas, e a figura de calendário vem do script acima.
 
 ## Origem

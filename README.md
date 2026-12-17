@@ -75,6 +75,10 @@ Nomes: pastas e arquivos de código, dados e resultados em minúsculas, sem espa
 
 ## Como rodar
 
+[Colab D1](https://colab.research.google.com/github/flaphio/Volve_Data_Analysis/blob/main/D1/docs/relatorio/relatorio_D1_colab.ipynb) · [Colab D2](https://colab.research.google.com/github/flaphio/Volve_Data_Analysis/blob/main/D2/docs/relatorio/relatorio_D2_colab.ipynb) · [Colab D3](https://colab.research.google.com/github/flaphio/Volve_Data_Analysis/blob/main/D3/docs/relatorio/relatorio_D3_colab.ipynb)
+
+Os notebooks fixam a revisão `b8531fb` dos dados, scripts e resultados. A opção `RECALCULAR` executa os modelos em CPU.
+
 ```
 pip install -r requirements.txt
 python rodar_tudo.py
@@ -90,7 +94,7 @@ A conferência dos itens pedidos para 04/11 está em [`docs/auditoria_04-11.md`]
 - **D2:** oito modelos em cinco poços, três cortes e seis horizontes de calendário. A persistência liderou a um dia nos 15 recortes. Resultados e metodologia no [README do D2](D2/README.md).
 - **D3:** CRM com histórico de líquido e validação em duas janelas, sem evidência temporal suficiente para ordenar os injetores. Resultados e metodologia no [README do D3](D3/README.md).
 - **Checkpoint de 02/12:** apresentações em [`docs/apresentacoes/`](docs/apresentacoes/): a final do bloco (`apresentacao_final_bloco_D.pptx`, que junta D1, D2 e D3 com abertura, síntese e créditos), e as apresentações individuais históricas do D1, do D2 e do D3. A do D1 abre com o slide do campo de Volve.
-- **Relatórios individuais (8 a 12 páginas, PPGGF0123):** PDF, Word e fonte LaTeX de cada trabalho em [`D1/docs/relatorio/`](D1/docs/relatorio/) (12 páginas), [`D2/docs/relatorio/`](D2/docs/relatorio/) (9) e [`D3/docs/relatorio/`](D3/docs/relatorio/) (8).
+- **Relatórios individuais (8 a 12 páginas, PPGGF0123):** PDF, Word e fonte LaTeX de cada trabalho em [`D1/docs/relatorio/`](D1/docs/relatorio/) (11 páginas), [`D2/docs/relatorio/`](D2/docs/relatorio/) (9) e [`D3/docs/relatorio/`](D3/docs/relatorio/) (9).
 - **Artigo do bloco D (texto conjunto, disciplina de Redação Científica):** LaTeX no modelo da Computers & Geosciences, PDF, Word e as figuras em [`docs/artigo/`](docs/artigo/), com cover letter e highlights em arquivos separados; `docs/artigo/scripts/` refaz as figuras de síntese. Para abrir no Overleaf, compacte a pasta e use New Project, Upload Project.
 
 ## Cronograma
