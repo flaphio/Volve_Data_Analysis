@@ -8,7 +8,7 @@ Em poços de Volve não vistos no treino, modelos de ML e um híbrido que corrig
 
 ## Resposta curta
 
-Não reduzem. Treze candidatos de ML e híbridos foram ordenados só pela validação dentro do treino (um slot de fora por vez); o XGBoost foi o melhor e é o modelo que segue para a transferência, o XAI e a incerteza (notebook 12b). Em poços não vistos, nem o ML puro (Ridge, KNN, Random Forest, XGBoost, MLP, LSTM, CNN 1D), nem o híbrido, nem o ML com hiperparâmetros escolhidos por busca aninhada superam de forma relevante o Bourgoyne-Young calibrado por fase do poço. Os primeiros metros do poço novo não ajudam nenhum modelo, porque estão em outra fase. Por fase, o XGBoost precisa de cerca de 400 m do início da fase do poço novo para empatar com o B-Y, e o ganho não é estatisticamente distinguível de zero. No conjunto de referência USROP, a vantagem do ML que aparece no esquema publicado desaparece quando se removem dois vazamentos: poços do mesmo slot tratados como independentes e um arquivo (F-7) que contém dados de outro poço (F-9).
+Não reduzem. Treze configurações, incluindo a referência Bourgoyne-Young, foram ordenadas só pela validação dentro do treino (um slot de fora por vez); o XGBoost foi o melhor e é o modelo que segue para a transferência, o XAI e a incerteza (notebook 12b). Em poços não vistos, nem o ML puro (Ridge, KNN, Random Forest, XGBoost, MLP, LSTM, CNN 1D), nem o híbrido, nem o ML com hiperparâmetros escolhidos por busca aninhada superam de forma relevante o Bourgoyne-Young calibrado por fase do poço. Os primeiros metros do poço novo não ajudam nenhum modelo, porque estão em outra fase. Por fase, o XGBoost precisa de cerca de 400 m do início da fase do poço novo para empatar com o B-Y, e o ganho não é estatisticamente distinguível de zero. No conjunto de referência USROP, a vantagem do ML que aparece no esquema publicado desaparece quando se removem dois vazamentos: poços do mesmo slot tratados como independentes e um arquivo (F-7) que contém dados de outro poço (F-9).
 
 | MAE (m/h), sem ROP controlada | B-Y por fase | XGBoost (escolhido na validação) | Híbrido XGBoost (escolhido na validação) |
 |---|---|---|---|
@@ -25,7 +25,7 @@ Os números de cada etapa, as decisões e as limitações estão em `docs/diario
 | Parte | Métodos |
 |---|---|
 | Modelo físico | Bourgoyne-Young reduzido (termos de compactação, pressão de poros, diferencial de pressão, WOB/d e rotação), ajustado em ln(ROP) com a1 por diâmetro de broca; energia mecânica específica (MSE) de Teale só para descrever regimes |
-| Supervisionado | Ridge e KNN (referência mínima), Random Forest, XGBoost, MLP, LSTM sobre os últimos 20 m de entradas; híbrido com ML no resíduo do B-Y |
+| Supervisionado | Ridge e KNN (referência mínima), Random Forest, XGBoost, MLP, LSTM e CNN 1D (as duas últimas com janelas de 20 m); híbridos com Ridge, Random Forest ou XGBoost no resíduo do B-Y |
 | Não supervisionado | PCA das variáveis de operação; K-means e GMM sobre ROP, MSE, WOB e torque (regimes de perfuração) |
 | XAI | SHAP (TreeSHAP do XGBoost), importância por permutação nos testes, dependência parcial de WOB, rotação e vazão versus os expoentes do B-Y |
 | Incerteza | regressão quantílica com XGBoost, correção conforme calibrada com o slot de fora, quantis do resíduo do B-Y, deep ensemble da LSTM; cobertura do intervalo de 90% |
@@ -85,11 +85,11 @@ Pastas: `notebooks/`, `results/figuras/` (numeradas na ordem da apresentação),
 
 ## Limitações
 
-- Profundidade medida no lugar da vertical no B-Y do Volve WITSML; pressão de poros dos relatórios diários, cerca de um valor por dia e em sua maioria estimada.
+- A comparação principal usa profundidade medida e pressão de poros estimada a partir dos relatórios diários. TVD e topos de formação foram avaliados em sensibilidade (08b). A litologia categórica dos arquivos LIS foi avaliada nos trechos com cobertura (08c), que representam 39% do treino e 44% do teste comum.
 - Rotação na broca só em 5% do treino; no resto, rotação de superfície.
 - Curva de transferência com 11 trechos de fase de uma única campanha.
 - Hiperparâmetros fixos nos notebooks 09 a 15; a busca aninhada (09b) mostra que isso não muda a conclusão.
-- Deep learning com épocas fixas e sem parada antecipada.
+- A comparação principal usa redes com épocas fixas. A parada antecipada (11c) foi avaliada em separado e não alterou a escolha do XGBoost. O MAE de validação da LSTM caiu de 17,23 para 16,43 m/h.
 
 ## Referências
 
