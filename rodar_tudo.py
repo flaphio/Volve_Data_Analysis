@@ -18,7 +18,7 @@ import pandas as pd
 
 RAIZ = Path(__file__).resolve().parent
 ANALISES_D23 = ["D2/validar_calendario.py", "D3/auditar_injecao.py", "D3/sensibilidade_crm.py",
-                "D3/comparar_modelos_injecao.py", "D3/validar_conectividade.py"]
+                "D3/comparar_modelos_injecao.py", "D3/validar_conectividade.py", "D3/validar_crm_integral.py"]
 SO_DATABRICKS = [f"D1/notebooks/{n}.ipynb" for n in
                  ["00_setup", "01_catalogo_witsml", "01a_abrir_um_arquivo", "02_qualidade", "03_grade_profundidade",
                   "04_metadados_bha", "05_relatorios_diarios", "05a_exportar_para_local"]] + [
@@ -43,7 +43,15 @@ def conferir_d23():
     models = pd.read_csv(d3 / "validacao_crm_temporal.csv")
     ranks = pd.read_csv(d3 / "validacao_crm_shap.csv")
     fitted = ranks.loc[ranks.status.ne("amostra_insuficiente")]
+    integral = pd.read_csv(d3 / "crm_integral_metricas.csv")
+    benchmark = pd.read_csv(d3 / "crm_integral_sintetico.csv")
+    xai = pd.read_csv(d3 / "crm_integral_xai.csv")
     return [
+        ("D3: quatro janelas, três sementes e mesmos alvos na avaliação integral",
+         integral.janela.nunique() == 4 and xai.semente_modelo.nunique() == 3
+         and integral.groupby(["politica", "min_horas", "janela", "poco"]).n_teste.nunique().eq(1).all()),
+        ("D3: ganhos do simulador publicados com a verdade conhecida",
+         len(benchmark) == 36 and benchmark[["tau_real", "ganho_real_f4", "ganho_real_f5"]].notna().all().all()),
         ("D2: cinco poços, três janelas, seis horizontes e oito modelos", len(scores) == 5 * 3 * 6 * 8),
         ("D2: horizontes em calendário e dentro da janela", horizons.eq(preds.horizonte_dias).all()
          and preds.data_alvo.le(preds.fim_teste).all()),
