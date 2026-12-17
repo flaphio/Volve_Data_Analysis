@@ -1,0 +1,37 @@
+{
+  "title": "Block D: physics-based, data-driven and hybrid models on the open Volve field data (PPGGF0123, UFPA, 2026.2)",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Borges, Francisco Flavio de Brito",
+      "affiliation": "Programa de Pós-Graduação em Geofísica (CPGf), Universidade Federal do Pará"
+    },
+    {
+      "name": "Souza, Gleidson Henrique Brito de",
+      "affiliation": "Programa de Pós-Graduação em Geofísica (CPGf), Universidade Federal do Pará"
+    },
+    {
+      "name": "Santos, José Pedro da Rocha dos",
+      "affiliation": "Programa de Pós-Graduação em Geofísica (CPGf), Universidade Federal do Pará"
+    }
+  ],
+  "description": "<p>Computational project developed for PPGGF0123 at the Federal University of Pará (UFPA). The software compares physics-based, machine-learning and hybrid models for drilling rate of penetration, production forecasting, and injector–producer connectivity in the Volve field.</p><p>The MIT license applies to the original software. Volve data are credited to Equinor ASA, ExxonMobil Exploration &amp; Production Norway AS, Bayerngas Norge AS and the Norwegian Offshore Directorate (formerly the Norwegian Petroleum Directorate). The included Volve data and adaptations are subject to the <a href=\"https://cdn.equinor.com/files/h61q9gi9/global/de6532f6134b9a953f6c41bac47a0c055a3712d3.pdf?equinor-hrs-terms-and-conditions-for-licence-to-data-volve.pdf=\">Equinor Open Data Licence</a>.</p>",
+  "access_right": "open",
+  "license": "mit",
+  "keywords": [
+    "Volve",
+    "rate of penetration",
+    "production forecasting",
+    "capacitance-resistance model",
+    "machine learning",
+    "explainable AI"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://www.equinor.com/energy/volve-data-sharing",
+      "scheme": "url",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    }
+  ]
+}
