@@ -1,7 +1,7 @@
 {
   "title": "Block D: physics-based, data-driven and hybrid models on the open Volve field data (PPGGF0123, UFPA, 2026.2)",
   "upload_type": "software",
-  "license": "MIT",
+  "license": "mit",
   "creators": [
     {
       "name": "Carvalho, Francisco Flavio Borges de",
@@ -31,5 +31,15 @@
     "capacitance-resistance model",
     "machine learning",
     "explainable AI"
+  ],
+  "access_right": "open",
+  "description": "<p>Computational project for PPGGF0123 at the Federal University of Pará (UFPA). The software compares physics-based, machine-learning and hybrid models for drilling rate of penetration, production forecasting, and injector–producer connectivity in the Volve field.</p><p>The MIT license covers the original software. Volve data are credited to Equinor ASA, ExxonMobil Exploration &amp; Production Norway AS, Bayerngas Norge AS, and the Norwegian Offshore Directorate (formerly the Norwegian Petroleum Directorate). Included Volve data and adaptations remain subject to the <a href=\"https://cdn.equinor.com/files/h61q9gi9/global/de6532f6134b9a953f6c41bac47a0c055a3712d3.pdf?equinor-hrs-terms-and-conditions-for-licence-to-data-volve.pdf=\">Equinor Open Data Licence</a>.</p>",
+  "related_identifiers": [
+    {
+      "identifier": "https://www.equinor.com/energy/volve-data-sharing",
+      "scheme": "url",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    }
   ]
 }
