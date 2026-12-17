@@ -16,7 +16,7 @@ Pergunta do bloco: **o ML ganha do modelo físico, e o XAI recupera a física?**
 
 - **D1:** em poços de Volve não vistos no treino, modelos de ML e um híbrido que corrige o resíduo de Bourgoyne-Young reduzem o erro absoluto médio da ROP em relação ao modelo físico calibrado, e quantos metros iniciais de um poço de outra campanha de perfuração são necessários para que essa vantagem se mantenha?
 - **D2:** quando o deep learning supera Arps, e por quanto tempo à frente a previsão continua confiável?
-- **D3:** a importância que o XAI atribui a cada injetor coincide com os ganhos λ do CRM?
+- **D3:** CRM com histórico integral em quatro janelas, avaliação com horas de operação e caso sintético de conectividade conhecida. Os ganhos de previsão foram pontuais e a ordenação física dos injetores permanece inconclusiva. [Resultados e metodologia](D3/README.md).
 
 ## Dados
 
@@ -34,7 +34,7 @@ No D1, treino e teste são separados por **slot de perfuração**. Os dois conju
 
 **Proposta em discussão:** F-14 e F-15 D como poços de teste comuns do bloco, porque aparecem nos dados de perfuração e nos de produção. Assim a figura do artigo mostra o mesmo poço em D1, D2 e D3.
 
-Dentro dessa regra, cada trabalho segue a validação que o documento da disciplina define: D1 deixa o slot inteiro de fora nos logs WITSML (treino F-4, F-5, F-7, F-9, F-10, F-12; teste comum F-14 e F-15 com F-15 A e F-15 S; novo regime F-1, F-11 e F-15 D, da campanha 2013-14) e repete a comparação no conjunto de referência USROP; D2 usa três cortes temporais em cinco poços e previsão em dias de calendário; D3 compara CRM, persistência e XGBoost em duas janelas temporais disjuntas.
+Dentro dessa regra, cada trabalho segue a validação que o documento da disciplina define: D1 deixa o slot inteiro de fora nos logs WITSML (treino F-4, F-5, F-7, F-9, F-10, F-12; teste comum F-14 e F-15 com F-15 A e F-15 S; novo regime F-1, F-11 e F-15 D, da campanha 2013-14) e repete a comparação no conjunto de referência USROP; D2 usa três cortes temporais em cinco poços e previsão em dias de calendário; D3 compara CRM, persistência, Ridge e XGBoost em quatro janelas temporais disjuntas.
 
 ## Métricas e figuras comuns
 
@@ -77,7 +77,7 @@ Nomes: pastas e arquivos de código, dados e resultados em minúsculas, sem espa
 
 [Colab D1](https://colab.research.google.com/github/flaphio/Volve_Data_Analysis/blob/main/D1/docs/relatorio/relatorio_D1_colab.ipynb) · [Colab D2](https://colab.research.google.com/github/flaphio/Volve_Data_Analysis/blob/main/D2/docs/relatorio/relatorio_D2_colab.ipynb) · [Colab D3](https://colab.research.google.com/github/flaphio/Volve_Data_Analysis/blob/main/D3/docs/relatorio/relatorio_D3_colab.ipynb)
 
-Os notebooks fixam a revisão `b8531fb` dos dados, scripts e resultados. A opção `RECALCULAR` executa os modelos em CPU.
+Os notebooks fixam as revisões dos dados, scripts e resultados. D1 e D2 usam `b8531fb`. D3 usa `014646f`. A opção `RECALCULAR` executa os modelos em CPU.
 
 ```
 pip install -r requirements.txt
@@ -92,7 +92,7 @@ A conferência dos itens pedidos para 04/11 está em [`docs/auditoria_04-11.md`]
 
 - **D1 (23/11):** os seis itens obrigatórios e a pergunta respondidos; resumo, tabela de resultados e limitações em [`D1/README.md`](D1/README.md), números e decisões em [`D1/docs/diario_de_bordo.md`](D1/docs/diario_de_bordo.md).
 - **D2:** oito modelos em cinco poços, três cortes e seis horizontes de calendário. A persistência liderou a um dia nos 15 recortes. Resultados e metodologia no [README do D2](D2/README.md).
-- **D3:** CRM com histórico de líquido e validação em duas janelas, sem evidência temporal suficiente para ordenar os injetores. Resultados e metodologia no [README do D3](D3/README.md).
+- **D3:** CRM com histórico integral em quatro janelas, avaliação com horas de operação e caso sintético de conectividade conhecida. Os ganhos de previsão foram pontuais e a ordenação física dos injetores permanece inconclusiva. [Resultados e metodologia](D3/README.md).
 - **Checkpoint de 02/12:** apresentações em [`docs/apresentacoes/`](docs/apresentacoes/): a final do bloco (`apresentacao_final_bloco_D.pptx`, que junta D1, D2 e D3 com abertura, síntese e créditos), e as apresentações individuais históricas do D1, do D2 e do D3. A do D1 abre com o slide do campo de Volve.
 - **Relatórios individuais (8 a 12 páginas, PPGGF0123):** PDF, Word e fonte LaTeX de cada trabalho em [`D1/docs/relatorio/`](D1/docs/relatorio/) (11 páginas), [`D2/docs/relatorio/`](D2/docs/relatorio/) (9) e [`D3/docs/relatorio/`](D3/docs/relatorio/) (9).
 - **Artigo do bloco D (texto conjunto, disciplina de Redação Científica):** LaTeX no modelo da Computers & Geosciences, PDF, Word e as figuras em [`docs/artigo/`](docs/artigo/), com cover letter e highlights em arquivos separados; `docs/artigo/scripts/` refaz as figuras de síntese. Para abrir no Overleaf, compacte a pasta e use New Project, Upload Project.

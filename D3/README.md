@@ -27,7 +27,7 @@ Aba `Daily Production Data` de `Volve production data.xlsx` (Equinor): 15.634 re
 | Arquivo | O que faz |
 |---|---|
 | [`d17.ipynb`](d17.ipynb) | notebook de exploração do D3 |
-| [`02_d17_execucao_completa.ipynb`](02_d17_execucao_completa.ipynb) | execução completa mais recente (d17): etapas 1 a 12, com LOPO, SHAP e LIME, robustez multi-horizonte e walk-forward |
+| [`02_d17_execucao_completa.ipynb`](02_d17_execucao_completa.ipynb) | execução histórica do d17: etapas 1 a 12, com LOPO, SHAP e LIME, robustez multi-horizonte e walk-forward |
 | [Relatório D3 no Colab](https://colab.research.google.com/github/flaphio/Volve_Data_Analysis/blob/main/D3/docs/relatorio/relatorio_D3_colab.ipynb) | auditoria de injeção, comparação temporal e incerteza de CRM e SHAP |
 | `docs/relatorio/relatorio_D3_v1.pdf` | relatório do D3, versão 1 (dezembro de 2026) |
 
@@ -46,7 +46,20 @@ No Databricks, com acesso ao catálogo `equinor_asa_volve_data_village`: importa
 - Intervalos P10 a P90 (nominal de 80%): cobertura de 76% no F-1 C, 54% no F-14, 21% no F-12, 17% no F-15 D e 3% no F-11.
 - Apresentação individual histórica: [`../docs/apresentacoes/D3_apresentacao.pptx`](../docs/apresentacoes/D3_apresentacao.pptx).
 
-## Validação temporal da contribuição da injeção
+## Validação do CRM com histórico integral
+
+O [script](validar_crm_integral.py) filtra toda a injeção no calendário diário antes de cruzar com os alvos de produção. Mede o líquido em m³/d de operação como `24 × (óleo + água) / ON_STREAM_HRS`, separa as paradas e compara limites mínimos de 1 h e 12 h. Preserva o volume efetivamente injetado em cada dia de calendário. Para as lacunas, compara extrapolação causal com um limite inferior de contribuição. O CRM inclui uma aproximação de produção primária e a variação defasada de pressão de fundo.
+
+O CRM sem ancoragem na última vazão ficou com R² negativo nos 14 recortes. A versão ancorada superou a persistência e o CRM ancorado sem injeção no F-12 e no F-14 na terceira janela. O R² foi 0,856 e 0,263, respectivamente. Os ganhos absolutos de MAE sobre a persistência foram pequenos, 0,18 e 0,53 m³/d. As constantes de tempo ajustadas ficaram entre 4 e 730 dias, com seis no limite superior. As sensibilidades de operação e de injeção ausente também estão nas tabelas.
+
+O modelo sintético definiu os ganhos antes da análise. O CRM recuperou o injetor dominante em 36 de 36 recortes. TreeSHAP acertou 100 de 108 comparações e a permutação agrupada, 101 de 108. Em Volve, os dois métodos de explicação divergiram em 27 de 42 comparações entre sementes, poços e janelas. A ordenação física no campo segue inconclusiva. Os cenários sintéticos pertencem à família de modelos do CRM. O modelo público Eclipse do Volve continua disponível como referência externa para testes de perturbação.
+
+- [Calendário e cobertura](results/tabelas/crm_integral_operacao.csv), [janelas](results/tabelas/crm_integral_janelas.csv) e [métricas em teste](results/tabelas/crm_integral_metricas.csv).
+- [Constantes de tempo e ganhos](results/tabelas/crm_integral_ganhos.csv), [robustez das explicações](results/tabelas/crm_integral_xai.csv), [gabarito sintético](results/tabelas/crm_integral_sintetico.csv) e [explicações sintéticas](results/tabelas/crm_integral_sintetico_xai.csv).
+- [Figura da avaliação](results/figuras/crm_integral_validacao.png) e [Colab da revisão `014646f`](https://colab.research.google.com/github/flaphio/Volve_Data_Analysis/blob/main/D3/docs/relatorio/relatorio_D3_colab.ipynb).
+- Da raiz, após instalar as dependências, execute `python D3/validar_crm_integral.py`.
+
+## Avaliação temporal anterior com injeção de um dia
 
 O CRM atualizado compara o efeito da injeção com dois controles, a persistência da vazão líquida e o mesmo CRM sem injeção. A análise usa a vazão líquida do dia anterior e os volumes injetados já observados. O XGBoost, com e sem injeção, é avaliado nas mesmas datas. Agrupam-se os valores SHAP de todas as defasagens de cada injetor. Os intervalos de MAE, ganho e atribuição usam blocos de 28 dias, com 200 reajustes do CRM por janela.
 
@@ -59,9 +72,9 @@ A [apresentação final do Bloco D](../docs/apresentacoes/apresentacao_final_blo
 
 ## Relatório
 
-[Abra o relatório executável no Colab](https://colab.research.google.com/github/flaphio/Volve_Data_Analysis/blob/main/D3/docs/relatorio/relatorio_D3_colab.ipynb) para consultar as tabelas da revisão `b8531fb` e recalcular os modelos.
+[Abra o relatório executável no Colab](https://colab.research.google.com/github/flaphio/Volve_Data_Analysis/blob/main/D3/docs/relatorio/relatorio_D3_colab.ipynb) para consultar as tabelas da revisão `014646f` e recalcular os modelos.
 
-Relatório individual em inglês, formato de artigo (Elsevier): [`docs/relatorio/relatorio_D3.pdf`](docs/relatorio/relatorio_D3.pdf), versão Word `relatorio_D3.docx` e fonte LaTeX em `docs/relatorio/latex/`. Os gráficos históricos usam a execução original do notebook e a figura de validação temporal vem do script acima.
+Relatório individual em inglês, formato de artigo (Elsevier): [`docs/relatorio/relatorio_D3.pdf`](docs/relatorio/relatorio_D3.pdf), versão Word `relatorio_D3.docx` e fonte LaTeX em `docs/relatorio/latex/`. Os gráficos históricos usam a execução original do notebook e a figura da validação atual vem de `validar_crm_integral.py`.
 
 ## Origem
 

@@ -25,15 +25,12 @@ A persistência teve o menor MAE de um dia nos 15 recortes. Na janela final do F
 
 [Abrir o Colab do D3](https://colab.research.google.com/github/flaphio/Volve_Data_Analysis/blob/main/D3/docs/relatorio/relatorio_D3_colab.ipynb).
 
-A [auditoria](../D3/results/tabelas/auditoria_injecao.csv) registrou 782 volumes ausentes (12,1% de 6.473 linhas de injeção) e 287 zeros medidos. A [sensibilidade por resolução](../D3/results/tabelas/sensibilidade_crm.csv) e a [comparação anterior de modelos](../D3/results/tabelas/comparacao_modelos_injecao.csv) usavam apenas injeção e servem de referência.
+A avaliação do D3 usa o filtro em todo o histórico diário de injeção, a vazão corrigida pelas horas em operação e termos de produção primária e pressão. A análise inclui quatro janelas disjuntas, três sementes para XGBoost, TreeSHAP agrupado, permutação em blocos e um caso sintético com ganhos conhecidos. O CRM ancorado na vazão anterior superou os dois controles em dois dos 14 recortes de campo. Os resultados de conectividade física permanecem inconclusivos.
 
-O CRM atualizado compara o efeito da injeção com dois controles, a persistência da vazão líquida e o mesmo CRM sem injeção. A análise usa a vazão líquida do dia anterior e os volumes injetados já observados. O XGBoost, com e sem injeção, é avaliado nas mesmas datas. Agrupam-se os valores SHAP de todas as defasagens de cada injetor. Os intervalos de MAE, ganho e atribuição usam blocos de 28 dias, com 200 reajustes do CRM por janela.
-
-Em duas janelas temporais disjuntas, sete recortes de poço e janela tinham amostra suficiente. Seis deram R² positivo para o CRM com injeção, mas nenhum teve redução de MAE validada frente aos dois controles. Os sete intervalos da diferença entre os ganhos de F-4 e F-5 incluem zero. A comparação CRM–SHAP ficou sem ordenação física validada com os dados disponíveis.
-
-- [Script](../D3/validar_conectividade.py), [métricas no teste](../D3/results/tabelas/validacao_crm_temporal.csv), [ganhos e SHAP](../D3/results/tabelas/validacao_crm_shap.csv) e [figura](../D3/results/figuras/validacao_crm_temporal.png).
-- Da raiz, após instalar as dependências, rode `python D3/validar_conectividade.py`.
+- [Relatório e instruções](../D3/README.md).
+- [Código](../D3/validar_crm_integral.py) e [saídas](../D3/results/tabelas/).
+- [Colab D3 da revisão `014646f`](https://colab.research.google.com/github/flaphio/Volve_Data_Analysis/blob/main/D3/docs/relatorio/relatorio_D3_colab.ipynb).
 
 Os testes finais foram executados em Python 3.12, XGBoost 2.1.4, scikit-learn 1.7.2 e PyTorch 2.7.1 CPU. Da raiz, `python rodar_tudo.py --d2-d3 --rapido` confere as saídas versionadas.
 
-Nos três Colabs, a revisão `b8531fb` fornece os dados, os scripts de análise e as saídas para conferência. Com `RECALCULAR` desativado, os notebooks abrem as tabelas e figuras arquivadas.
+Os Colabs D1 e D2 usam a revisão `b8531fb`. O Colab D3 usa a revisão `014646f`, que inclui a validação integral e o gabarito sintético. Com `RECALCULAR` desativado, os notebooks abrem as tabelas e figuras arquivadas.
