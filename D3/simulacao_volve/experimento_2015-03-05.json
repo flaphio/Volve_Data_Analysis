@@ -1,0 +1,41 @@
+{
+  "upstream_revision": "8c724cfca4ec44c0a95ed880d7473eefae0a531a",
+  "anchor": "2015-03-05",
+  "historical_restart_step": 280,
+  "base_injection_m3_per_day": {
+    "I-F-4": 4412.3798828125,
+    "I-F-5": 3945.81005859375
+  },
+  "producer_bhp_barsa": {
+    "P-F-11B": 295.34674072265625,
+    "P-F-12": 319.867919921875,
+    "P-F-14": 298.000244140625,
+    "P-F-15D": 343.6234436035156,
+    "P-F-1C": 336.96881103515625
+  },
+  "injector_bhp_limit_barsa": 500,
+  "pulse_days": 30,
+  "forecast_days": 90,
+  "cases": {
+    "REF": [
+      null,
+      0
+    ],
+    "F4_PLUS10": [
+      "I-F-4",
+      10
+    ],
+    "F4_MINUS10": [
+      "I-F-4",
+      -10
+    ],
+    "F5_PLUS10": [
+      "I-F-5",
+      10
+    ],
+    "F5_MINUS10": [
+      "I-F-5",
+      -10
+    ]
+  }
+}
