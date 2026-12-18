@@ -61,7 +61,7 @@ O modelo sintético definiu os ganhos antes da análise. O CRM recuperou o injet
 
 ## Extensão com simulação de reservatório
 
-A avaliação complementar aplicou pulsos de injeção separados no Volve2OPM. No estado de dezembro de 2008, a maior resposta a 30 e 90 dias foi de F‑4 em F‑12 e de F‑5 em F‑14 nas duas amplitudes de pulso. O [suplemento com o Volve2OPM](simulacao_volve/README.md) contém parâmetros, diagnósticos de controle, respostas em óleo e água e os scripts de reprodução.
+A simulação complementar com o Volve2OPM aplicou pulsos de injeção separados. No piloto de dezembro de 2008, F‑4 teve a maior resposta em F‑12 e F‑5 em F‑14 aos 30 e 90 dias. Na primeira janela do D3, aos 90 dias, F‑5 ficou à frente em F‑14 e a ordem permaneceu indeterminada em F‑12 pela margem de 5%. O [suplemento com o Volve2OPM](simulacao_volve/README.md) contém parâmetros, diagnósticos de controle, respostas em óleo e água e os scripts de reprodução.
 
 ## Avaliação temporal anterior com injeção de um dia
 

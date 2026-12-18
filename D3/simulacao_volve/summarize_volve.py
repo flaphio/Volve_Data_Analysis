@@ -30,8 +30,9 @@ def metrics(case_dir, label, anchor, producers, starting_totals):
     if "Flow return status 0" not in log:
         raise ValueError(f"Flow did not complete successfully in {case}.")
     summary = ESmry(str(case / f"{label}.ESMRY"))
+    dates = summary.dates()
     by_day = {}
-    for index, value in enumerate(summary.dates()):
+    for index, value in enumerate(dates):
         by_day.setdefault(value.date(), index)
     keys = set(summary.keys())
     cumulative = {
@@ -50,6 +51,7 @@ def metrics(case_dir, label, anchor, producers, starting_totals):
             for well, values in pressures.items()
             for index in range(end + 1)
         )
+        snapshot["report_date"] = dates[end]
         yield horizon, snapshot
 
 
@@ -83,6 +85,8 @@ def experiment(case_dir, window, baseline):
                 plus = cases[f"F{suffix}_PLUS{percent}"][day]
                 minus = cases[f"F{suffix}_MINUS{percent}"][day]
                 reference = cases["REF"][day]
+                if len({case["report_date"] for case in (plus, minus, reference)}) != 1:
+                    raise ValueError(f"The cases report different times for day {day} of {anchor}.")
                 target_key = f"WWIT:{injector}"
                 injected_plus = plus[target_key] - reference[target_key]
                 injected_minus = minus[target_key] - reference[target_key]

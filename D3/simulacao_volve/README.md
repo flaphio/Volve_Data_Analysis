@@ -20,22 +20,33 @@ O controle exige que a água efetivamente injetada se desvie da referência em c
 
 O reinício de 6 de dezembro de 2008 compara o caso sem pulso com quatro cenários para cada amplitude (±5% e ±10%). Aos 30 e 90 dias, a ordem se repetiu nas duas amplitudes. F‑4 teve a maior resposta em F‑12 e F‑5 em F‑14. O ganhador mudou com a amplitude em F‑12 no dia 1 e em F‑14 no dia 7.
 
-Passaram nos controles 32 de 32 linhas de produtor, injetor, amplitude e horizonte. A tabela mostra as respostas aos 90 dias. Os valores são m³ de líquido produzido por m³ de água injetada, em condições de superfície.
+Passaram nos controles 48 de 48 linhas de produtor, injetor, amplitude e horizonte. A tabela mostra as respostas aos 90 dias. Os valores são m³ de líquido produzido por m³ de água injetada, em condições de superfície.
 
 | Estado inicial | Pulso | Produtor | F‑4 | F‑5 | Maior resposta |
 | --- | ---: | --- | ---: | ---: | --- |
-| 2008-12-06 | ±5% | F-12 | 0,316 | 0,224 | F-4 |
-| 2008-12-06 | ±5% | F-14 | 0,370 | 0,434 | F-5 |
 | 2008-12-06 | ±10% | F-12 | 0,316 | 0,224 | F-4 |
 | 2008-12-06 | ±10% | F-14 | 0,369 | 0,436 | F-5 |
+| 2008-12-06 | ±5% | F-12 | 0,316 | 0,224 | F-4 |
+| 2008-12-06 | ±5% | F-14 | 0,370 | 0,434 | F-5 |
+| 2012-12-05 | ±10% | F-12 | 0,455 | 0,433 | indeterminado |
+| 2012-12-05 | ±10% | F-14 | 0,453 | 0,480 | F-5 |
 
 ![Resposta de líquido nos quatro horizontes](resposta_dinamica_volve.png)
 
-A linha pontilhada marca o fim do pulso. [Ganhos, volumes em óleo e água e controles](resposta_dinamica_volve.csv) · [Classificação por horizonte](ordenacao_dinamica_volve.csv) · [Parâmetros do piloto](experimento_2008-12-06.json) · [Verificação da continuidade após reinício em 2009](continuidade_reinicio.csv).
+A linha pontilhada marca o fim do pulso. [Ganhos, volumes em óleo e água e controles](resposta_dinamica_volve.csv) · [Classificação por horizonte](ordenacao_dinamica_volve.csv) · [Parâmetros do piloto](experimento_2008-12-06.json) · [Verificação da continuidade após reinício em 2009](continuidade_reinicio.csv). [Parâmetros de W1](experimento_2012-12-05.json).
 
 ## Comparação com o D3
 
-O resultado do piloto para 30 e 90 dias coincide com as estimativas pontuais do CRM em W3, de 19 de novembro de 2014 a 25 de novembro de 2015. Essa coincidência compara períodos operacionais distintos. Em W3, o intervalo bootstrap de F‑12 inclui empate entre os injetores. Para F‑14, o intervalo favorece F‑5, condicionalmente ao tempo de resposta ajustado. TreeSHAP apontou a mesma ordem do piloto em duas das três sementes em cada produtor. As tabelas do D3 preservam os valores por semente e os modelos de referência. [Ganhos CRM](../results/tabelas/crm_integral_ganhos.csv) · [TreeSHAP e permutação](../results/tabelas/crm_integral_xai.csv).
+A tabela compara os pulsos de ±10% aos 90 dias com o CRM, o TreeSHAP e a permutação agrupada nas janelas que contêm os estados iniciais simulados. Os intervalos do CRM estimam a diferença entre F‑4 e F‑5, condicionalmente aos tempos de resposta ajustados. As atribuições preditivas aparecem por semente.
+
+| Janela | Estado inicial | Produtor | OPM Flow | CRM | TreeSHAP (17, 42, 2026) | Permutação (17, 42, 2026) |
+| --- | --- | --- | --- | --- | --- | --- |
+| W1 | 2012-12-05 | F-12 | indeterminado | F-4 (IC inclui zero) | F-4, F-4, F-4 | F-5, indeterminado, F-5 |
+| W1 | 2012-12-05 | F-14 | F-5 | F-5 (IC inclui zero) | F-4, F-4, F-4 | indeterminado, indeterminado, indeterminado |
+
+[Resultados nos quatro horizontes e limites dos intervalos do CRM](comparacao_crm_shap_volve.csv).
+
+Em W1, a diferença aos 90 dias ficou abaixo de 5% em F‑12. Em F‑14, F‑5 ficou à frente por cerca de 6%. Esse resultado de F‑14 coincide com a estimativa pontual do CRM. O intervalo do CRM inclui empate e o TreeSHAP apontou F‑4 nas três sementes.
 
 O simulador fornece a resposta de um cenário de controle definido. No D3, os ganhos do CRM são ajustados a observações e o TreeSHAP atribui previsões de um XGBoost às variáveis de entrada. A comparação usa a ordem dos injetores e preserva os resultados por semente. As magnitudes têm interpretações diferentes. Uma janela de resposta de até 90 dias não determina o ganho de longo prazo do CRM, cujos tempos ajustados em W3 foram 730 e 448 dias para F‑12 e F‑14. O deck foi adaptado de um modelo com histórico de produção, portanto fornece um referencial físico complementar. Para inferir uma ordenação no campo seria necessário avaliar outras realizações, inclusive o deck oficial, e a incerteza de ajuste com dados observados.
 
@@ -64,5 +75,7 @@ done
 python summarize_volve.py trabalho/resultados --experiment trabalho/piloto - trabalho/historico/BASE.ESMRY --d3-tables ../results/tabelas
 python plot_volve.py trabalho/resultados/resposta_dinamica_volve.csv trabalho/resultados/resposta_dinamica_volve.png
 ~~~
+
+Para reproduzir os demais estados, use o passo registrado no JSON de cada experimento. Gere os cenários com a amplitude de 10% e repita a execução. Passe uma opção de experimento para cada pasta, seguida do número da janela e do resumo do histórico que gerou o estado inicial. As fases que deram origem aos estados salvos estão descritas no registro de execução.
 
 O repositório Volve2OPM contém o deck e sua licença. A extensão inclui os scripts, parâmetros e resultados tabulares gerados para o D3. Consulte a [documentação da interface Python do OPM Flow](https://opm.github.io/opm-python-documentation/master/simulators.html) e o [inventário oficial do Volve](https://www.equinor.com/content/dam/statoil/documents/what-we-do/Equinor-HRS-Terms-and-conditions-for-licence-to-data-Volve.pdf#page=7).

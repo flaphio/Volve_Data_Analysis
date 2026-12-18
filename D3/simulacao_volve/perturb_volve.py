@@ -12,6 +12,7 @@ from opm.io.ecl import ERst, ESmry
 INJECTORS = ("I-F-4", "I-F-5")
 TARGET_PRODUCERS = ("P-F-12", "P-F-14")
 HISTORY = "SCH_010916_10DAYS.SCH"
+INJECTOR_BHP_LIMIT = 500
 DATES = re.compile(
     r"(?mi)^DATES[ \t]*\n\s*(\d+)\s+['\"]?([a-z]{3})['\"]?\s+(\d{4})\s*/[^\n]*\n[ \t]*/[^\n]*"
 )
@@ -76,7 +77,7 @@ def get_controls(summary, index):
 
 def injection_controls(injection):
     lines = [
-        f" '{name}' 'WATER' 'OPEN' 'RATE' {target:.7f} 1* 500 /"
+        f" '{name}' 'WATER' 'OPEN' 'RATE' {target:.7f} 1* {INJECTOR_BHP_LIMIT} /"
         for name, target in sorted(injection.items())
     ]
     return "\n".join(["WCONINJE", *lines, "/", ""])
@@ -145,7 +146,7 @@ def make_cases(base, log, step, workdir, magnitudes):
         "historical_restart_step": step,
         "base_injection_m3_per_day": injection,
         "producer_bhp_barsa": pressures,
-        "injector_bhp_limit_barsa": 500,
+        "injector_bhp_limit_barsa": INJECTOR_BHP_LIMIT,
         "pulse_days": 30,
         "forecast_days": 90,
         "cases": cases,
@@ -169,13 +170,15 @@ def main():
     cases.add_argument("base_log", type=Path)
     cases.add_argument("restart_step", type=int)
     cases.add_argument("out_dir", type=Path)
-    cases.add_argument("--pulse-percent", type=int, choices=range(1, 30), nargs="+", default=[10])
+    cases.add_argument("--pulse-percent", type=int, nargs="+", default=[10])
     args = parser.parse_args()
     if args.command == "baseline":
         make_baseline(args.deck_repository, args.out_dir)
     elif args.command == "resume":
         continue_baseline(args.base_deck, args.restart_step, args.out_dir)
     else:
+        if any(not 1 <= value < 100 for value in args.pulse_percent):
+            parser.error("Pulse magnitudes must be between 1 and 99 percent.")
         make_cases(args.base_deck, args.base_log, args.restart_step, args.out_dir, args.pulse_percent)
 
 
