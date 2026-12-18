@@ -52,12 +52,16 @@ O [script](validar_crm_integral.py) filtra toda a injeção no calendário diár
 
 O CRM sem ancoragem na última vazão ficou com R² negativo nos 14 recortes. A versão ancorada superou a persistência e o CRM ancorado sem injeção no F-12 e no F-14 na terceira janela. O R² foi 0,856 e 0,263, respectivamente. Os ganhos absolutos de MAE sobre a persistência foram pequenos, 0,18 e 0,53 m³/d. As constantes de tempo ajustadas ficaram entre 4 e 730 dias, com seis no limite superior. As sensibilidades de operação e de injeção ausente também estão nas tabelas.
 
-O modelo sintético definiu os ganhos antes da análise. O CRM recuperou o injetor dominante em 36 de 36 recortes. TreeSHAP acertou 100 de 108 comparações e a permutação agrupada, 101 de 108. Em Volve, os dois métodos de explicação divergiram em 27 de 42 comparações entre sementes, poços e janelas. A ordenação física no campo segue inconclusiva. Os cenários sintéticos pertencem à família de modelos do CRM. O modelo público Eclipse do Volve continua disponível como referência externa para testes de perturbação.
+O modelo sintético definiu os ganhos antes da análise. O CRM recuperou o injetor dominante em 36 de 36 recortes. TreeSHAP acertou 100 de 108 comparações e a permutação agrupada, 101 de 108. Em Volve, os dois métodos de explicação divergiram em 27 de 42 comparações entre sementes, poços e janelas. A ordenação física no campo segue inconclusiva. Os cenários sintéticos pertencem à família de modelos do CRM.
 
 - [Calendário e cobertura](results/tabelas/crm_integral_operacao.csv), [janelas](results/tabelas/crm_integral_janelas.csv) e [métricas em teste](results/tabelas/crm_integral_metricas.csv).
 - [Constantes de tempo e ganhos](results/tabelas/crm_integral_ganhos.csv), [robustez das explicações](results/tabelas/crm_integral_xai.csv), [gabarito sintético](results/tabelas/crm_integral_sintetico.csv) e [explicações sintéticas](results/tabelas/crm_integral_sintetico_xai.csv).
 - [Figura da avaliação](results/figuras/crm_integral_validacao.png) e [Colab da revisão `014646f`](https://colab.research.google.com/github/flaphio/Volve_Data_Analysis/blob/main/D3/docs/relatorio/relatorio_D3_colab.ipynb).
 - Da raiz, após instalar as dependências, execute `python D3/validar_crm_integral.py`.
+
+## Extensão com simulação de reservatório
+
+A avaliação complementar aplicou pulsos de injeção separados no Volve2OPM. No estado de dezembro de 2008, a maior resposta a 30 e 90 dias foi de F‑4 em F‑12 e de F‑5 em F‑14 nas duas amplitudes de pulso. O [suplemento com o Volve2OPM](simulacao_volve/README.md) contém parâmetros, diagnósticos de controle, respostas em óleo e água e os scripts de reprodução.
 
 ## Avaliação temporal anterior com injeção de um dia
 
