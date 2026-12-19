@@ -127,6 +127,8 @@ Os arquivos de `D1/dados/` e as tabelas de `results/` são derivados desses dado
 
 ## Como citar
 
+Cite a [versão arquivada v1.0.3 no Zenodo](https://doi.org/10.5281/zenodo.25402492) com o DOI `10.5281/zenodo.25402492`.
+
 Use o arquivo [`CITATION.cff`](CITATION.cff) (o GitHub mostra o botão "Cite this repository"). Ao citar resultados, cite também os dados: Equinor (2018), *Volve field data set*, Equinor Open Data Licence, https://equinor.com/energy/volve-data-sharing; e, para o D1, Tunkiel, Sui e Wiktorski (2021), *Reference dataset for rate of penetration benchmarking*, J. Pet. Sci. Eng. 196, 108069, https://doi.org/10.1016/j.petrol.2020.108069.
 
 ## Licença

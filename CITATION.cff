@@ -2,6 +2,8 @@ cff-version: 1.2.0
 message: "If you use this code or its results, please cite it as below, and also cite the Volve data (Equinor ASA and the former Volve licence partners) and, for D1, the USROP dataset."
 title: "Block D: physics-based, data-driven and hybrid models on the open Volve field data (PPGGF0123, UFPA, 2026.2)"
 type: software
+version: "v1.0.3"
+doi: "10.5281/zenodo.25402492"
 authors:
   - family-names: Carvalho
     given-names: Francisco Flavio Borges de
